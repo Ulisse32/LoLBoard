@@ -1,0 +1,17 @@
+name: lolboard
+description: LoLBoard - companion app for League of Legends (PC + phone).
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.4.0 <5.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shelf: ^1.4.3
+  shelf_web_socket: ^3.0.0
+  web_socket_channel: ^3.0.3
+
+flutter:
+  uses-material-design: true
