@@ -156,6 +156,7 @@ Future<void> _runOnce({
     final itemStats = <String, Map<int, List<int>>>{};
     final roleCounts = <String, Map<String, int>>{};
     final champTotals = <String, List<int>>{};
+    final recentMatches = <Map<String, dynamic>>[];
 
     if (!resetCache && cacheFile.existsSync()) {
       try {
@@ -169,6 +170,9 @@ Future<void> _runOnce({
           _loadNestedItemMap(raw['itemStats'], itemStats);
           _loadRoleMap(raw['roleCounts'], roleCounts);
           _loadTotalsMap(raw['champTotals'], champTotals);
+          if (raw['recentMatches'] is List) {
+            recentMatches.addAll((raw['recentMatches'] as List).whereType<Map<String, dynamic>>());
+          }
           stdout.writeln(
               '      Onceki onbellek yuklendi: ${seenMatchIds.length} mac korunuyor.');
         } else {
@@ -322,6 +326,11 @@ Future<void> _runOnce({
         }
       }
 
+      final gameEndTs = (info['gameEndTimestamp'] as int?) ??
+          (info['gameCreation'] as int?) ??
+          DateTime.now().millisecondsSinceEpoch;
+      final platformCode = job.matchId.split('_').first.toUpperCase();
+
       for (final lanePlayers in byLane.values) {
         if (lanePlayers.length != 2) continue;
         final a = lanePlayers[0];
@@ -331,6 +340,41 @@ Future<void> _runOnce({
         final keyA = a['_normKey'] as String;
         final keyB = b['_normKey'] as String;
         if (keyA == keyB) continue;
+
+        for (final pair in [(a, keyA, keyB), (b, keyB, keyA)]) {
+          final pl = pair.$1;
+          final myKey = pair.$2;
+          final vsKey = pair.$3;
+          final gn = (pl['riotIdGameName'] as String?) ??
+              (pl['summonerName'] as String?) ??
+              '';
+          final tl = (pl['riotIdTagline'] as String?) ?? '';
+          if (gn.isNotEmpty) {
+            final pItems = <int>[];
+            for (var s = 0; s < 6; s++) {
+              final iid = (pl['item$s'] as int?) ?? 0;
+              if (iid > 0) pItems.add(iid);
+            }
+            recentMatches.add({
+              'matchId': job.matchId,
+              'platform': platformCode,
+              'gameName': gn,
+              'tagLine': tl,
+              'riotId': tl.isNotEmpty ? '$gn#$tl' : gn,
+              'championKey': myKey,
+              'championName': champInfo[myKey]?['name'] ?? myKey,
+              'vsChampionKey': vsKey,
+              'role': (pl['teamPosition'] as String?) ?? '',
+              'kills': (pl['kills'] as int?) ?? 0,
+              'deaths': (pl['deaths'] as int?) ?? 0,
+              'assists': (pl['assists'] as int?) ?? 0,
+              'win': pl['win'] == true,
+              'durationSec': duration,
+              'gameEndTs': gameEndTs,
+              'items': pItems,
+            });
+          }
+        }
 
         final winA = a['win'] == true;
         final winB = b['win'] == true;
@@ -347,8 +391,14 @@ Future<void> _runOnce({
       }
     }
 
+    // Sort & trim recentMatches to latest 120 high-elo performances
+    recentMatches.sort((a, b) =>
+        ((b['gameEndTs'] as int?) ?? 0).compareTo((a['gameEndTs'] as int?) ?? 0));
+    final trimmedRecent = recentMatches.take(120).toList();
+
     // Save cache for future incremental runs
     final cachePayload = {
+      'recentMatches': trimmedRecent,
       'version': version,
       'seenMatchIds': seenMatchIds.toList(),
       'matchups': matchups,
@@ -476,6 +526,7 @@ Future<void> _runOnce({
       'platform': platformLabel,
       'analyzedMatches': seenMatchIds.length,
       'generatedAt': DateTime.now().toUtc().toIso8601String(),
+      'recentMatches': trimmedRecent,
       'champions': championsOut,
     };
 
