@@ -1,0 +1,39 @@
+name: Update Global Meta (Every 30m)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-meta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Dart
+        uses: dart-lang/setup-dart@v1
+
+      - name: Restore meta_cache.json
+        uses: actions/cache@v4
+        with:
+          path: meta_cache.json
+          key: meta-cache-${{ github.run_id }}
+          restore-keys: |
+            meta-cache-
+
+      - name: Run global Challenger/GM meta generator
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+        run: dart run tool/generate_meta.dart --platforms=all --matches=90
+
+      - name: Commit and push updated meta.json
+        run: |
+          git config user.name "LoLBoard Meta Bot"
+          git config user.email "bot@lolboard.app"
+          git add meta.json
+          git diff --staged --quiet || (git commit -m "chore: auto-update global meta.json" && git push)
