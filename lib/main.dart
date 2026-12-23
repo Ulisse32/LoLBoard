@@ -1,11 +1,12 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 
-import 'ui/features/host/views/host_view.dart';
-import 'ui/features/remote/views/remote_view.dart';
+import 'ui/core/app_settings.dart';
+import 'ui/core/app_theme.dart';
+import 'ui/shell/app_shell.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await AppSettings.instance.load();
   runApp(const LoLBoardApp());
 }
 
@@ -14,16 +15,14 @@ class LoLBoardApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'LoLBoard',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        brightness: Brightness.dark,
-        colorSchemeSeed: const Color(0xFFC89B3C),
+    return ListenableBuilder(
+      listenable: AppSettings.instance,
+      builder: (context, _) => MaterialApp(
+        title: 'LoLBoard',
+        debugShowCheckedModeBanner: false,
+        theme: AppTheme.of(AppSettings.instance.theme),
+        home: const AppShell(),
       ),
-      // PC runs the bridge to the League Client; the phone is the remote.
-      home: Platform.isWindows ? const HostView() : const RemoteView(),
     );
   }
 }

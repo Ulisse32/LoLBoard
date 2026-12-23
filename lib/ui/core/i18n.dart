@@ -1,7 +1,8 @@
-import 'dart:ui';
+import 'app_settings.dart';
 
-/// Very small EN/TR helper for stage 1. Will be replaced by ARB files later.
-final bool isTurkish = PlatformDispatcher.instance.locale.languageCode == 'tr';
+/// Very small EN/TR helper. The language comes from the settings page
+/// (or the phone/PC language when set to "system").
+bool get isTurkish => AppSettings.instance.turkish;
 
 String t(String en, String tr) => isTurkish ? tr : en;
 

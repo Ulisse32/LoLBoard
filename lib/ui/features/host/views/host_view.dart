@@ -1,37 +1,19 @@
 import 'package:flutter/material.dart';
+import 'package:qr_flutter/qr_flutter.dart';
 
 import '../../../core/i18n.dart';
 import '../../../core/legal_footer.dart';
 import '../view_models/host_view_model.dart';
 
-class HostView extends StatefulWidget {
-  const HostView({super.key});
+class HostView extends StatelessWidget {
+  const HostView({super.key, required this.vm});
 
-  @override
-  State<HostView> createState() => _HostViewState();
-}
-
-class _HostViewState extends State<HostView> {
-  final HostViewModel _vm = HostViewModel();
-
-  @override
-  void initState() {
-    super.initState();
-    _vm.start();
-  }
-
-  @override
-  void dispose() {
-    _vm.dispose();
-    super.dispose();
-  }
+  final HostViewModel vm;
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('LoLBoard - PC')),
-      body: ListenableBuilder(
-        listenable: _vm,
+    return ListenableBuilder(
+        listenable: vm,
         builder: (context, _) => Column(
           children: [
             Expanded(
@@ -39,25 +21,25 @@ class _HostViewState extends State<HostView> {
                 padding: const EdgeInsets.all(16),
                 children: [
                   _card(
-                    icon: _vm.lcuConnected ? Icons.check_circle : Icons.search,
-                    color: _vm.lcuConnected ? Colors.green : Colors.orange,
-                    title: _vm.lcuConnected
+                    icon: vm.lcuConnected ? Icons.check_circle : Icons.search,
+                    color: vm.lcuConnected ? Colors.green : Colors.orange,
+                    title: vm.lcuConnected
                         ? t('Connected to League Client', 'League istemcisine bağlı')
                         : t('Waiting for League Client...',
                             'League istemcisi bekleniyor...'),
-                    subtitle: _vm.lcuConnected
-                        ? '${t('Status', 'Durum')}: ${phaseLabel(_vm.phase)}'
+                    subtitle: vm.lcuConnected
+                        ? '${t('Status', 'Durum')}: ${phaseLabel(vm.phase)}'
                         : t('Open the League of Legends client.',
                             'League of Legends istemcisini aç.'),
                   ),
                   _card(
                     icon: Icons.phone_android,
-                    color: _vm.phoneCount > 0 ? Colors.green : Colors.grey,
+                    color: vm.phoneCount > 0 ? Colors.green : Colors.grey,
                     title: t('Phones connected: ', 'Bağlı telefon: ') +
-                        _vm.phoneCount.toString(),
+                        vm.phoneCount.toString(),
                     subtitle: t(
-                      'On your phone open LoLBoard, enter the address and code below.',
-                      'Telefonda LoLBoard\'u aç, aşağıdaki adresi ve kodu gir.',
+                      'On your phone open LoLBoard and scan the QR code (or enter the address and code).',
+                      'Telefonda LoLBoard\'u aç ve QR kodu tara (ya da adresi ve kodu gir).',
                     ),
                   ),
                   Card(
@@ -66,33 +48,64 @@ class _HostViewState extends State<HostView> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+                          if (vm.pairingUri.isNotEmpty)
+                            Center(
+                              child: Padding(
+                                padding: const EdgeInsets.only(bottom: 12),
+                                child: QrImageView(
+                                  data: vm.pairingUri,
+                                  size: 180,
+                                  backgroundColor: Colors.white,
+                                ),
+                              ),
+                            ),
                           Text(t('Pairing code', 'Eşleşme kodu'),
                               style: Theme.of(context).textTheme.labelLarge),
                           SelectableText(
-                            _vm.pairingCode,
+                            vm.pairingCode,
                             style: Theme.of(context)
                                 .textTheme
-                                .displayMedium
+                                .displaySmall
                                 ?.copyWith(letterSpacing: 6),
+                          ),
+                          TextButton(
+                            onPressed: vm.regenerateCode,
+                            child: Text(t('New code', 'Yeni kod')),
                           ),
                           const SizedBox(height: 12),
                           Text(t('PC address (same Wi-Fi)',
                               'PC adresi (aynı Wi-Fi)'),
                               style: Theme.of(context).textTheme.labelLarge),
-                          if (_vm.addresses.isEmpty)
+                          if (vm.addresses.isEmpty)
                             Text(t('No network found.', 'Ağ bulunamadı.'))
                           else
-                            for (final a in _vm.addresses)
+                            for (final a in vm.addresses)
                               SelectableText('$a  (${t('port', 'port')} ${HostViewModel.port})'),
-                          if (_vm.serverError != null) ...[
+                          if (vm.serverError != null) ...[
                             const SizedBox(height: 8),
                             Text(
-                              '${t('Server error', 'Sunucu hatası')}: ${_vm.serverError}',
+                              '${t('Server error', 'Sunucu hatası')}: ${vm.serverError}',
                               style: const TextStyle(color: Colors.redAccent),
                             ),
                           ],
                         ],
                       ),
+                    ),
+                  ),
+                  Card(
+                    child: ExpansionTile(
+                      title: const Text('Log'),
+                      children: [
+                        Padding(
+                          padding: const EdgeInsets.all(12),
+                          child: SelectableText(
+                            vm.logLines.isEmpty
+                                ? '-'
+                                : vm.logLines.join('\n'),
+                            style: const TextStyle(fontSize: 12),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ],
@@ -101,7 +114,6 @@ class _HostViewState extends State<HostView> {
             const LegalFooter(),
           ],
         ),
-      ),
     );
   }
 
