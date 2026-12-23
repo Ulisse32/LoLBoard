@@ -90,7 +90,8 @@ class ChampionMeta {
 class MetaService {
   /// Public raw GitHub URL for meta.json once pushed to your repo, e.g.:
   /// 'https://raw.githubusercontent.com/KULLANICI/lolboard/main/meta.json'
-  static const String? remoteMetaUrl = null;
+  static const String? remoteMetaUrl =
+      'https://raw.githubusercontent.com/Ulisse32/LoLBoard/refs/heads/main/meta.json';
 
   static String? _ddragonVersion;
   static List<ChampionMeta>? _cachedMeta;
@@ -122,7 +123,8 @@ class MetaService {
     return '15.1.1';
   }
 
-  static List<ChampionMeta>? _parseMetaJson(String raw, String originEn, String originTr) {
+  static List<ChampionMeta>? _parseMetaJson(
+      String raw, String originEn, String originTr) {
     try {
       final decoded = jsonDecode(raw);
       if (decoded is Map<String, dynamic> && decoded['champions'] is List) {
@@ -133,7 +135,9 @@ class MetaService {
         if (parsed.isNotEmpty) {
           final matches = (decoded['analyzedMatches'] as int?) ?? 0;
           final plat = (decoded['platform'] as String?) ?? '';
-          final suffix = matches > 0 ? ' • $matches ${plat.isNotEmpty ? "$plat " : ""}' : '';
+          final suffix = matches > 0
+              ? ' • $matches ${plat.isNotEmpty ? "$plat " : ""}'
+              : '';
           sourceLabelEn = '$originEn$suffix${matches > 0 ? "matches" : ""}';
           sourceLabelTr = '$originTr$suffix${matches > 0 ? "maç" : ""}';
           return parsed;
@@ -151,7 +155,8 @@ class MetaService {
     }
     final candidates = <File>[
       File('${Directory.current.path}${Platform.pathSeparator}meta.json'),
-      File('${File(Platform.resolvedExecutable).parent.path}${Platform.pathSeparator}meta.json'),
+      File(
+          '${File(Platform.resolvedExecutable).parent.path}${Platform.pathSeparator}meta.json'),
     ];
     for (final f in candidates) {
       if (!f.existsSync()) continue;
@@ -165,7 +170,8 @@ class MetaService {
     return null;
   }
 
-  static Future<List<ChampionMeta>> loadMeta({bool forceRefresh = false}) async {
+  static Future<List<ChampionMeta>> loadMeta(
+      {bool forceRefresh = false}) async {
     if (!forceRefresh && _cachedMeta != null) return _cachedMeta!;
 
     sourceLabelEn = 'Starter data';
@@ -175,7 +181,9 @@ class MetaService {
     List<ChampionMeta>? detailed = _tryLoadLocalMetaFile();
 
     // 2. Try remote meta.json URL (for all public users on PC / Android / iOS)
-    if (detailed == null && remoteMetaUrl != null && remoteMetaUrl!.isNotEmpty) {
+    if (detailed == null &&
+        remoteMetaUrl != null &&
+        remoteMetaUrl!.isNotEmpty) {
       final client = HttpClient();
       try {
         final req = await client.getUrl(Uri.parse(remoteMetaUrl!));
@@ -363,11 +371,25 @@ class MetaService {
       enRole: 'Mid / Top',
       trRole: 'Orta / Üst',
       counters: [
-        CounterEntry(championKey: 'Renekton', name: 'Renekton', winRate: 54.2, games: 412),
-        CounterEntry(championKey: 'Vex', name: 'Vex', winRate: 53.6, games: 328),
-        CounterEntry(championKey: 'Pantheon', name: 'Pantheon', winRate: 53.1, games: 295),
-        CounterEntry(championKey: 'Annie', name: 'Annie', winRate: 52.8, games: 210),
-        CounterEntry(championKey: 'Malzahar', name: 'Malzahar', winRate: 52.4, games: 384),
+        CounterEntry(
+            championKey: 'Renekton',
+            name: 'Renekton',
+            winRate: 54.2,
+            games: 412),
+        CounterEntry(
+            championKey: 'Vex', name: 'Vex', winRate: 53.6, games: 328),
+        CounterEntry(
+            championKey: 'Pantheon',
+            name: 'Pantheon',
+            winRate: 53.1,
+            games: 295),
+        CounterEntry(
+            championKey: 'Annie', name: 'Annie', winRate: 52.8, games: 210),
+        CounterEntry(
+            championKey: 'Malzahar',
+            name: 'Malzahar',
+            winRate: 52.4,
+            games: 384),
       ],
       builds: [
         BuildOption(
@@ -390,11 +412,22 @@ class MetaService {
       enRole: 'Mid / Top',
       trRole: 'Orta / Üst',
       counters: [
-        CounterEntry(championKey: 'Renekton', name: 'Renekton', winRate: 54.5, games: 376),
-        CounterEntry(championKey: 'Pantheon', name: 'Pantheon', winRate: 53.8, games: 264),
-        CounterEntry(championKey: 'Vex', name: 'Vex', winRate: 53.2, games: 301),
-        CounterEntry(championKey: 'Akali', name: 'Akali', winRate: 52.5, games: 419),
-        CounterEntry(championKey: 'Jax', name: 'Jax', winRate: 52.1, games: 288),
+        CounterEntry(
+            championKey: 'Renekton',
+            name: 'Renekton',
+            winRate: 54.5,
+            games: 376),
+        CounterEntry(
+            championKey: 'Pantheon',
+            name: 'Pantheon',
+            winRate: 53.8,
+            games: 264),
+        CounterEntry(
+            championKey: 'Vex', name: 'Vex', winRate: 53.2, games: 301),
+        CounterEntry(
+            championKey: 'Akali', name: 'Akali', winRate: 52.5, games: 419),
+        CounterEntry(
+            championKey: 'Jax', name: 'Jax', winRate: 52.1, games: 288),
       ],
       builds: [
         BuildOption(
@@ -411,11 +444,22 @@ class MetaService {
       enRole: 'Mid',
       trRole: 'Orta',
       counters: [
-        CounterEntry(championKey: 'Malphite', name: 'Malphite', winRate: 54.9, games: 198),
-        CounterEntry(championKey: 'Lissandra', name: 'Lissandra', winRate: 53.7, games: 274),
-        CounterEntry(championKey: 'Diana', name: 'Diana', winRate: 53.0, games: 312),
-        CounterEntry(championKey: 'Ekko', name: 'Ekko', winRate: 52.3, games: 289),
-        CounterEntry(championKey: 'Fizz', name: 'Fizz', winRate: 51.9, games: 245),
+        CounterEntry(
+            championKey: 'Malphite',
+            name: 'Malphite',
+            winRate: 54.9,
+            games: 198),
+        CounterEntry(
+            championKey: 'Lissandra',
+            name: 'Lissandra',
+            winRate: 53.7,
+            games: 274),
+        CounterEntry(
+            championKey: 'Diana', name: 'Diana', winRate: 53.0, games: 312),
+        CounterEntry(
+            championKey: 'Ekko', name: 'Ekko', winRate: 52.3, games: 289),
+        CounterEntry(
+            championKey: 'Fizz', name: 'Fizz', winRate: 51.9, games: 245),
       ],
       builds: [
         BuildOption(
@@ -432,11 +476,19 @@ class MetaService {
       enRole: 'Mid',
       trRole: 'Orta',
       counters: [
-        CounterEntry(championKey: 'Yasuo', name: 'Yasuo', winRate: 53.4, games: 460),
-        CounterEntry(championKey: 'Kassadin', name: 'Kassadin', winRate: 53.1, games: 230),
-        CounterEntry(championKey: 'Fizz', name: 'Fizz', winRate: 52.6, games: 275),
-        CounterEntry(championKey: 'Syndra', name: 'Syndra', winRate: 52.1, games: 340),
-        CounterEntry(championKey: 'LeBlanc', name: 'LeBlanc', winRate: 51.8, games: 290),
+        CounterEntry(
+            championKey: 'Yasuo', name: 'Yasuo', winRate: 53.4, games: 460),
+        CounterEntry(
+            championKey: 'Kassadin',
+            name: 'Kassadin',
+            winRate: 53.1,
+            games: 230),
+        CounterEntry(
+            championKey: 'Fizz', name: 'Fizz', winRate: 52.6, games: 275),
+        CounterEntry(
+            championKey: 'Syndra', name: 'Syndra', winRate: 52.1, games: 340),
+        CounterEntry(
+            championKey: 'LeBlanc', name: 'LeBlanc', winRate: 51.8, games: 290),
       ],
       builds: [
         BuildOption(
@@ -453,11 +505,19 @@ class MetaService {
       enRole: 'ADC',
       trRole: 'Nişancı',
       counters: [
-        CounterEntry(championKey: 'Twitch', name: 'Twitch', winRate: 53.5, games: 342),
-        CounterEntry(championKey: 'Draven', name: 'Draven', winRate: 53.1, games: 390),
-        CounterEntry(championKey: 'Lucian', name: 'Lucian', winRate: 52.6, games: 415),
-        CounterEntry(championKey: 'Tristana', name: 'Tristana', winRate: 52.2, games: 310),
-        CounterEntry(championKey: 'Samira', name: 'Samira', winRate: 51.8, games: 365),
+        CounterEntry(
+            championKey: 'Twitch', name: 'Twitch', winRate: 53.5, games: 342),
+        CounterEntry(
+            championKey: 'Draven', name: 'Draven', winRate: 53.1, games: 390),
+        CounterEntry(
+            championKey: 'Lucian', name: 'Lucian', winRate: 52.6, games: 415),
+        CounterEntry(
+            championKey: 'Tristana',
+            name: 'Tristana',
+            winRate: 52.2,
+            games: 310),
+        CounterEntry(
+            championKey: 'Samira', name: 'Samira', winRate: 51.8, games: 365),
       ],
       builds: [
         BuildOption(
