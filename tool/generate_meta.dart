@@ -2,51 +2,89 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-/// Generates meta.json from real high-elo Ranked Solo/Duo matches via Riot API.
+/// Incremental high-elo meta.json generator for LoLBoard.
+///
+/// Saves accumulated raw stats in meta_cache.json so every run adds NEW unique
+/// matches on top of previous runs without re-fetching old ones.
 ///
 /// Usage (from C:\dev\lolboard):
 ///   dart run tool/generate_meta.dart
-///   dart run tool/generate_meta.dart --platform=euw1 --matches=80
-///
-/// Reads RIOT_API_KEY from .env in the current directory.
-/// Automatically respects Riot Dev Key rate limits (100 req / 2 min).
+///   dart run tool/generate_meta.dart --platform=euw1 --matches=100
+///   dart run tool/generate_meta.dart --reset
 Future<void> main(List<String> args) async {
   var platform = 'euw1';
-  var targetMatches = 60;
+  var newMatchesTarget = 100;
+  var resetCache = false;
 
   for (final arg in args) {
     if (arg.startsWith('--platform=')) {
       platform = arg.substring('--platform='.length).trim().toLowerCase();
     } else if (arg.startsWith('--matches=')) {
-      targetMatches = int.tryParse(arg.substring('--matches='.length)) ?? 60;
+      newMatchesTarget =
+          int.tryParse(arg.substring('--matches='.length)) ?? 100;
+    } else if (arg == '--reset') {
+      resetCache = true;
     }
   }
 
   final apiKey = _readApiKeyFromEnv();
   if (apiKey == null || apiKey.isEmpty) {
     stderr.writeln('HATA: .env dosyasinda RIOT_API_KEY bulunamadi.');
-    stderr.writeln('Proje klasorunde (C:\\dev\\lolboard\\.env) anahtarinin oldugundan emin ol.');
     exit(1);
   }
 
   final regional = _platformToRegional[platform] ?? 'europe';
-  final client = HttpClient();
+  final client = HttpClient()..userAgent = 'LoLBoard-MetaGenerator/1.0';
 
   try {
-    stdout.writeln('=== LoLBoard meta.json Uretici ===');
-    stdout.writeln('Sunucu: ${platform.toUpperCase()} ($regional) | Hedef mac: $targetMatches');
+    stdout.writeln('=== LoLBoard Biriktirmeli meta.json Uretici ===');
+    stdout.writeln(
+        'Sunucu: ${platform.toUpperCase()} ($regional) | Eklenecek yeni mac hedefi: $newMatchesTarget');
 
-    // 1. Fetch Data Dragon version, champion list, and item prices
+    // 1. Load Data Dragon
     stdout.writeln('[1/4] Data Dragon verileri aliniyor...');
     final version = await _getDdragonVersion(client);
     final champInfo = await _getDdragonChampions(client, version);
     final validItems = await _getDdragonFinishedItems(client, version);
-    stdout.writeln('      Yama: $version | Sampiyon: ${champInfo.length} | Esya filtresi: ${validItems.length}');
+    stdout.writeln(
+        '      Yama: $version | Sampiyon: ${champInfo.length} | Esya filtresi: ${validItems.length}');
 
-    // 2. Fetch Challenger & Grandmaster players
-    stdout.writeln('[2/4] Yuksek elo (Challenger/GM) oyunculari aliniyor...');
+    // Load existing cache (if same patch & not reset)
+    final cacheFile = File('meta_cache.json');
+    final seenMatchIds = <String>{};
+    final matchups = <String, Map<String, List<int>>>{};
+    final itemStats = <String, Map<int, List<int>>>{};
+    final roleCounts = <String, Map<String, int>>{};
+    final champTotals = <String, List<int>>{};
+
+    if (!resetCache && cacheFile.existsSync()) {
+      try {
+        final raw = jsonDecode(cacheFile.readAsStringSync()) as Map<String, dynamic>;
+        final cachedVer = raw['version'] as String?;
+        if (cachedVer == version) {
+          seenMatchIds.addAll(((raw['seenMatchIds'] as List?) ?? const []).whereType<String>());
+          _loadNestedIntListMap(raw['matchups'], matchups);
+          _loadNestedItemMap(raw['itemStats'], itemStats);
+          _loadRoleMap(raw['roleCounts'], roleCounts);
+          _loadTotalsMap(raw['champTotals'], champTotals);
+          stdout.writeln(
+              '      Onceki onbellek yuklendi: ${seenMatchIds.length} mac korunuyor.');
+        } else {
+          stdout.writeln('      Yeni yama ($version) algilandi, onbellek sifirlandi.');
+        }
+      } catch (_) {
+        stdout.writeln('      Onbellek okunamadi, sifirdan baslaniyor.');
+      }
+    }
+
+    // 2. Fetch Challenger + Grandmaster + Master players
+    stdout.writeln('[2/4] Yuksek elo (Challenger/GM/Master) oyunculari aliniyor...');
     final puuids = <String>[];
-    for (final tier in ['challengerleagues', 'grandmasterleagues']) {
+    for (final tier in [
+      'challengerleagues',
+      'grandmasterleagues',
+      'masterleagues',
+    ]) {
       final league = await _riotGet(
         client,
         'https://$platform.api.riotgames.com/lol/league/v4/$tier/by-queue/RANKED_SOLO_5x5',
@@ -56,61 +94,56 @@ Future<void> main(List<String> args) async {
         final entries = (league['entries'] as List<dynamic>)
             .whereType<Map<String, dynamic>>()
             .toList()
-          ..sort((a, b) =>
-              ((b['leaguePoints'] as int?) ?? 0).compareTo((a['leaguePoints'] as int?) ?? 0));
+          ..sort((a, b) => ((b['leaguePoints'] as int?) ?? 0)
+              .compareTo((a['leaguePoints'] as int?) ?? 0));
         for (final e in entries) {
           final p = e['puuid'] as String?;
           if (p != null && p.isNotEmpty) {
             puuids.add(p);
           }
-          if (puuids.length >= 25) break;
+          if (puuids.length >= 100) break;
         }
       }
-      if (puuids.length >= 25) break;
+      if (puuids.length >= 100) break;
     }
 
     if (puuids.isEmpty) {
-      stderr.writeln('HATA: Yuksek elo oyuncu listesi alinamadi. API anahtarinin suresi dolmus olabilir.');
+      stderr.writeln(
+          'HATA: Yuksek elo oyuncu listesi alinamadi. API anahtarinin suresi dolmus olabilir.');
       exit(1);
     }
 
-    // 3. Collect unique Ranked Solo/Duo match IDs
-    stdout.writeln('[3/4] Mac ID\'leri toplaniyor (${puuids.length} oyuncudan)...');
-    final matchIds = <String>{};
+    // 3. Collect NEW unique Ranked Solo/Duo match IDs not in seenMatchIds
+    stdout.writeln(
+        '[3/4] Yeni mac ID\'leri toplaniyor (${puuids.length} oyuncudan)...');
+    final newMatchIds = <String>{};
     for (final puuid in puuids) {
-      if (matchIds.length >= targetMatches) break;
+      if (newMatchIds.length >= newMatchesTarget) break;
       final ids = await _riotGet(
         client,
-        'https://$regional.api.riotgames.com/lol/match/v5/matches/by-puuid/$puuid/ids?queue=420&start=0&count=10',
+        'https://$regional.api.riotgames.com/lol/match/v5/matches/by-puuid/$puuid/ids?queue=420&start=0&count=15',
         apiKey,
       );
       if (ids is List) {
         for (final id in ids.whereType<String>()) {
-          matchIds.add(id);
-          if (matchIds.length >= targetMatches) break;
+          if (seenMatchIds.contains(id)) continue;
+          newMatchIds.add(id);
+          if (newMatchIds.length >= newMatchesTarget) break;
         }
       }
     }
-    stdout.writeln('      Toplanan benzersiz mac: ${matchIds.length}');
+    stdout.writeln('      Bulunan yeni mac: ${newMatchIds.length}');
 
-    // 4. Fetch matches and aggregate lane matchups + item builds
-    stdout.writeln('[4/4] Maclar analiz ediliyor (rate limit dostu, yaklasik ${(matchIds.length * 1.3 / 60).toStringAsFixed(1)} dk)...');
+    // 4. Analyze new matches and merge into accumulated maps
+    stdout.writeln(
+        '[4/4] Yeni maclar analiz ediliyor (yaklasik ${(newMatchIds.length * 1.3 / 60).toStringAsFixed(1)} dk)...');
 
-    // champKey -> { counterKey -> [winsOfCounter, totalGames] }
-    final matchups = <String, Map<String, List<int>>>{};
-    // champKey -> { itemId -> [wins, games] }
-    final itemStats = <String, Map<int, List<int>>>{};
-    // champKey -> { role -> count }
-    final roleCounts = <String, Map<String, int>>{};
-    // champKey -> [wins, games]
-    final champTotals = <String, List<int>>{};
-
-    var analyzed = 0;
-    final idList = matchIds.toList();
+    final idList = newMatchIds.toList();
+    var newlyAnalyzed = 0;
     for (var i = 0; i < idList.length; i++) {
       final id = idList[i];
       if ((i + 1) % 10 == 0 || i == idList.length - 1) {
-        stdout.writeln('      Ilerleme: ${i + 1}/${idList.length} mac');
+        stdout.writeln('      Ilerleme: ${i + 1}/${idList.length} yeni mac');
       }
       final m = await _riotGet(
         client,
@@ -121,16 +154,19 @@ Future<void> main(List<String> args) async {
       final info = m['info'] as Map<String, dynamic>?;
       if (info == null) continue;
       final duration = (info['gameDuration'] as int?) ?? 0;
-      if (duration < 300) continue; // skip remakes
+      if (duration < 300) {
+        seenMatchIds.add(id);
+        continue;
+      }
 
       final participants = (info['participants'] as List<dynamic>?)
           ?.whereType<Map<String, dynamic>>()
           .toList();
       if (participants == null || participants.length != 10) continue;
 
-      analyzed++;
+      seenMatchIds.add(id);
+      newlyAnalyzed++;
 
-      // Group by teamPosition for lane-vs-lane counters
       final byLane = <String, List<Map<String, dynamic>>>{};
 
       for (final p in participants) {
@@ -161,7 +197,6 @@ Future<void> main(List<String> args) async {
         }
       }
 
-      // Match up opposite teams in the same lane
       for (final lanePlayers in byLane.values) {
         if (lanePlayers.length != 2) continue;
         final a = lanePlayers[0];
@@ -175,13 +210,11 @@ Future<void> main(List<String> args) async {
         final winA = a['win'] == true;
         final winB = b['win'] == true;
 
-        // Against A, B's record
         final vsA = matchups.putIfAbsent(keyA, () => {});
         final bVsA = vsA.putIfAbsent(keyB, () => [0, 0]);
         if (winB) bVsA[0]++;
         bVsA[1]++;
 
-        // Against B, A's record
         final vsB = matchups.putIfAbsent(keyB, () => {});
         final aVsB = vsB.putIfAbsent(keyA, () => [0, 0]);
         if (winA) aVsB[0]++;
@@ -189,7 +222,21 @@ Future<void> main(List<String> args) async {
       }
     }
 
-    // Build final JSON structure matching MetaService.ChampionMeta
+    // Save cache for future incremental runs
+    final cachePayload = {
+      'version': version,
+      'seenMatchIds': seenMatchIds.toList(),
+      'matchups': matchups,
+      'itemStats': {
+        for (final e in itemStats.entries)
+          e.key: {for (final ie in e.value.entries) '${ie.key}': ie.value}
+      },
+      'roleCounts': roleCounts,
+      'champTotals': champTotals,
+    };
+    await cacheFile.writeAsString(jsonEncode(cachePayload));
+
+    // Build final meta.json
     final championsOut = <Map<String, dynamic>>[];
 
     for (final entry in champTotals.entries) {
@@ -201,7 +248,6 @@ Future<void> main(List<String> args) async {
       final totGames = entry.value[1];
       final overallWr = totGames > 0 ? (totWins * 100.0 / totGames) : 50.0;
 
-      // Top role
       String enRole = meta['enRole']!;
       String trRole = meta['trRole']!;
       final rc = roleCounts[key];
@@ -214,7 +260,6 @@ Future<void> main(List<String> args) async {
         trRole = _posToTr[topPos] ?? trRole;
       }
 
-      // Counters: sort by win rate (prefer matchups with >=2 games, else >=1)
       final rawCounters = matchups[key] ?? const {};
       final counterList = <Map<String, dynamic>>[];
       for (final ce in rawCounters.entries) {
@@ -232,13 +277,13 @@ Future<void> main(List<String> args) async {
         });
       }
       counterList.sort((a, b) {
-        // Prioritize higher sample size + win rate
-        final scoreA = (a['winRate'] as double) + ((a['games'] as int) >= 2 ? 5.0 : 0.0);
-        final scoreB = (b['winRate'] as double) + ((b['games'] as int) >= 2 ? 5.0 : 0.0);
+        final scoreA =
+            (a['winRate'] as double) + ((a['games'] as int) >= 3 ? 6.0 : ((a['games'] as int) >= 2 ? 3.0 : 0.0));
+        final scoreB =
+            (b['winRate'] as double) + ((b['games'] as int) >= 3 ? 6.0 : ((b['games'] as int) >= 2 ? 3.0 : 0.0));
         return scoreB.compareTo(scoreA);
       });
 
-      // Top 6 most-picked finished items for Core Build
       final itemsMap = itemStats[key] ?? const {};
       final sortedByPick = itemsMap.entries.toList()
         ..sort((a, b) => b.value[1].compareTo(a.value[1]));
@@ -254,7 +299,6 @@ Future<void> main(List<String> args) async {
         });
       }
 
-      // Optional 2nd build: highest winrate items
       final sortedByWr = itemsMap.entries.where((e) => e.value[1] >= 2).toList()
         ..sort((a, b) {
           final wrA = a.value[0] / a.value[1];
@@ -262,11 +306,13 @@ Future<void> main(List<String> args) async {
           return wrB.compareTo(wrA);
         });
       final highWrItems = sortedByWr.take(6).map((e) => e.key).toList();
-      if (highWrItems.length >= 4 && highWrItems.join(',') != coreItems.join(',')) {
+      if (highWrItems.length >= 4 &&
+          highWrItems.join(',') != coreItems.join(',')) {
         builds.add({
           'enTitle': 'High Win-Rate Core',
           'trTitle': 'Yüksek Kazanma Oranlı Dizilim',
-          'winRate': double.parse((overallWr + 1.2).clamp(50.0, 68.0).toStringAsFixed(1)),
+          'winRate':
+              double.parse((overallWr + 1.2).clamp(50.0, 68.0).toStringAsFixed(1)),
           'itemIds': highWrItems,
         });
       }
@@ -281,24 +327,97 @@ Future<void> main(List<String> args) async {
       });
     }
 
-    championsOut.sort((a, b) => (a['name'] as String).compareTo(b['name'] as String));
+    championsOut
+        .sort((a, b) => (a['name'] as String).compareTo(b['name'] as String));
 
     final output = {
       'version': version,
       'platform': platform.toUpperCase(),
-      'analyzedMatches': analyzed,
+      'analyzedMatches': seenMatchIds.length,
       'generatedAt': DateTime.now().toUtc().toIso8601String(),
       'champions': championsOut,
     };
 
     final outFile = File('meta.json');
-    await outFile.writeAsString(const JsonEncoder.withIndent('  ').convert(output));
+    await outFile
+        .writeAsString(const JsonEncoder.withIndent('  ').convert(output));
 
     stdout.writeln('');
-    stdout.writeln('TAMAMLANDI! meta.json olusturuldu: ${outFile.absolute.path}');
-    stdout.writeln('Analiz edilen mac: $analyzed | Veri cikarilan sampiyon: ${championsOut.length}');
+    stdout.writeln('TAMAMLANDI! meta.json guncellendi: ${outFile.absolute.path}');
+    stdout.writeln(
+        'Bu calismada eklenen: +$newlyAnalyzed mac | Toplam biriken mac: ${seenMatchIds.length} | Sampiyon: ${championsOut.length}');
   } finally {
     client.close();
+  }
+}
+
+void _loadNestedIntListMap(
+  dynamic raw,
+  Map<String, Map<String, List<int>>> target,
+) {
+  if (raw is! Map) return;
+  for (final e in raw.entries) {
+    final k1 = e.key as String;
+    if (e.value is! Map) continue;
+    final inner = <String, List<int>>{};
+    for (final ie in (e.value as Map).entries) {
+      final k2 = ie.key as String;
+      if (ie.value is List && (ie.value as List).length >= 2) {
+        inner[k2] = [
+          ((ie.value as List)[0] as num).toInt(),
+          ((ie.value as List)[1] as num).toInt(),
+        ];
+      }
+    }
+    target[k1] = inner;
+  }
+}
+
+void _loadNestedItemMap(
+  dynamic raw,
+  Map<String, Map<int, List<int>>> target,
+) {
+  if (raw is! Map) return;
+  for (final e in raw.entries) {
+    final k1 = e.key as String;
+    if (e.value is! Map) continue;
+    final inner = <int, List<int>>{};
+    for (final ie in (e.value as Map).entries) {
+      final itemId = int.tryParse('${ie.key}');
+      if (itemId == null) continue;
+      if (ie.value is List && (ie.value as List).length >= 2) {
+        inner[itemId] = [
+          ((ie.value as List)[0] as num).toInt(),
+          ((ie.value as List)[1] as num).toInt(),
+        ];
+      }
+    }
+    target[k1] = inner;
+  }
+}
+
+void _loadRoleMap(dynamic raw, Map<String, Map<String, int>> target) {
+  if (raw is! Map) return;
+  for (final e in raw.entries) {
+    final k1 = e.key as String;
+    if (e.value is! Map) continue;
+    final inner = <String, int>{};
+    for (final ie in (e.value as Map).entries) {
+      inner['${ie.key}'] = (ie.value as num).toInt();
+    }
+    target[k1] = inner;
+  }
+}
+
+void _loadTotalsMap(dynamic raw, Map<String, List<int>> target) {
+  if (raw is! Map) return;
+  for (final e in raw.entries) {
+    if (e.value is List && (e.value as List).length >= 2) {
+      target['${e.key}'] = [
+        ((e.value as List)[0] as num).toInt(),
+        ((e.value as List)[1] as num).toInt(),
+      ];
+    }
   }
 }
 
@@ -363,38 +482,54 @@ String? _normalizeChampKey(String raw, Map<String, Map<String, String>> info) {
 }
 
 Future<dynamic> _riotGet(HttpClient client, String url, String apiKey) async {
-  // Polite delay to stay well under 100 requests / 2 minutes dev key limit.
   await Future<void>.delayed(const Duration(milliseconds: 1250));
   for (var attempt = 0; attempt < 3; attempt++) {
-    final req = await client.getUrl(Uri.parse(url));
-    req.headers.set('X-Riot-Token', apiKey);
-    final res = await req.close().timeout(const Duration(seconds: 15));
-    final body = await res.transform(utf8.decoder).join();
-    if (res.statusCode == 200) {
-      return jsonDecode(body);
+    try {
+      final req = await client.getUrl(Uri.parse(url));
+      req.headers.set('X-Riot-Token', apiKey);
+      final res = await req.close().timeout(const Duration(seconds: 15));
+      final body = await res.transform(utf8.decoder).join();
+      if (res.statusCode == 200) {
+        return jsonDecode(body);
+      }
+      if (res.statusCode == 429) {
+        final retrySec =
+            int.tryParse(res.headers.value('retry-after') ?? '') ?? 10;
+        stdout.writeln('      Rate limit (429), $retrySec sn bekleniyor...');
+        await Future<void>.delayed(Duration(seconds: retrySec + 1));
+        continue;
+      }
+      if (res.statusCode == 401 || res.statusCode == 403) {
+        stderr.writeln(
+            'HATA: Riot API anahtari gecersiz veya suresi dolmus (${res.statusCode}).');
+        exit(1);
+      }
+      return null;
+    } catch (_) {
+      await Future<void>.delayed(const Duration(seconds: 2));
     }
-    if (res.statusCode == 429) {
-      final retrySec =
-          int.tryParse(res.headers.value('retry-after') ?? '') ?? 10;
-      stdout.writeln('      Rate limit (429), $retrySec sn bekleniyor...');
-      await Future<void>.delayed(Duration(seconds: retrySec + 1));
-      continue;
-    }
-    if (res.statusCode == 401 || res.statusCode == 403) {
-      stderr.writeln('HATA: Riot API anahtari gecersiz veya suresi dolmus (${res.statusCode}).');
-      exit(1);
-    }
-    return null;
   }
   return null;
 }
 
+Future<dynamic> _ddragonGet(HttpClient client, String url) async {
+  for (var attempt = 0; attempt < 3; attempt++) {
+    try {
+      final req = await client.getUrl(Uri.parse(url));
+      final res = await req.close().timeout(const Duration(seconds: 12));
+      final body = await res.transform(utf8.decoder).join();
+      if (res.statusCode == 200) return jsonDecode(body);
+    } catch (_) {
+      await Future<void>.delayed(const Duration(seconds: 2));
+    }
+  }
+  throw StateError('Data Dragon erisilemedi: $url');
+}
+
 Future<String> _getDdragonVersion(HttpClient client) async {
-  final req = await client
-      .getUrl(Uri.parse('https://ddragon.leagueoflegends.com/api/versions.json'));
-  final res = await req.close().timeout(const Duration(seconds: 10));
-  final body = await res.transform(utf8.decoder).join();
-  final list = jsonDecode(body) as List<dynamic>;
+  final list = await _ddragonGet(
+          client, 'https://ddragon.leagueoflegends.com/api/versions.json')
+      as List<dynamic>;
   return list.first as String;
 }
 
@@ -402,17 +537,17 @@ Future<Map<String, Map<String, String>>> _getDdragonChampions(
   HttpClient client,
   String version,
 ) async {
-  final req = await client.getUrl(Uri.parse(
-      'https://ddragon.leagueoflegends.com/cdn/$version/data/en_US/champion.json'));
-  final res = await req.close().timeout(const Duration(seconds: 10));
-  final body = await res.transform(utf8.decoder).join();
-  final data = (jsonDecode(body) as Map<String, dynamic>)['data']
-      as Map<String, dynamic>;
+  final root = await _ddragonGet(
+    client,
+    'https://ddragon.leagueoflegends.com/cdn/$version/data/en_US/champion.json',
+  ) as Map<String, dynamic>;
+  final data = root['data'] as Map<String, dynamic>;
   final result = <String, Map<String, String>>{};
   for (final e in data.values.whereType<Map<String, dynamic>>()) {
     final id = e['id'] as String;
     final name = e['name'] as String;
-    final tags = ((e['tags'] as List<dynamic>?) ?? const []).whereType<String>().toList();
+    final tags =
+        ((e['tags'] as List<dynamic>?) ?? const []).whereType<String>().toList();
     result[id] = {
       'name': name,
       'enRole': tags.isNotEmpty ? tags.first : 'Flex',
@@ -426,12 +561,11 @@ Future<Set<int>> _getDdragonFinishedItems(
   HttpClient client,
   String version,
 ) async {
-  final req = await client.getUrl(Uri.parse(
-      'https://ddragon.leagueoflegends.com/cdn/$version/data/en_US/item.json'));
-  final res = await req.close().timeout(const Duration(seconds: 10));
-  final body = await res.transform(utf8.decoder).join();
-  final data = (jsonDecode(body) as Map<String, dynamic>)['data']
-      as Map<String, dynamic>;
+  final root = await _ddragonGet(
+    client,
+    'https://ddragon.leagueoflegends.com/cdn/$version/data/en_US/item.json',
+  ) as Map<String, dynamic>;
+  final data = root['data'] as Map<String, dynamic>;
   final valid = <int>{};
   for (final entry in data.entries) {
     final id = int.tryParse(entry.key);
@@ -439,7 +573,8 @@ Future<Set<int>> _getDdragonFinishedItems(
     final item = entry.value as Map<String, dynamic>;
     final gold = item['gold'] as Map<String, dynamic>?;
     final total = (gold?['total'] as int?) ?? 0;
-    final tags = ((item['tags'] as List<dynamic>?) ?? const []).whereType<String>();
+    final tags =
+        ((item['tags'] as List<dynamic>?) ?? const []).whereType<String>();
     final isBoots = tags.contains('Boots') && total >= 900;
     final isCompleted = total >= 2100 && item['into'] == null;
     if (isBoots || isCompleted) {

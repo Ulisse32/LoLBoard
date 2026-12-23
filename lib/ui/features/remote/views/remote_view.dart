@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/i18n.dart';
-import '../../../core/legal_footer.dart';
 import '../view_models/remote_view_model.dart';
 import 'champ_select_view.dart';
 import 'qr_scan_view.dart';
@@ -54,18 +53,11 @@ class _RemoteViewState extends State<RemoteView> {
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
-          listenable: widget.vm,
-          builder: (context, _) => Column(
-            children: [
-              Expanded(
-                child: widget.vm.status == RemoteStatus.connected
-                    ? _connectedBody()
-                    : _connectBody(),
-              ),
-              const LegalFooter(),
-            ],
-          ),
-        );
+      listenable: widget.vm,
+      builder: (context, _) => widget.vm.status == RemoteStatus.connected
+          ? _connectedBody()
+          : _connectBody(),
+    );
   }
 
   String? _errorText() {

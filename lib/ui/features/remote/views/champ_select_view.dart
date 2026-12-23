@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 
 import '../../../../data/services/ddragon_service.dart';
+import '../../../../data/services/meta_service.dart';
 import '../../../core/i18n.dart';
 import '../view_models/remote_view_model.dart';
 
-/// Champion select on the phone: teams, bans, search, hover and lock/ban.
+/// Champion select on the phone: teams, bans, optional compact counter strip,
+/// full champion grid, search, hover and lock/ban.
 /// Player names are intentionally never shown.
 class ChampSelectView extends StatefulWidget {
   const ChampSelectView({super.key, required this.vm});
@@ -19,6 +21,29 @@ class _ChampSelectViewState extends State<ChampSelectView> {
   final TextEditingController _search = TextEditingController();
   int? _picked;
   int? _lastActionId;
+  int? _focusedEnemyChampId;
+  bool _showCounters = true;
+  Map<String, ChampionMeta> _metaByKey = const {};
+
+  @override
+  void initState() {
+    super.initState();
+    _loadMeta();
+  }
+
+  Future<void> _loadMeta() async {
+    try {
+      final list = await MetaService.loadMeta();
+      if (!mounted) return;
+      setState(() {
+        _metaByKey = {
+          for (final c in list) c.championKey.toLowerCase(): c,
+        };
+      });
+    } catch (_) {
+      // Meta is optional; champ select works without it.
+    }
+  }
 
   @override
   void dispose() {
@@ -26,7 +51,7 @@ class _ChampSelectViewState extends State<ChampSelectView> {
     super.dispose();
   }
 
-  Widget _icon(int id, {double size = 40, bool highlight = false}) {
+  Widget _icon(int id, {double size = 34, bool highlight = false}) {
     final catalog = widget.vm.catalog;
     Widget child;
     if (id <= 0) {
@@ -35,7 +60,7 @@ class _ChampSelectViewState extends State<ChampSelectView> {
         height: size,
         color: Colors.white12,
         alignment: Alignment.center,
-        child: const Text('?'),
+        child: const Text('?', style: TextStyle(fontSize: 12)),
       );
     } else {
       final champ = catalog?.byKey[id];
@@ -48,14 +73,20 @@ class _ChampSelectViewState extends State<ChampSelectView> {
           errorBuilder: (_, __, ___) => SizedBox(
             width: size,
             height: size,
-            child: Center(child: Text(champ.name, textAlign: TextAlign.center)),
+            child: Center(
+              child: Text(
+                champ.name,
+                textAlign: TextAlign.center,
+                style: const TextStyle(fontSize: 9),
+              ),
+            ),
           ),
         );
       } else {
         child = SizedBox(
           width: size,
           height: size,
-          child: Center(child: Text('$id')),
+          child: Center(child: Text('$id', style: const TextStyle(fontSize: 10))),
         );
       }
     }
@@ -85,36 +116,242 @@ class _ChampSelectViewState extends State<ChampSelectView> {
     }
   }
 
-  Widget _teamRow(List team, int localCell, {required bool mine}) {
+  Widget _teamRow(
+    List team,
+    int localCell, {
+    required bool mine,
+    int? activeEnemyChampId,
+  }) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         for (final p in team)
-          Padding(
-            padding: const EdgeInsets.all(2),
-            child: _icon(
-              (((p['champ'] as int?) ?? 0) > 0
+          Builder(
+            builder: (context) {
+              final champId = (((p['champ'] as int?) ?? 0) > 0
                       ? p['champ'] as int?
                       : p['intent'] as int?) ??
-                  0,
-              highlight: mine && p['cell'] == localCell,
-            ),
+                  0;
+              final isHighlighted = mine
+                  ? p['cell'] == localCell
+                  : (champId > 0 && champId == activeEnemyChampId);
+              final iconWidget =
+                  _icon(champId, size: 32, highlight: isHighlighted);
+              return Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 1),
+                child: (!mine && champId > 0)
+                    ? GestureDetector(
+                        onTap: () => setState(() {
+                          _focusedEnemyChampId = champId;
+                          _showCounters = true;
+                        }),
+                        child: iconWidget,
+                      )
+                    : iconWidget,
+              );
+            },
           ),
       ],
     );
   }
 
-  Widget _banRow(String label, List bans) {
-    final ids = bans.whereType<int>().where((b) => b > 0).toList();
-    return Row(
-      children: [
-        Text('$label: ', style: Theme.of(context).textTheme.labelMedium),
-        for (final b in ids)
-          Padding(
-            padding: const EdgeInsets.only(right: 4),
-            child: Opacity(opacity: 0.6, child: _icon(b, size: 28)),
+  Widget _bansCompact(List myBans, List theirBans) {
+    final myIds = myBans.whereType<int>().where((b) => b > 0).toList();
+    final theirIds = theirBans.whereType<int>().where((b) => b > 0).toList();
+    if (myIds.isEmpty && theirIds.isEmpty) return const SizedBox.shrink();
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 3),
+      child: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: Row(
+          children: [
+            if (myIds.isNotEmpty) ...[
+              Text('${t('Bans', 'Ban')}: ',
+                  style: Theme.of(context).textTheme.labelSmall),
+              for (final b in myIds)
+                Padding(
+                  padding: const EdgeInsets.only(right: 3),
+                  child: Opacity(opacity: 0.6, child: _icon(b, size: 22)),
+                ),
+            ],
+            if (myIds.isNotEmpty && theirIds.isNotEmpty)
+              const SizedBox(width: 10),
+            if (theirIds.isNotEmpty) ...[
+              Text('${t('Enemy', 'Rakip')}: ',
+                  style: Theme.of(context).textTheme.labelSmall),
+              for (final b in theirIds)
+                Padding(
+                  padding: const EdgeInsets.only(right: 3),
+                  child: Opacity(opacity: 0.6, child: _icon(b, size: 22)),
+                ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  int? _resolveTargetEnemy(List myTeam, List theirTeam, int localCell) {
+    final catalog = widget.vm.catalog;
+    if (catalog == null || _metaByKey.isEmpty) return null;
+
+    final enemyPicks = <Map<String, dynamic>>[];
+    for (final p in theirTeam.whereType<Map>()) {
+      final cid = (p['champ'] as int?) ?? 0;
+      if (cid > 0) {
+        enemyPicks.add({
+          'champ': cid,
+          'pos': (p['pos'] as String?) ?? '',
+        });
+      }
+    }
+    if (enemyPicks.isEmpty) return null;
+
+    if (_focusedEnemyChampId != null &&
+        enemyPicks.any((e) => e['champ'] == _focusedEnemyChampId)) {
+      return _focusedEnemyChampId;
+    }
+
+    String myPos = '';
+    for (final p in myTeam.whereType<Map>()) {
+      if (p['cell'] == localCell) {
+        myPos = (p['pos'] as String?) ?? '';
+        break;
+      }
+    }
+
+    if (myPos.isNotEmpty) {
+      for (final e in enemyPicks) {
+        if (e['pos'] == myPos) return e['champ'] as int;
+      }
+    }
+
+    for (final e in enemyPicks) {
+      final cid = e['champ'] as int;
+      final champ = catalog.byKey[cid];
+      if (champ != null) {
+        final meta = _metaByKey[champ.id.toLowerCase()];
+        if (meta != null && meta.counters.isNotEmpty) return cid;
+      }
+    }
+
+    return enemyPicks.first['champ'] as int;
+  }
+
+  Champion? _findCatalogChampByKey(String key) {
+    final catalog = widget.vm.catalog;
+    if (catalog == null) return null;
+    final low = key.toLowerCase();
+    for (final c in catalog.champions) {
+      if (c.id.toLowerCase() == low) return c;
+    }
+    return null;
+  }
+
+  /// Compact, optional, collapsible 1-row suggestion strip.
+  /// Never hides or restricts the full champion list below.
+  Widget _counterStrip({
+    required int? enemyChampId,
+    required bool canHoverPick,
+    required bool showAll,
+    required Set<int> selectable,
+  }) {
+    if (enemyChampId == null) return const SizedBox.shrink();
+    final catalog = widget.vm.catalog;
+    if (catalog == null) return const SizedBox.shrink();
+    final enemyChamp = catalog.byKey[enemyChampId];
+    if (enemyChamp == null) return const SizedBox.shrink();
+    final meta = _metaByKey[enemyChamp.id.toLowerCase()];
+    if (meta == null || meta.counters.isEmpty) return const SizedBox.shrink();
+
+    final cs = Theme.of(context).colorScheme;
+
+    if (!_showCounters) {
+      return Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
+        child: Align(
+          alignment: Alignment.centerLeft,
+          child: TextButton.icon(
+            style: TextButton.styleFrom(
+              visualDensity: VisualDensity.compact,
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 0),
+            ),
+            onPressed: () => setState(() => _showCounters = true),
+            icon: const Icon(Icons.lightbulb_outline, size: 16),
+            label: Text(
+              t('Show counters vs ${enemyChamp.name}',
+                  '${enemyChamp.name} counter önerilerini göster'),
+              style: const TextStyle(fontSize: 12),
+            ),
           ),
-      ],
+        ),
+      );
+    }
+
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(10, 4, 4, 4),
+      color: cs.surfaceContainerHighest.withOpacity(0.4),
+      child: Row(
+        children: [
+          Text(
+            'vs ${enemyChamp.name}:',
+            style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                  fontWeight: FontWeight.bold,
+                  color: cs.primary,
+                ),
+          ),
+          const SizedBox(width: 6),
+          Expanded(
+            child: SizedBox(
+              height: 34,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                itemCount: meta.counters.length,
+                separatorBuilder: (_, __) => const SizedBox(width: 6),
+                itemBuilder: (context, index) {
+                  final ctr = meta.counters[index];
+                  final catalogChamp = _findCatalogChampByKey(ctr.championKey);
+                  final champKey = catalogChamp?.key ?? 0;
+                  final isPickable =
+                      champKey > 0 && (showAll || selectable.contains(champKey));
+                  final wrColor =
+                      ctr.winRate >= 53.0 ? Colors.greenAccent : cs.primary;
+
+                  return ActionChip(
+                    visualDensity: VisualDensity.compact,
+                    padding: const EdgeInsets.symmetric(horizontal: 4),
+                    avatar: champKey > 0
+                        ? ClipRRect(
+                            borderRadius: BorderRadius.circular(10),
+                            child: _icon(champKey, size: 20),
+                          )
+                        : null,
+                    label: Text(
+                      '${catalogChamp?.name ?? ctr.name} %${ctr.winRate.toStringAsFixed(1)}',
+                      style: TextStyle(fontSize: 11, color: wrColor),
+                    ),
+                    onPressed: (canHoverPick && isPickable)
+                        ? () {
+                            setState(() => _picked = champKey);
+                            widget.vm.hover(champKey);
+                          }
+                        : null,
+                  );
+                },
+              ),
+            ),
+          ),
+          IconButton(
+            tooltip: t('Hide', 'Gizle'),
+            visualDensity: VisualDensity.compact,
+            iconSize: 16,
+            onPressed: () => setState(() => _showCounters = false),
+            icon: const Icon(Icons.close),
+          ),
+        ],
+      ),
     );
   }
 
@@ -142,8 +379,12 @@ class _ChampSelectViewState extends State<ChampSelectView> {
     final localCell = (cs['localCell'] as int?) ?? -1;
     final selected = _picked ?? ((mine?['championId'] as int?) ?? 0);
 
+    final myTeam = (cs['myTeam'] as List?) ?? const [];
+    final theirTeam = (cs['theirTeam'] as List?) ?? const [];
+    final targetEnemyChampId = _resolveTargetEnemy(myTeam, theirTeam, localCell);
+
     final catalog = vm.catalog;
-    // The client's ban list is unreliable (can be tiny), so bans show everyone.
+    // Always show all selectable champions (never filtered by counters).
     final showAll = anyChampion || isBan || selectable.length < 20;
     final query = _search.text.trim().toLowerCase();
     final champs = (catalog?.champions ?? const <Champion>[])
@@ -154,12 +395,12 @@ class _ChampSelectViewState extends State<ChampSelectView> {
     return Column(
       children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
+          padding: const EdgeInsets.fromLTRB(12, 4, 12, 4),
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(_timerPhase(timer?['phase'] as String?),
-                  style: Theme.of(context).textTheme.titleMedium),
+                  style: Theme.of(context).textTheme.titleSmall),
               Text(
                 mine == null
                     ? t('Waiting for your turn', 'Sıranı bekle')
@@ -172,24 +413,28 @@ class _ChampSelectViewState extends State<ChampSelectView> {
                 ),
               ),
               if (timer?['infinite'] != true)
-                Text('${secs}s', style: Theme.of(context).textTheme.titleMedium),
+                Text('${secs}s', style: Theme.of(context).textTheme.titleSmall),
             ],
           ),
         ),
-        _teamRow((cs['myTeam'] as List?) ?? const [], localCell, mine: true),
-        const SizedBox(height: 4),
-        _teamRow((cs['theirTeam'] as List?) ?? const [], localCell, mine: false),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              _banRow(t('Your bans', 'Banların'), (cs['myBans'] as List?) ?? const []),
-              const SizedBox(height: 4),
-              _banRow(t('Enemy bans', 'Rakip banları'), (cs['theirBans'] as List?) ?? const []),
-            ],
-          ),
+        _teamRow(myTeam, localCell, mine: true),
+        _teamRow(
+          theirTeam,
+          localCell,
+          mine: false,
+          activeEnemyChampId: targetEnemyChampId,
         ),
+        _bansCompact(
+          (cs['myBans'] as List?) ?? const [],
+          (cs['theirBans'] as List?) ?? const [],
+        ),
+        if (!isBan)
+          _counterStrip(
+            enemyChampId: targetEnemyChampId,
+            canHoverPick: mine != null && !isBan,
+            showAll: showAll,
+            selectable: selectable,
+          ),
         const Divider(height: 1),
         Expanded(child: _pickerArea(mine, champs, selected, isBan)),
       ],
@@ -218,7 +463,8 @@ class _ChampSelectViewState extends State<ChampSelectView> {
             ? Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(t('Could not load champion list.', 'Şampiyon listesi yüklenemedi.')),
+                  Text(t('Could not load champion list.',
+                      'Şampiyon listesi yüklenemedi.')),
                   TextButton(
                     onPressed: vm.loadCatalog,
                     child: Text(t('Retry', 'Tekrar dene')),
@@ -231,15 +477,25 @@ class _ChampSelectViewState extends State<ChampSelectView> {
     return Column(
       children: [
         Padding(
-          padding: const EdgeInsets.all(8),
+          padding: const EdgeInsets.fromLTRB(8, 6, 8, 6),
           child: TextField(
             controller: _search,
             onChanged: (_) => setState(() {}),
             decoration: InputDecoration(
-              prefixIcon: const Icon(Icons.search),
+              prefixIcon: const Icon(Icons.search, size: 20),
+              suffixIcon: _search.text.isNotEmpty
+                  ? IconButton(
+                      icon: const Icon(Icons.clear, size: 18),
+                      onPressed: () {
+                        _search.clear();
+                        setState(() {});
+                      },
+                    )
+                  : null,
               hintText: t('Search champion', 'Şampiyon ara'),
               border: const OutlineInputBorder(),
               isDense: true,
+              contentPadding: const EdgeInsets.symmetric(vertical: 8),
             ),
           ),
         ),
@@ -262,7 +518,7 @@ class _ChampSelectViewState extends State<ChampSelectView> {
                 },
                 child: Column(
                   children: [
-                    _icon(c.key, size: 56, highlight: selected == c.key),
+                    _icon(c.key, size: 52, highlight: selected == c.key),
                     Text(
                       c.name,
                       maxLines: 1,
@@ -284,10 +540,10 @@ class _ChampSelectViewState extends State<ChampSelectView> {
             ),
           ),
         Padding(
-          padding: const EdgeInsets.all(12),
+          padding: const EdgeInsets.fromLTRB(12, 6, 12, 10),
           child: SizedBox(
             width: double.infinity,
-            height: 52,
+            height: 48,
             child: FilledButton(
               style: FilledButton.styleFrom(
                 backgroundColor: isBan ? Colors.redAccent : Colors.green,
@@ -295,7 +551,7 @@ class _ChampSelectViewState extends State<ChampSelectView> {
               onPressed: selected > 0 ? () => vm.lock(selected) : null,
               child: Text(
                 isBan ? t('BAN', 'YASAKLA') : t('LOCK IN', 'KİLİTLE'),
-                style: const TextStyle(fontSize: 20),
+                style: const TextStyle(fontSize: 18),
               ),
             ),
           ),
