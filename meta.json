@@ -1,0 +1,6162 @@
+{
+  "version": "16.24.1",
+  "platform": "EUW1",
+  "analyzedMatches": 60,
+  "generatedAt": "2026-12-23T09:47:02.744122Z",
+  "champions": [
+    {
+      "championKey": "Aatrox",
+      "name": "Aatrox",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            6333,
+            3047,
+            3071
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ahri",
+      "name": "Ahri",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Brand",
+          "name": "Brand",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 70.0,
+          "itemIds": [
+            3171,
+            2503,
+            3157,
+            3118,
+            4629,
+            3100
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3100,
+            3157,
+            3118,
+            4629,
+            3171,
+            2503
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Akali",
+      "name": "Akali",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viktor",
+          "name": "Viktor",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Pantheon",
+          "name": "Pantheon",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zeri",
+          "name": "Zeri",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            3146,
+            3175,
+            4645,
+            3157,
+            4646,
+            3173
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 61.2,
+          "itemIds": [
+            3157,
+            4645,
+            3146,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Akshan",
+      "name": "Akshan",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Gragas",
+          "name": "Gragas",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3036,
+            6676
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Alistar",
+      "name": "Alistar",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Soraka",
+          "name": "Soraka",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rell",
+          "name": "Rell",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Seraphine",
+          "name": "Seraphine",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Senna",
+          "name": "Senna",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sona",
+          "name": "Sona",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 40.0,
+          "itemIds": [
+            3050,
+            3009,
+            2525,
+            3190,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ambessa",
+      "name": "Ambessa",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kled",
+          "name": "Kled",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Pantheon",
+          "name": "Pantheon",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Gnar",
+          "name": "Gnar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Tryndamere",
+          "name": "Tryndamere",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 20.0,
+          "itemIds": [
+            6692,
+            3161,
+            3047,
+            6695,
+            6333,
+            2517
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Anivia",
+      "name": "Anivia",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Xerath",
+          "name": "Xerath",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Tryndamere",
+          "name": "Tryndamere",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            6657,
+            3118,
+            3170,
+            3047,
+            3157,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Annie",
+      "name": "Annie",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Zoe",
+          "name": "Zoe",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Cassiopeia",
+          "name": "Cassiopeia",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3175,
+            3118,
+            4645,
+            3152,
+            3135
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Aphelios",
+      "name": "Aphelios",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Corki",
+          "name": "Corki",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Malzahar",
+          "name": "Malzahar",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kaisa",
+          "name": "Kai'Sa",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            3031,
+            6676,
+            2523,
+            3033,
+            3095,
+            3036
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ashe",
+      "name": "Ashe",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Olaf",
+          "name": "Olaf",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yasuo",
+          "name": "Yasuo",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            2523,
+            3046,
+            3033,
+            3031
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "AurelionSol",
+      "name": "Aurelion Sol",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Kaisa",
+          "name": "Kai'Sa",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Veigar",
+          "name": "Veigar",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kalista",
+          "name": "Kalista",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 75.0,
+          "itemIds": [
+            3116,
+            6653,
+            2503,
+            8010
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Aurora",
+      "name": "Aurora",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Briar",
+          "name": "Briar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Darius",
+          "name": "Darius",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Locke",
+          "name": "Locke",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            4646,
+            4645,
+            3020,
+            3175,
+            3137,
+            3089
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Azir",
+      "name": "Azir",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3175,
+            3089,
+            2510,
+            3115
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Bard",
+      "name": "Bard",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Lux",
+          "name": "Lux",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Neeko",
+          "name": "Neeko",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 71.4,
+          "itemIds": [
+            3742,
+            3009,
+            3190,
+            3222,
+            3111,
+            3050
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3222,
+            3111,
+            3009,
+            3190,
+            3742
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Belveth",
+      "name": "Bel'Veth",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Kindred",
+          "name": "Kindred",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3047,
+            6673,
+            3036,
+            3026,
+            6672
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Blitzcrank",
+      "name": "Blitzcrank",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rakan",
+          "name": "Rakan",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3009,
+            3109,
+            3190,
+            3742,
+            8020
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Brand",
+      "name": "Brand",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Ahri",
+          "name": "Ahri",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            6653,
+            4645,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Braum",
+      "name": "Braum",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Karma",
+          "name": "Karma",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            2524,
+            3109,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Briar",
+      "name": "Briar",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Viego",
+          "name": "Viego",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Aurora",
+          "name": "Aurora",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Malzahar",
+          "name": "Malzahar",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3748,
+            3111,
+            3071,
+            6333,
+            6672
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Caitlyn",
+      "name": "Caitlyn",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Aphelios",
+          "name": "Aphelios",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 42.9,
+          "itemIds": [
+            3031,
+            2523,
+            3036,
+            3032,
+            3033
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3031,
+            3036,
+            3032,
+            2523
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Camille",
+      "name": "Camille",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Olaf",
+          "name": "Olaf",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "Volibear",
+          "name": "Volibear",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Warwick",
+          "name": "Warwick",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yorick",
+          "name": "Yorick",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jax",
+          "name": "Jax",
+          "winRate": 66.7,
+          "games": 3
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 42.9,
+          "itemIds": [
+            3078,
+            3074,
+            3111,
+            3053,
+            6333,
+            3173
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            6333,
+            3173,
+            3078,
+            3111,
+            3074,
+            3053
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Cassiopeia",
+      "name": "Cassiopeia",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Annie",
+          "name": "Annie",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Irelia",
+          "name": "Irelia",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 40.0,
+          "itemIds": [
+            3116,
+            6657,
+            3152,
+            3173,
+            2503,
+            6653
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            6657,
+            3152,
+            3173,
+            2503,
+            3116
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Chogath",
+      "name": "Cho'Gath",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Gragas",
+          "name": "Gragas",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3047,
+            3084,
+            4633,
+            3152,
+            3143,
+            4401
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Corki",
+      "name": "Corki",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "MissFortune",
+          "name": "Miss Fortune",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Aphelios",
+          "name": "Aphelios",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 40.0,
+          "itemIds": [
+            3078,
+            3036,
+            3042,
+            3508,
+            2523,
+            3031
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3042,
+            3508,
+            3078,
+            3036
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Darius",
+      "name": "Darius",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Aurora",
+          "name": "Aurora",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3047,
+            6631,
+            3053,
+            3142,
+            3742,
+            2504
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Diana",
+      "name": "Diana",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 83.3,
+          "itemIds": [
+            3100,
+            3020,
+            2510,
+            4645,
+            4646,
+            3110
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            2510,
+            4645,
+            3100,
+            3020,
+            4646
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "DrMundo",
+      "name": "Dr. Mundo",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "KSante",
+          "name": "K'Sante",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jax",
+          "name": "Jax",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3084,
+            3083,
+            3047,
+            3143
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ekko",
+      "name": "Ekko",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Skarner",
+          "name": "Skarner",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            2510,
+            3115,
+            3111,
+            3157,
+            3089,
+            3135
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Elise",
+      "name": "Elise",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zyra",
+          "name": "Zyra",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rumble",
+          "name": "Rumble",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            4645,
+            3100,
+            3089,
+            3020,
+            3135,
+            4629
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ezreal",
+      "name": "Ezreal",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ahri",
+          "name": "Ahri",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Katarina",
+          "name": "Katarina",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "KogMaw",
+          "name": "Kog'Maw",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 44.4,
+          "itemIds": [
+            3078,
+            3042,
+            3161,
+            2517,
+            3004,
+            3146
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3004,
+            2517,
+            3146,
+            3078,
+            3042,
+            3161
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Fiddlesticks",
+      "name": "Fiddlesticks",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3118,
+            3175,
+            6653
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Fiora",
+      "name": "Fiora",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rengar",
+          "name": "Rengar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Gnar",
+          "name": "Gnar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 25.0,
+          "itemIds": [
+            3074,
+            6333,
+            2517,
+            3111,
+            6697,
+            3071
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            6333,
+            3074,
+            2517,
+            3111
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Fizz",
+      "name": "Fizz",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Diana",
+          "name": "Diana",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3115,
+            2510,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Galio",
+      "name": "Galio",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 20.0,
+          "itemIds": [
+            3152,
+            4005,
+            3173,
+            3175,
+            6664,
+            3157
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Gnar",
+      "name": "Gnar",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Sion",
+          "name": "Sion",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3078,
+            3053,
+            3047,
+            3111,
+            3091,
+            3143
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 67.9,
+          "itemIds": [
+            3111,
+            3091,
+            3143,
+            3053,
+            3078,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Gragas",
+      "name": "Gragas",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Chogath",
+          "name": "Cho'Gath",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akshan",
+          "name": "Akshan",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3158,
+            3157,
+            4629,
+            3152,
+            6655,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Graves",
+      "name": "Graves",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Qiyana",
+          "name": "Qiyana",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            6676,
+            3142,
+            6673,
+            3036,
+            3031,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Gwen",
+      "name": "Gwen",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Yorick",
+          "name": "Yorick",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            4645,
+            2510
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Hecarim",
+      "name": "Hecarim",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Qiyana",
+          "name": "Qiyana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            6333,
+            3071,
+            6697,
+            3156,
+            3111,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Irelia",
+      "name": "Irelia",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Cassiopeia",
+          "name": "Cassiopeia",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3153,
+            3111,
+            3091,
+            6333,
+            3139,
+            3168
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ivern",
+      "name": "Ivern",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            6617,
+            3107,
+            3158,
+            6616
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Janna",
+      "name": "Janna",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "Renata",
+          "name": "Renata Glasc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Karma",
+          "name": "Karma",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Senna",
+          "name": "Senna",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 28.6,
+          "itemIds": [
+            3009,
+            6617,
+            6616,
+            3107,
+            3504
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "JarvanIV",
+      "name": "Jarvan IV",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Qiyana",
+          "name": "Qiyana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Lulu",
+          "name": "Lulu",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Talon",
+          "name": "Talon",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viego",
+          "name": "Viego",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Taliyah",
+          "name": "Taliyah",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 11.1,
+          "itemIds": [
+            3111,
+            6698,
+            6692,
+            3071,
+            6333,
+            3026
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Jax",
+      "name": "Jax",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "DrMundo",
+          "name": "Dr. Mundo",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Renekton",
+          "name": "Renekton",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 33.3,
+          "games": 3
+        },
+        {
+          "championKey": "Vayne",
+          "name": "Vayne",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3078,
+            3111,
+            6631,
+            3158,
+            3153,
+            3053
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            6631,
+            3078,
+            3111,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Jayce",
+      "name": "Jayce",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "KSante",
+          "name": "K'Sante",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Olaf",
+          "name": "Olaf",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3042,
+            3142,
+            2520,
+            6699,
+            3158,
+            6695
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 67.9,
+          "itemIds": [
+            3814,
+            3142,
+            2520,
+            6699,
+            3158,
+            3173
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Jhin",
+      "name": "Jhin",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viktor",
+          "name": "Viktor",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Corki",
+          "name": "Corki",
+          "winRate": 0.0,
+          "games": 2
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3095,
+            3031,
+            3094,
+            6697,
+            3036,
+            3170
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Jinx",
+      "name": "Jinx",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Olaf",
+          "name": "Olaf",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3085,
+            3032,
+            3031,
+            3036
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "KSante",
+      "name": "K'Sante",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vayne",
+          "name": "Vayne",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            6665,
+            6662,
+            3047,
+            3111,
+            3065,
+            3109
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 67.9,
+          "itemIds": [
+            3111,
+            3065,
+            6665,
+            6662,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Kaisa",
+      "name": "Kai'Sa",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Xayah",
+          "name": "Xayah",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Aphelios",
+          "name": "Aphelios",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            6672,
+            3124,
+            3302,
+            3046,
+            3157,
+            3115
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Kalista",
+      "name": "Kalista",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "AurelionSol",
+          "name": "Aurelion Sol",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Xerath",
+          "name": "Xerath",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zeri",
+          "name": "Zeri",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 80.0,
+          "itemIds": [
+            3087,
+            3124,
+            6665,
+            3302,
+            3146
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3124,
+            6665,
+            3302,
+            3087
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Karma",
+      "name": "Karma",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Braum",
+          "name": "Braum",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nami",
+          "name": "Nami",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Janna",
+          "name": "Janna",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 20.0,
+          "itemIds": [
+            3158,
+            6620,
+            6617,
+            2530,
+            2065,
+            3107
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Karthus",
+      "name": "Karthus",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            2503,
+            4645,
+            3135
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Katarina",
+      "name": "Katarina",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viktor",
+          "name": "Viktor",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3302,
+            6672,
+            3100,
+            4645,
+            3089,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Kennen",
+      "name": "Kennen",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Kalista",
+          "name": "Kalista",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "AurelionSol",
+          "name": "Aurelion Sol",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vex",
+          "name": "Vex",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Leblanc",
+          "name": "LeBlanc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ahri",
+          "name": "Ahri",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 36.4,
+          "itemIds": [
+            3032,
+            3085,
+            3157,
+            3146,
+            3173,
+            3031
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3152,
+            4645,
+            3031,
+            3135,
+            3157,
+            3146
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Khazix",
+      "name": "Kha'Zix",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kindred",
+          "name": "Kindred",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Quinn",
+          "name": "Quinn",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            6699,
+            3158,
+            3179,
+            3814,
+            6694,
+            6695
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            3158,
+            3179,
+            3814,
+            6699
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Kindred",
+      "name": "Kindred",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Belveth",
+          "name": "Bel'Veth",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Khazix",
+          "name": "Kha'Zix",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Talon",
+          "name": "Talon",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 25.0,
+          "itemIds": [
+            6676,
+            2523,
+            3078,
+            3047,
+            3009,
+            3036
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3047,
+            2523,
+            3078,
+            6676
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Kled",
+      "name": "Kled",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Ambessa",
+          "name": "Ambessa",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3047,
+            6695,
+            3071,
+            3748
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "KogMaw",
+      "name": "Kog'Maw",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Leblanc",
+          "name": "LeBlanc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sion",
+          "name": "Sion",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ryze",
+          "name": "Ryze",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ziggs",
+          "name": "Ziggs",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            4645,
+            2510,
+            3175,
+            3089,
+            6655,
+            3020
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 61.2,
+          "itemIds": [
+            6655,
+            4645,
+            2510,
+            3175,
+            3089
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Leblanc",
+      "name": "LeBlanc",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "KogMaw",
+          "name": "Kog'Maw",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3175,
+            4646,
+            3089,
+            4645,
+            2503,
+            6655
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "LeeSin",
+      "name": "Lee Sin",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Vi",
+          "name": "Vi",
+          "winRate": 100.0,
+          "games": 3
+        },
+        {
+          "championKey": "Nunu",
+          "name": "Nunu & Willump",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Diana",
+          "name": "Diana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 27.3,
+          "itemIds": [
+            3071,
+            6692,
+            6333,
+            3111,
+            3047,
+            6695
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            6333,
+            3111,
+            3071,
+            3047,
+            6692
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Leona",
+      "name": "Leona",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3190,
+            3047,
+            3109
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Lillia",
+      "name": "Lillia",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "MonkeyKing",
+          "name": "Wukong",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3157,
+            6653
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Locke",
+      "name": "Locke",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Aurora",
+          "name": "Aurora",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ryze",
+          "name": "Ryze",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 16.7,
+          "itemIds": [
+            3100,
+            3175,
+            4645,
+            3102,
+            4646,
+            3089
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3175,
+            3100,
+            3102,
+            4646,
+            4645
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Lulu",
+      "name": "Lulu",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Neeko",
+          "name": "Neeko",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Renata",
+          "name": "Renata Glasc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Senna",
+          "name": "Senna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Singed",
+          "name": "Singed",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 75.0,
+          "games": 4
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 30.0,
+          "itemIds": [
+            3504,
+            3109,
+            3158,
+            3107,
+            3222,
+            6616
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3222,
+            3158,
+            3109,
+            3504,
+            3107
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Lux",
+      "name": "Lux",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3009,
+            3107,
+            3190,
+            3175,
+            6655,
+            4646
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Malphite",
+      "name": "Malphite",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Gnar",
+          "name": "Gnar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rumble",
+          "name": "Rumble",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Trundle",
+          "name": "Trundle",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3047,
+            3110,
+            2504,
+            3111,
+            8020,
+            3050
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Malzahar",
+      "name": "Malzahar",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Aphelios",
+          "name": "Aphelios",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Briar",
+          "name": "Briar",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3116,
+            2503,
+            3175,
+            3020
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Mel",
+      "name": "Mel",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Zoe",
+          "name": "Zoe",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3116,
+            4629,
+            3040,
+            3137
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "MissFortune",
+      "name": "Miss Fortune",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Corki",
+          "name": "Corki",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            2523,
+            3031,
+            6676,
+            3072,
+            3026,
+            3036
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            2523,
+            3031,
+            6676,
+            3072
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Mordekaiser",
+      "name": "Mordekaiser",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Sion",
+          "name": "Sion",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            4633,
+            3152,
+            2510,
+            3111
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Morgana",
+      "name": "Morgana",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3222,
+            4005,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Naafiri",
+      "name": "Naafiri",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Shaco",
+          "name": "Shaco",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vi",
+          "name": "Vi",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 75.0,
+          "itemIds": [
+            3071,
+            6699,
+            6333,
+            3111,
+            3156,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Nami",
+      "name": "Nami",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Neeko",
+          "name": "Neeko",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Taric",
+          "name": "Taric",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Soraka",
+          "name": "Soraka",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Karma",
+          "name": "Karma",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            6616,
+            6620,
+            3158,
+            2065,
+            3222
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Nautilus",
+      "name": "Nautilus",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Fiora",
+          "name": "Fiora",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rell",
+          "name": "Rell",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Skarner",
+          "name": "Skarner",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Neeko",
+          "name": "Neeko",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3190,
+            3109,
+            3047,
+            3111,
+            2525,
+            3222
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 67.9,
+          "itemIds": [
+            3111,
+            3109,
+            3190,
+            2525,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Neeko",
+      "name": "Neeko",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Renata",
+          "name": "Renata Glasc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ahri",
+          "name": "Ahri",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3152,
+            3158,
+            3110,
+            4646,
+            4005,
+            3222
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            3158,
+            4005,
+            3152,
+            3110,
+            4646
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Nidalee",
+      "name": "Nidalee",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Quinn",
+          "name": "Quinn",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Diana",
+          "name": "Diana",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 71.4,
+          "itemIds": [
+            3100,
+            3020,
+            3152,
+            3157,
+            3089
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3152,
+            3100,
+            3020,
+            3157,
+            3089
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Nocturne",
+      "name": "Nocturne",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            6631,
+            3047,
+            3073
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Nunu",
+      "name": "Nunu & Willump",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            6653,
+            3152,
+            8020
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Olaf",
+      "name": "Olaf",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ashe",
+          "name": "Ashe",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "KSante",
+          "name": "K'Sante",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3073,
+            3047,
+            6631,
+            6333,
+            3074,
+            3065
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            3047,
+            3073,
+            3074,
+            3065,
+            6631,
+            6333
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Orianna",
+      "name": "Orianna",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Ryze",
+          "name": "Ryze",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "Lux",
+          "name": "Lux",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            3175,
+            4629,
+            3171,
+            3089,
+            2503,
+            6657
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 61.2,
+          "itemIds": [
+            6657,
+            4645,
+            3171,
+            4629,
+            3089,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ornn",
+      "name": "Ornn",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Zaahen",
+          "name": "Zaahen",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3047,
+            2502,
+            3075
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Pantheon",
+      "name": "Pantheon",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Qiyana",
+          "name": "Qiyana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zeri",
+          "name": "Zeri",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3814,
+            6699,
+            6333,
+            3071,
+            3153,
+            3142
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Poppy",
+      "name": "Poppy",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Janna",
+          "name": "Janna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Renata",
+          "name": "Renata Glasc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            2525,
+            3190,
+            3009,
+            3742,
+            3068,
+            6665
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Pyke",
+      "name": "Pyke",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Rakan",
+          "name": "Rakan",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rell",
+          "name": "Rell",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3047,
+            3179,
+            3814,
+            3009,
+            3142,
+            3156
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            3009,
+            3179,
+            3814,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Qiyana",
+      "name": "Qiyana",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Graves",
+          "name": "Graves",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 85.7,
+          "itemIds": [
+            3179,
+            6699,
+            3158,
+            2520,
+            3036,
+            6695
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            2520,
+            6694,
+            3814,
+            3179,
+            6699,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Quinn",
+      "name": "Quinn",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Shaco",
+          "name": "Shaco",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Khazix",
+          "name": "Kha'Zix",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3814,
+            3179,
+            3036,
+            3009,
+            6676,
+            2523
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3814,
+            3179,
+            3036,
+            3009,
+            6676
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Rakan",
+      "name": "Rakan",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Lulu",
+          "name": "Lulu",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Pyke",
+          "name": "Pyke",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Blitzcrank",
+          "name": "Blitzcrank",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3050,
+            3158,
+            3109,
+            3190,
+            8020
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "RekSai",
+      "name": "Rek'Sai",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Graves",
+          "name": "Graves",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zed",
+          "name": "Zed",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 75.0,
+          "itemIds": [
+            3748,
+            6695,
+            3047,
+            6333,
+            3033,
+            3161
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3047,
+            3033,
+            6695,
+            3748,
+            6333,
+            3161
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Rell",
+      "name": "Rell",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Pyke",
+          "name": "Pyke",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Alistar",
+          "name": "Alistar",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3109,
+            3047,
+            2525,
+            8020,
+            3050,
+            3119
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Renata",
+      "name": "Renata Glasc",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 83.3,
+          "itemIds": [
+            3158,
+            3222,
+            3190,
+            3109,
+            2065,
+            3009
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3222,
+            3190,
+            3109,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Renekton",
+      "name": "Renekton",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Jax",
+          "name": "Jax",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3047,
+            3071,
+            6692
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Rengar",
+      "name": "Rengar",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Yasuo",
+          "name": "Yasuo",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Fiora",
+          "name": "Fiora",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            6698,
+            3179,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Riven",
+      "name": "Riven",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Sion",
+          "name": "Sion",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Qiyana",
+          "name": "Qiyana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Taliyah",
+          "name": "Taliyah",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zaahen",
+          "name": "Zaahen",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 25.0,
+          "itemIds": [
+            6696,
+            6333,
+            2517,
+            3111,
+            3158,
+            3036
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Rumble",
+      "name": "Rumble",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Malphite",
+          "name": "Malphite",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Elise",
+          "name": "Elise",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            6653,
+            3089,
+            8010,
+            3111,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ryze",
+      "name": "Ryze",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "TwistedFate",
+          "name": "Twisted Fate",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "KogMaw",
+          "name": "Kog'Maw",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Locke",
+          "name": "Locke",
+          "winRate": 50.0,
+          "games": 2
+        },
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 0.0,
+          "games": 2
+        },
+        {
+          "championKey": "Zed",
+          "name": "Zed",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 57.1,
+          "itemIds": [
+            6657,
+            3040,
+            2522,
+            3171,
+            3175,
+            3173
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 58.3,
+          "itemIds": [
+            3171,
+            2522,
+            3040,
+            6657,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Senna",
+      "name": "Senna",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Alistar",
+          "name": "Alistar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zilean",
+          "name": "Zilean",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Lulu",
+          "name": "Lulu",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Janna",
+          "name": "Janna",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 40.0,
+          "itemIds": [
+            3071,
+            3009,
+            3087,
+            3047,
+            6695,
+            3094
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Seraphine",
+      "name": "Seraphine",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Sona",
+          "name": "Sona",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Alistar",
+          "name": "Alistar",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            6617,
+            3158,
+            6620,
+            6616,
+            2065
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Shaco",
+      "name": "Shaco",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Naafiri",
+          "name": "Naafiri",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Quinn",
+          "name": "Quinn",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3179,
+            6699,
+            6698
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Shen",
+      "name": "Shen",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            2502,
+            3084,
+            3047,
+            8020,
+            3158,
+            3748
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Singed",
+      "name": "Singed",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Lulu",
+          "name": "Lulu",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3116,
+            3047,
+            3009,
+            6653
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Sion",
+      "name": "Sion",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viego",
+          "name": "Viego",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3047,
+            2502,
+            2504,
+            3065,
+            3068,
+            6664
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 67.9,
+          "itemIds": [
+            2504,
+            3065,
+            3047,
+            3068,
+            6664,
+            2502
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Sivir",
+      "name": "Sivir",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3508,
+            6675,
+            3031
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Skarner",
+      "name": "Skarner",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ekko",
+          "name": "Ekko",
+          "winRate": 50.0,
+          "games": 2
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vi",
+          "name": "Vi",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            2502,
+            3047,
+            3084,
+            3065,
+            2525,
+            3075
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 61.2,
+          "itemIds": [
+            2502,
+            3047,
+            3084,
+            3065,
+            2525
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Sona",
+      "name": "Sona",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Alistar",
+          "name": "Alistar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Seraphine",
+          "name": "Seraphine",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Taric",
+          "name": "Taric",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Pantheon",
+          "name": "Pantheon",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3040,
+            6616,
+            3009,
+            6621,
+            6617,
+            3158
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3040,
+            6616,
+            3009,
+            6621
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Soraka",
+      "name": "Soraka",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Nami",
+          "name": "Nami",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Alistar",
+          "name": "Alistar",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            6617,
+            3158,
+            6621,
+            3107
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Swain",
+      "name": "Swain",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 0.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3157,
+            3116,
+            3121,
+            3143,
+            2503,
+            6653
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Sylas",
+      "name": "Sylas",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Ahri",
+          "name": "Ahri",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "Gnar",
+          "name": "Gnar",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Darius",
+          "name": "Darius",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            3152,
+            4633,
+            3157,
+            3158,
+            8010,
+            3111
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 61.2,
+          "itemIds": [
+            8010,
+            3111,
+            3157,
+            3152,
+            3158,
+            4633
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Syndra",
+      "name": "Syndra",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Cassiopeia",
+          "name": "Cassiopeia",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "TahmKench",
+          "name": "Tahm Kench",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Galio",
+          "name": "Galio",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            2503,
+            3175,
+            4629,
+            3171,
+            3152,
+            3137
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            3152,
+            3089,
+            3171,
+            3137,
+            2503,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "TahmKench",
+      "name": "Tahm Kench",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3143,
+            3109,
+            3065,
+            2510
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Taliyah",
+      "name": "Taliyah",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Zoe",
+          "name": "Zoe",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Riven",
+          "name": "Riven",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            2503,
+            3173,
+            3157,
+            4005,
+            3135,
+            3171
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Talon",
+      "name": "Talon",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Qiyana",
+          "name": "Qiyana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kindred",
+          "name": "Kindred",
+          "winRate": 50.0,
+          "games": 2
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 40.0,
+          "itemIds": [
+            3179,
+            6697,
+            3814,
+            3036,
+            3009,
+            6699
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3036,
+            3009,
+            6699,
+            3179,
+            3814,
+            6697
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Taric",
+      "name": "Taric",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Nami",
+          "name": "Nami",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Renata",
+          "name": "Renata Glasc",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sona",
+          "name": "Sona",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3158,
+            3190,
+            3109,
+            3050,
+            3009,
+            3121
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Thresh",
+      "name": "Thresh",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Pyke",
+          "name": "Pyke",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Janna",
+          "name": "Janna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zilean",
+          "name": "Zilean",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 57.1,
+          "itemIds": [
+            3190,
+            3222,
+            3009,
+            3158,
+            3111,
+            3109
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 58.3,
+          "itemIds": [
+            3222,
+            3190,
+            3158,
+            3009
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Tristana",
+      "name": "Tristana",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            2523
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Trundle",
+      "name": "Trundle",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Malphite",
+          "name": "Malphite",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3153,
+            3181,
+            3074,
+            3111
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Tryndamere",
+      "name": "Tryndamere",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Ambessa",
+          "name": "Ambessa",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Anivia",
+          "name": "Anivia",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3074,
+            3032,
+            3006
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "TwistedFate",
+      "name": "Twisted Fate",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jayce",
+          "name": "Jayce",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ryze",
+          "name": "Ryze",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 20.0,
+          "itemIds": [
+            6657,
+            3100,
+            3094,
+            3170,
+            3173,
+            3171
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3170,
+            3100,
+            6657,
+            3094
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Varus",
+      "name": "Varus",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3302,
+            3124,
+            6665,
+            3087
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Vayne",
+      "name": "Vayne",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Jax",
+          "name": "Jax",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "KSante",
+          "name": "K'Sante",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            3006,
+            3073,
+            3508
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Veigar",
+      "name": "Veigar",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "AurelionSol",
+          "name": "Aurelion Sol",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Diana",
+          "name": "Diana",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            4646,
+            6655,
+            3175
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Velkoz",
+      "name": "Vel'Koz",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "KSante",
+          "name": "K'Sante",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3009,
+            6655,
+            2503,
+            3118
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Vex",
+      "name": "Vex",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Pantheon",
+          "name": "Pantheon",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            6655,
+            3175,
+            3135,
+            3020
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Vi",
+      "name": "Vi",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Skarner",
+          "name": "Skarner",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viego",
+          "name": "Viego",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Naafiri",
+          "name": "Naafiri",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 0.0,
+          "games": 3
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 42.9,
+          "itemIds": [
+            3078,
+            3071,
+            3111,
+            3026,
+            6333,
+            3156
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3111,
+            3026,
+            3071,
+            6333,
+            3078
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Viego",
+      "name": "Viego",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Briar",
+          "name": "Briar",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Sion",
+          "name": "Sion",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Vi",
+          "name": "Vi",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 80.0,
+          "itemIds": [
+            6673,
+            6672,
+            6676,
+            3111,
+            3036,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Viktor",
+      "name": "Viktor",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Xerath",
+          "name": "Xerath",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Katarina",
+          "name": "Katarina",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 40.0,
+          "itemIds": [
+            2503,
+            3175,
+            3152,
+            4646,
+            3089,
+            3157
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Vladimir",
+      "name": "Vladimir",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Ahri",
+          "name": "Ahri",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Orianna",
+          "name": "Orianna",
+          "winRate": 50.0,
+          "games": 2
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 75.0,
+          "itemIds": [
+            4646,
+            3089,
+            6653,
+            3135,
+            3171,
+            3175
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3089,
+            3135,
+            4646,
+            6653,
+            3171
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Volibear",
+      "name": "Volibear",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3047,
+            2510
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Warwick",
+      "name": "Warwick",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3153,
+            3047
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "MonkeyKing",
+      "name": "Wukong",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Lillia",
+          "name": "Lillia",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3071,
+            3078
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Xayah",
+      "name": "Xayah",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Kaisa",
+          "name": "Kai'Sa",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3031,
+            6675,
+            3508,
+            3033,
+            3032
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Xerath",
+      "name": "Xerath",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Kalista",
+          "name": "Kalista",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Anivia",
+          "name": "Anivia",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Viktor",
+          "name": "Viktor",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            6655,
+            3089,
+            4646,
+            4645,
+            3175,
+            3135
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 51.2,
+          "itemIds": [
+            4645,
+            3175,
+            6655,
+            3089,
+            4646
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "XinZhao",
+      "name": "Xin Zhao",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Diana",
+          "name": "Diana",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 33.3,
+          "itemIds": [
+            3071,
+            3748,
+            3047,
+            3111,
+            3161,
+            6333
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Yasuo",
+      "name": "Yasuo",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Olaf",
+          "name": "Olaf",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Ashe",
+          "name": "Ashe",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Rengar",
+          "name": "Rengar",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 20.0,
+          "itemIds": [
+            6673,
+            3031,
+            3006,
+            6333,
+            3095,
+            3036
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            6673,
+            3006,
+            3031,
+            6333
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Yone",
+      "name": "Yone",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Chogath",
+          "name": "Cho'Gath",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yorick",
+          "name": "Yorick",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 71.4,
+          "itemIds": [
+            6673,
+            3006,
+            3031,
+            3095,
+            6333,
+            3153
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 68.0,
+          "itemIds": [
+            3095,
+            6333,
+            3031,
+            6673,
+            3006
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Yorick",
+      "name": "Yorick",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Gwen",
+          "name": "Gwen",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 66.7,
+          "itemIds": [
+            3161,
+            3047,
+            3078,
+            6662,
+            3053,
+            3065
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Yunara",
+      "name": "Yunara",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Swain",
+          "name": "Swain",
+          "winRate": 100.0,
+          "games": 2
+        },
+        {
+          "championKey": "Kaisa",
+          "name": "Kai'Sa",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kalista",
+          "name": "Kalista",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Corki",
+          "name": "Corki",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Zeri",
+          "name": "Zeri",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 38.5,
+          "itemIds": [
+            3085,
+            3032,
+            3031,
+            3036,
+            3033,
+            6672
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            3033,
+            3031,
+            3032,
+            3085,
+            3036
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Zaahen",
+      "name": "Zaahen",
+      "enRole": "Top",
+      "trRole": "Üst",
+      "counters": [
+        {
+          "championKey": "Ornn",
+          "name": "Ornn",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Riven",
+          "name": "Riven",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3078,
+            3071,
+            3047,
+            6333
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Zed",
+      "name": "Zed",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Ryze",
+          "name": "Ryze",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 50.0,
+          "itemIds": [
+            6699,
+            6695,
+            3171,
+            6696,
+            3036,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Zeri",
+      "name": "Zeri",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Kalista",
+          "name": "Kalista",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Pantheon",
+          "name": "Pantheon",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 60.0,
+          "itemIds": [
+            3085,
+            3032,
+            3031,
+            3036,
+            3033,
+            3095
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 61.2,
+          "itemIds": [
+            3031,
+            3085,
+            3036,
+            3032
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Ziggs",
+      "name": "Ziggs",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
+      "counters": [
+        {
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "KogMaw",
+          "name": "Kog'Maw",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            4645,
+            6655,
+            3135,
+            3089,
+            4646,
+            3157
+          ]
+        },
+        {
+          "enTitle": "High Win-Rate Core",
+          "trTitle": "Yüksek Kazanma Oranlı Dizilim",
+          "winRate": 50.0,
+          "itemIds": [
+            6655,
+            4645,
+            3135,
+            3089
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Zilean",
+      "name": "Zilean",
+      "enRole": "Support",
+      "trRole": "Destek",
+      "counters": [
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 0.0,
+          "games": 1
+        },
+        {
+          "championKey": "Senna",
+          "name": "Senna",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 100.0,
+          "itemIds": [
+            3158,
+            3190,
+            3222,
+            3152,
+            3009
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Zoe",
+      "name": "Zoe",
+      "enRole": "Mid",
+      "trRole": "Orta",
+      "counters": [
+        {
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Taliyah",
+          "name": "Taliyah",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Annie",
+          "name": "Annie",
+          "winRate": 100.0,
+          "games": 1
+        },
+        {
+          "championKey": "Mel",
+          "name": "Mel",
+          "winRate": 0.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 25.0,
+          "itemIds": [
+            6655,
+            4005,
+            3175,
+            3171,
+            2503,
+            4628
+          ]
+        }
+      ]
+    },
+    {
+      "championKey": "Zyra",
+      "name": "Zyra",
+      "enRole": "Jungle",
+      "trRole": "Orman",
+      "counters": [
+        {
+          "championKey": "Elise",
+          "name": "Elise",
+          "winRate": 100.0,
+          "games": 1
+        }
+      ],
+      "builds": [
+        {
+          "enTitle": "Most Popular High-Elo Build",
+          "trTitle": "En Popüler Yüksek Elo Dizilimi",
+          "winRate": 0.0,
+          "itemIds": [
+            3020,
+            6653
+          ]
+        }
+      ]
+    }
+  ]
+}
