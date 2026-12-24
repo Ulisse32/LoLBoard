@@ -1,27 +1,27 @@
-# LoLBoard (stage 1)
+## Türkçe
 
-PC app (Windows) talks to the League Client; phone app connects over Wi-Fi.
-Stage 1: connect to the client, detect match found, accept/decline from the phone.
+**LoLBoard**, League of Legends için PC ve Android cihazlarını tek çatı altında birleştiren yardımcı uygulamadır.
 
-## Setup (once)
+### Öne Çıkan Özellikler
+* **Global Profil & Maç Geçmişi:** TR, EUW, NA, KR, SG2 ve diğer tüm sunuculardaki oyuncuları aratın; lig, KDA ve son maç verilerini inceleyin.
+* **Pro Builds:** Challenger ve Grandmaster oyuncularının güncel maç dizilimlerini takip edin, tek tıkla profillerine gidin.
+* **PC – Telefon Eşleştirme:** Aynı Wi-Fi ağı üzerinden telefonunuzla maç kabul edin, şampiyon seçin/kilitleyin, lobi ve rün sayfalarınızı yönetin.
 
-1. Extract this folder to `C:\dev\lolboard` and open it in VS Code (File -> Open Folder).
-2. In the terminal:
-   ```
-   flutter create --platforms=windows,android --project-name lolboard .
-   flutter pub add shelf shelf_web_socket web_socket_channel
-   ```
-3. If `test/widget_test.dart` was generated, delete it.
-4. Android release builds only: add
-   `<uses-permission android:name="android.permission.INTERNET"/>`
-   to `android/app/src/main/AndroidManifest.xml` (debug runs work without it).
+### Kurulum
+* **Windows (`LoLBoard-v1.0.0-Windows.zip`):** `.zip` dosyasını bir klasöre çıkarın ve `lolboard.exe` dosyasını çalıştırın. *(İlk açılışta Windows SmartScreen uyarısı çıkarsa "Ek bilgi → Yine de çalıştır" seçeneğini kullanın.)*
+* **Android (`LoLBoard-v1.0.0-Android.apk`):** `.apk` dosyasını telefonunuza indirip kurun.
 
-## Run
+---
 
-- PC: `flutter run -d windows` (allow Windows Firewall on **Private networks** when asked)
-- Phone: enable USB debugging, plug in, `flutter devices`, then `flutter run -d <device id>`
+## English
 
-Use: open the League client, open LoLBoard on the PC, then enter the PC's
-address and 6-digit code in the phone app. Queue for a match and press ACCEPT on the phone.
+**LoLBoard** is a League of Legends companion app for Windows and Android.
 
-No Riot API key is needed in stage 1.
+### Highlights
+* **Global Profile & Match History:** Search players across all regions (TR, EUW, NA, KR, SEA, etc.) with rank, KDA, and recent match stats.
+* **Pro Builds:** Browse the latest Challenger & Grandmaster builds and open player profiles with a single click.
+* **PC–Phone Companion:** Pair over local Wi-Fi to accept matches, hover/lock champions, and manage lobbies & rune pages from your phone.
+
+### Installation
+* **Windows (`LoLBoard-v1.0.0-Windows.zip`):** Extract the entire `.zip` archive to a folder and run `lolboard.exe`. *(If Windows SmartScreen appears on first launch, click "More info → Run anyway".)*
+* **Android (`LoLBoard-v1.0.0-Android.apk`):** Download and install the `.apk` on your Android device.
