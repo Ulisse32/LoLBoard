@@ -1,8 +1,8 @@
 {
   "version": "16.24.1",
   "platform": "GLOBAL",
-  "analyzedMatches": 990,
-  "generatedAt": "2026-12-24T08:04:39.575251Z",
+  "analyzedMatches": 1080,
+  "generatedAt": "2026-12-24T08:34:05.571146Z",
   "recentMatches": [
     {
       "matchId": "TW2_474328807",
@@ -243,26 +243,24 @@
     {
       "matchId": "VN2_1681843193",
       "platform": "VN2",
-      "gameName": "Debut Làm Ca Sĩ",
-      "tagLine": "1801",
-      "riotId": "Debut Làm Ca Sĩ#1801",
-      "championKey": "Aatrox",
-      "championName": "Aatrox",
-      "vsChampionKey": "Yone",
-      "role": "TOP",
+      "gameName": "Bakayé シ",
+      "tagLine": "inaL",
+      "riotId": "Bakayé シ#inaL",
+      "championKey": "Kindred",
+      "championName": "Kindred",
+      "vsChampionKey": "Sylas",
+      "role": "JUNGLE",
       "kills": 1,
       "deaths": 4,
-      "assists": 0,
+      "assists": 3,
       "win": false,
       "durationSec": 920,
       "gameEndTs": 1798097682176,
       "items": [
-        1055,
-        6692,
-        2031,
-        1001,
-        3133,
-        2055
+        3134,
+        6672,
+        2055,
+        1001
       ]
     },
     {
@@ -460,24 +458,26 @@
     {
       "matchId": "VN2_1681843193",
       "platform": "VN2",
-      "gameName": "Bakayé シ",
-      "tagLine": "inaL",
-      "riotId": "Bakayé シ#inaL",
-      "championKey": "Kindred",
-      "championName": "Kindred",
-      "vsChampionKey": "Sylas",
-      "role": "JUNGLE",
+      "gameName": "Debut Làm Ca Sĩ",
+      "tagLine": "1801",
+      "riotId": "Debut Làm Ca Sĩ#1801",
+      "championKey": "Aatrox",
+      "championName": "Aatrox",
+      "vsChampionKey": "Yone",
+      "role": "TOP",
       "kills": 1,
       "deaths": 4,
-      "assists": 3,
+      "assists": 0,
       "win": false,
       "durationSec": 920,
       "gameEndTs": 1798097682176,
       "items": [
-        3134,
-        6672,
-        2055,
-        1001
+        1055,
+        6692,
+        2031,
+        1001,
+        3133,
+        2055
       ]
     },
     {
@@ -1459,6 +1459,270 @@
       ]
     },
     {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "zeka",
+      "tagLine": "슈퍼솔저",
+      "riotId": "zeka#슈퍼솔저",
+      "championKey": "JarvanIV",
+      "championName": "Jarvan IV",
+      "vsChampionKey": "Vi",
+      "role": "JUNGLE",
+      "kills": 5,
+      "deaths": 5,
+      "assists": 10,
+      "win": true,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        6696,
+        6698,
+        2422,
+        6333,
+        3211
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "Jolly Ninkey",
+      "tagLine": "Giver",
+      "riotId": "Jolly Ninkey#Giver",
+      "championKey": "Ambessa",
+      "championName": "Ambessa",
+      "vsChampionKey": "Jax",
+      "role": "TOP",
+      "kills": 17,
+      "deaths": 2,
+      "assists": 2,
+      "win": true,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        2517,
+        6698,
+        3047,
+        3134,
+        6333,
+        3123
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "Aiden Yasuo",
+      "tagLine": "MESSI",
+      "riotId": "Aiden Yasuo#MESSI",
+      "championKey": "Yasuo",
+      "championName": "Yasuo",
+      "vsChampionKey": "Yunara",
+      "role": "BOTTOM",
+      "kills": 5,
+      "deaths": 3,
+      "assists": 5,
+      "win": true,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        2019,
+        6673,
+        3031,
+        1086
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "claymore",
+      "tagLine": "ーーーーー",
+      "riotId": "claymore#ーーーーー",
+      "championKey": "Jax",
+      "championName": "Jax",
+      "vsChampionKey": "Ambessa",
+      "role": "TOP",
+      "kills": 2,
+      "deaths": 10,
+      "assists": 0,
+      "win": false,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        1055,
+        3078,
+        3047,
+        6333,
+        1036
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "wreckstar27",
+      "tagLine": "pix",
+      "riotId": "wreckstar27#pix",
+      "championKey": "Lulu",
+      "championName": "Lulu",
+      "vsChampionKey": "Sona",
+      "role": "UTILITY",
+      "kills": 0,
+      "deaths": 2,
+      "assists": 21,
+      "win": true,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        3222,
+        3109,
+        3158,
+        3107,
+        3870
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "Cupic",
+      "tagLine": "Senna",
+      "riotId": "Cupic#Senna",
+      "championKey": "Sona",
+      "championName": "Sona",
+      "vsChampionKey": "Lulu",
+      "role": "UTILITY",
+      "kills": 0,
+      "deaths": 4,
+      "assists": 11,
+      "win": false,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        3877,
+        3009,
+        3121,
+        6616,
+        1029,
+        1082
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "phantom dancer",
+      "tagLine": "poro",
+      "riotId": "phantom dancer#poro",
+      "championKey": "Yunara",
+      "championName": "Yunara",
+      "vsChampionKey": "Yasuo",
+      "role": "BOTTOM",
+      "kills": 4,
+      "deaths": 6,
+      "assists": 7,
+      "win": false,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        3032,
+        3085,
+        3031,
+        6670,
+        1083
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "Brohan",
+      "tagLine": "Eagle",
+      "riotId": "Brohan#Eagle",
+      "championKey": "TwistedFate",
+      "championName": "Twisted Fate",
+      "vsChampionKey": "Zoe",
+      "role": "MIDDLE",
+      "kills": 3,
+      "deaths": 3,
+      "assists": 7,
+      "win": true,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        3100,
+        6657,
+        3171,
+        1082
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "starwarjedi",
+      "tagLine": "NA1",
+      "riotId": "starwarjedi#NA1",
+      "championKey": "Zoe",
+      "championName": "Zoe",
+      "vsChampionKey": "TwistedFate",
+      "role": "MIDDLE",
+      "kills": 7,
+      "deaths": 5,
+      "assists": 3,
+      "win": false,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        1056,
+        2503,
+        3171,
+        1082,
+        4628,
+        4005
+      ]
+    },
+    {
+      "matchId": "NA1_5704615002",
+      "platform": "NA1",
+      "gameName": "DIE IN BATTLE",
+      "tagLine": "grey",
+      "riotId": "DIE IN BATTLE#grey",
+      "championKey": "Vi",
+      "championName": "Vi",
+      "vsChampionKey": "JarvanIV",
+      "role": "JUNGLE",
+      "kills": 2,
+      "deaths": 5,
+      "assists": 6,
+      "win": false,
+      "durationSec": 1479,
+      "gameEndTs": 1798093124129,
+      "items": [
+        2019,
+        3047,
+        3078,
+        3071
+      ]
+    },
+    {
+      "matchId": "LA2_1646663772",
+      "platform": "LA2",
+      "gameName": "Kokuen",
+      "tagLine": "555",
+      "riotId": "Kokuen#555",
+      "championKey": "Milio",
+      "championName": "Milio",
+      "vsChampionKey": "Soraka",
+      "role": "UTILITY",
+      "kills": 0,
+      "deaths": 4,
+      "assists": 13,
+      "win": false,
+      "durationSec": 1744,
+      "gameEndTs": 1798091811343,
+      "items": [
+        3869,
+        3504,
+        3916,
+        3009,
+        6617
+      ]
+    },
+    {
       "matchId": "LA2_1646663772",
       "platform": "LA2",
       "gameName": "HACHIBI12",
@@ -1486,55 +1750,6 @@
     {
       "matchId": "LA2_1646663772",
       "platform": "LA2",
-      "gameName": "No Morë Talk",
-      "tagLine": "TwizZ",
-      "riotId": "No Morë Talk#TwizZ",
-      "championKey": "DrMundo",
-      "championName": "Dr. Mundo",
-      "vsChampionKey": "Trundle",
-      "role": "TOP",
-      "kills": 1,
-      "deaths": 6,
-      "assists": 1,
-      "win": false,
-      "durationSec": 1744,
-      "gameEndTs": 1798091811343,
-      "items": [
-        3009,
-        3084,
-        3083,
-        3075,
-        1006
-      ]
-    },
-    {
-      "matchId": "LA2_1646663772",
-      "platform": "LA2",
-      "gameName": "mørtenax",
-      "tagLine": "blade",
-      "riotId": "mørtenax#blade",
-      "championKey": "Fiddlesticks",
-      "championName": "Fiddlesticks",
-      "vsChampionKey": "LeeSin",
-      "role": "JUNGLE",
-      "kills": 5,
-      "deaths": 5,
-      "assists": 9,
-      "win": true,
-      "durationSec": 1744,
-      "gameEndTs": 1798091811343,
-      "items": [
-        3157,
-        3152,
-        3020,
-        4645,
-        1052,
-        1082
-      ]
-    },
-    {
-      "matchId": "LA2_1646663772",
-      "platform": "LA2",
       "gameName": "rasharo",
       "tagLine": "EKKO",
       "riotId": "rasharo#EKKO",
@@ -1555,6 +1770,30 @@
         2510,
         3175,
         3089
+      ]
+    },
+    {
+      "matchId": "LA2_1646663772",
+      "platform": "LA2",
+      "gameName": "No Morë Talk",
+      "tagLine": "TwizZ",
+      "riotId": "No Morë Talk#TwizZ",
+      "championKey": "DrMundo",
+      "championName": "Dr. Mundo",
+      "vsChampionKey": "Trundle",
+      "role": "TOP",
+      "kills": 1,
+      "deaths": 6,
+      "assists": 1,
+      "win": false,
+      "durationSec": 1744,
+      "gameEndTs": 1798091811343,
+      "items": [
+        3009,
+        3084,
+        3083,
+        3075,
+        1006
       ]
     },
     {
@@ -1634,25 +1873,26 @@
     {
       "matchId": "LA2_1646663772",
       "platform": "LA2",
-      "gameName": "Kokuen",
-      "tagLine": "555",
-      "riotId": "Kokuen#555",
-      "championKey": "Milio",
-      "championName": "Milio",
-      "vsChampionKey": "Soraka",
-      "role": "UTILITY",
-      "kills": 0,
-      "deaths": 4,
-      "assists": 13,
-      "win": false,
+      "gameName": "mørtenax",
+      "tagLine": "blade",
+      "riotId": "mørtenax#blade",
+      "championKey": "Fiddlesticks",
+      "championName": "Fiddlesticks",
+      "vsChampionKey": "LeeSin",
+      "role": "JUNGLE",
+      "kills": 5,
+      "deaths": 5,
+      "assists": 9,
+      "win": true,
       "durationSec": 1744,
       "gameEndTs": 1798091811343,
       "items": [
-        3869,
-        3504,
-        3916,
-        3009,
-        6617
+        3157,
+        3152,
+        3020,
+        4645,
+        1052,
+        1082
       ]
     },
     {
@@ -1703,31 +1943,6 @@
         6621,
         3114,
         3108
-      ]
-    },
-    {
-      "matchId": "KR_8518851251",
-      "platform": "KR",
-      "gameName": "Burdol",
-      "tagLine": "1225",
-      "riotId": "Burdol#1225",
-      "championKey": "Irelia",
-      "championName": "Irelia",
-      "vsChampionKey": "Fiora",
-      "role": "TOP",
-      "kills": 3,
-      "deaths": 8,
-      "assists": 2,
-      "win": false,
-      "durationSec": 1546,
-      "gameEndTs": 1798091251883,
-      "items": [
-        1055,
-        3153,
-        3053,
-        3047,
-        1043,
-        1042
       ]
     },
     {
@@ -1803,31 +2018,6 @@
         3047,
         3156,
         1036
-      ]
-    },
-    {
-      "matchId": "KR_8518851251",
-      "platform": "KR",
-      "gameName": "Loki",
-      "tagLine": "zxc",
-      "riotId": "Loki#zxc",
-      "championKey": "Jayce",
-      "championName": "Jayce",
-      "vsChampionKey": "Katarina",
-      "role": "MIDDLE",
-      "kills": 2,
-      "deaths": 7,
-      "assists": 3,
-      "win": true,
-      "durationSec": 1546,
-      "gameEndTs": 1798091251883,
-      "items": [
-        3042,
-        3142,
-        6699,
-        1055,
-        2055,
-        3171
       ]
     },
     {
@@ -1953,28 +2143,53 @@
       ]
     },
     {
-      "matchId": "OC1_718178819",
-      "platform": "OC1",
-      "gameName": "Two Legged Sheep",
-      "tagLine": "8964",
-      "riotId": "Two Legged Sheep#8964",
+      "matchId": "KR_8518851251",
+      "platform": "KR",
+      "gameName": "Loki",
+      "tagLine": "zxc",
+      "riotId": "Loki#zxc",
+      "championKey": "Jayce",
+      "championName": "Jayce",
+      "vsChampionKey": "Katarina",
+      "role": "MIDDLE",
+      "kills": 2,
+      "deaths": 7,
+      "assists": 3,
+      "win": true,
+      "durationSec": 1546,
+      "gameEndTs": 1798091251883,
+      "items": [
+        3042,
+        3142,
+        6699,
+        1055,
+        2055,
+        3171
+      ]
+    },
+    {
+      "matchId": "KR_8518851251",
+      "platform": "KR",
+      "gameName": "Burdol",
+      "tagLine": "1225",
+      "riotId": "Burdol#1225",
       "championKey": "Irelia",
       "championName": "Irelia",
-      "vsChampionKey": "Camille",
+      "vsChampionKey": "Fiora",
       "role": "TOP",
-      "kills": 1,
-      "deaths": 13,
-      "assists": 5,
+      "kills": 3,
+      "deaths": 8,
+      "assists": 2,
       "win": false,
-      "durationSec": 1793,
-      "gameEndTs": 1798090197320,
+      "durationSec": 1546,
+      "gameEndTs": 1798091251883,
       "items": [
+        1055,
         3153,
+        3053,
         3047,
-        3181,
-        3123,
-        1011,
-        1055
+        1043,
+        1042
       ]
     },
     {
@@ -2105,31 +2320,6 @@
     {
       "matchId": "OC1_718178819",
       "platform": "OC1",
-      "gameName": "styled",
-      "tagLine": "791",
-      "riotId": "styled#791",
-      "championKey": "Bard",
-      "championName": "Bard",
-      "vsChampionKey": "Anivia",
-      "role": "UTILITY",
-      "kills": 2,
-      "deaths": 7,
-      "assists": 22,
-      "win": true,
-      "durationSec": 1793,
-      "gameEndTs": 1798090197320,
-      "items": [
-        3869,
-        3222,
-        3190,
-        3009,
-        3066,
-        1028
-      ]
-    },
-    {
-      "matchId": "OC1_718178819",
-      "platform": "OC1",
       "gameName": "petal",
       "tagLine": "csak",
       "riotId": "petal#csak",
@@ -2198,6 +2388,301 @@
         3036,
         2019,
         3133
+      ]
+    },
+    {
+      "matchId": "OC1_718178819",
+      "platform": "OC1",
+      "gameName": "styled",
+      "tagLine": "791",
+      "riotId": "styled#791",
+      "championKey": "Bard",
+      "championName": "Bard",
+      "vsChampionKey": "Anivia",
+      "role": "UTILITY",
+      "kills": 2,
+      "deaths": 7,
+      "assists": 22,
+      "win": true,
+      "durationSec": 1793,
+      "gameEndTs": 1798090197320,
+      "items": [
+        3869,
+        3222,
+        3190,
+        3009,
+        3066,
+        1028
+      ]
+    },
+    {
+      "matchId": "OC1_718178819",
+      "platform": "OC1",
+      "gameName": "Two Legged Sheep",
+      "tagLine": "8964",
+      "riotId": "Two Legged Sheep#8964",
+      "championKey": "Irelia",
+      "championName": "Irelia",
+      "vsChampionKey": "Camille",
+      "role": "TOP",
+      "kills": 1,
+      "deaths": 13,
+      "assists": 5,
+      "win": false,
+      "durationSec": 1793,
+      "gameEndTs": 1798090197320,
+      "items": [
+        3153,
+        3047,
+        3181,
+        3123,
+        1011,
+        1055
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "Tactical0",
+      "tagLine": "NA1",
+      "riotId": "Tactical0#NA1",
+      "championKey": "Taliyah",
+      "championName": "Taliyah",
+      "vsChampionKey": "Yunara",
+      "role": "BOTTOM",
+      "kills": 4,
+      "deaths": 5,
+      "assists": 6,
+      "win": false,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        1056,
+        1082,
+        3116,
+        2503,
+        4645
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "loveTG",
+      "tagLine": "9877",
+      "riotId": "loveTG#9877",
+      "championKey": "Nautilus",
+      "championName": "Nautilus",
+      "vsChampionKey": "Seraphine",
+      "role": "UTILITY",
+      "kills": 3,
+      "deaths": 6,
+      "assists": 4,
+      "win": false,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        3869,
+        3109,
+        3190,
+        3047,
+        1028
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "nickich adc acc",
+      "tagLine": "111",
+      "riotId": "nickich adc acc#111",
+      "championKey": "Yunara",
+      "championName": "Yunara",
+      "vsChampionKey": "Taliyah",
+      "role": "BOTTOM",
+      "kills": 3,
+      "deaths": 5,
+      "assists": 8,
+      "win": true,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        1086,
+        1037,
+        2523,
+        3085,
+        1018,
+        2055
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "xhsl",
+      "tagLine": "tj1",
+      "riotId": "xhsl#tj1",
+      "championKey": "Hwei",
+      "championName": "Hwei",
+      "vsChampionKey": "Galio",
+      "role": "MIDDLE",
+      "kills": 0,
+      "deaths": 1,
+      "assists": 8,
+      "win": true,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        2421,
+        3152,
+        1058,
+        1082,
+        2503,
+        3175
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "Scarecrow7",
+      "tagLine": "na7",
+      "riotId": "Scarecrow7#na7",
+      "championKey": "Galio",
+      "championName": "Galio",
+      "vsChampionKey": "Hwei",
+      "role": "MIDDLE",
+      "kills": 2,
+      "deaths": 3,
+      "assists": 1,
+      "win": false,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        1056,
+        1082,
+        4645,
+        4646,
+        3175,
+        1052
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "ranker",
+      "tagLine": "sour",
+      "riotId": "ranker#sour",
+      "championKey": "Graves",
+      "championName": "Graves",
+      "vsChampionKey": "Ambessa",
+      "role": "JUNGLE",
+      "kills": 13,
+      "deaths": 1,
+      "assists": 4,
+      "win": true,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        3142,
+        6676,
+        3036,
+        2422,
+        6673
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "Spork",
+      "tagLine": "crakr",
+      "riotId": "Spork#crakr",
+      "championKey": "Ambessa",
+      "championName": "Ambessa",
+      "vsChampionKey": "Graves",
+      "role": "JUNGLE",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 4,
+      "win": false,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        6333,
+        1037,
+        6698,
+        3133,
+        2422,
+        1036
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "Mental Clarity",
+      "tagLine": "Shen",
+      "riotId": "Mental Clarity#Shen",
+      "championKey": "Shen",
+      "championName": "Shen",
+      "vsChampionKey": "Gangplank",
+      "role": "TOP",
+      "kills": 6,
+      "deaths": 1,
+      "assists": 8,
+      "win": true,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        2510,
+        3748,
+        3066,
+        3111,
+        1031
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "Philip",
+      "tagLine": "pleb",
+      "riotId": "Philip#pleb",
+      "championKey": "Gangplank",
+      "championName": "Gangplank",
+      "vsChampionKey": "Shen",
+      "role": "TOP",
+      "kills": 0,
+      "deaths": 4,
+      "assists": 5,
+      "win": false,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        6695,
+        1018,
+        1055,
+        3508,
+        6673,
+        3047
+      ]
+    },
+    {
+      "matchId": "NA1_5704570918",
+      "platform": "NA1",
+      "gameName": "Cupic",
+      "tagLine": "Senna",
+      "riotId": "Cupic#Senna",
+      "championKey": "Seraphine",
+      "championName": "Seraphine",
+      "vsChampionKey": "Nautilus",
+      "role": "UTILITY",
+      "kills": 0,
+      "deaths": 3,
+      "assists": 15,
+      "win": true,
+      "durationSec": 1565,
+      "gameEndTs": 1798089708636,
+      "items": [
+        3870,
+        3158,
+        6620,
+        3116,
+        2022
       ]
     },
     {
@@ -2444,497 +2929,6 @@
         3100,
         1056
       ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "rasharo",
-      "tagLine": "EKKO",
-      "riotId": "rasharo#EKKO",
-      "championKey": "Ekko",
-      "championName": "Ekko",
-      "vsChampionKey": "Gragas",
-      "role": "TOP",
-      "kills": 5,
-      "deaths": 7,
-      "assists": 11,
-      "win": false,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        1082,
-        4645,
-        3089,
-        2510,
-        3111,
-        4630
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "Orenim",
-      "tagLine": "LAS",
-      "riotId": "Orenim#LAS",
-      "championKey": "Aatrox",
-      "championName": "Aatrox",
-      "vsChampionKey": "Ambessa",
-      "role": "JUNGLE",
-      "kills": 5,
-      "deaths": 6,
-      "assists": 14,
-      "win": false,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        6695,
-        6610,
-        3047,
-        6333,
-        3053
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "Z h e i r 十",
-      "tagLine": "J G 纪",
-      "riotId": "Z h e i r 十#J G 纪",
-      "championKey": "Ambessa",
-      "championName": "Ambessa",
-      "vsChampionKey": "Aatrox",
-      "role": "JUNGLE",
-      "kills": 8,
-      "deaths": 6,
-      "assists": 13,
-      "win": true,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        6698,
-        3047,
-        6696,
-        6333,
-        3156,
-        3133
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "Jisoo",
-      "tagLine": "y11",
-      "riotId": "Jisoo#y11",
-      "championKey": "Azir",
-      "championName": "Azir",
-      "vsChampionKey": "Katarina",
-      "role": "MIDDLE",
-      "kills": 14,
-      "deaths": 8,
-      "assists": 3,
-      "win": false,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        3089,
-        4645,
-        3157,
-        3175,
-        3135,
-        3115
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "NotDead",
-      "tagLine": "klein",
-      "riotId": "NotDead#klein",
-      "championKey": "Katarina",
-      "championName": "Katarina",
-      "vsChampionKey": "Azir",
-      "role": "MIDDLE",
-      "kills": 6,
-      "deaths": 8,
-      "assists": 10,
-      "win": true,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        3100,
-        2421,
-        3089,
-        1058,
-        3175,
-        4645
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "TATOXx",
-      "tagLine": "LAN",
-      "riotId": "TATOXx#LAN",
-      "championKey": "Sivir",
-      "championName": "Sivir",
-      "vsChampionKey": "Ezreal",
-      "role": "BOTTOM",
-      "kills": 3,
-      "deaths": 9,
-      "assists": 13,
-      "win": false,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        1086,
-        3508,
-        3031,
-        3036,
-        6675,
-        3134
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "LoanniZz",
-      "tagLine": "GOAT",
-      "riotId": "LoanniZz#GOAT",
-      "championKey": "Ezreal",
-      "championName": "Ezreal",
-      "vsChampionKey": "Sivir",
-      "role": "BOTTOM",
-      "kills": 13,
-      "deaths": 2,
-      "assists": 10,
-      "win": true,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        3155,
-        3161,
-        2517,
-        3042,
-        6694,
-        3078
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "Virus04",
-      "tagLine": "2308",
-      "riotId": "Virus04#2308",
-      "championKey": "Thresh",
-      "championName": "Thresh",
-      "vsChampionKey": "Seraphine",
-      "role": "UTILITY",
-      "kills": 3,
-      "deaths": 9,
-      "assists": 13,
-      "win": false,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        3024,
-        3190,
-        3869,
-        2524,
-        3009,
-        3050
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "Chantall xo",
-      "tagLine": "Bloom",
-      "riotId": "Chantall xo#Bloom",
-      "championKey": "Seraphine",
-      "championName": "Seraphine",
-      "vsChampionKey": "Thresh",
-      "role": "UTILITY",
-      "kills": 5,
-      "deaths": 7,
-      "assists": 19,
-      "win": true,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        3876,
-        2065,
-        3116,
-        3158,
-        3916,
-        4005
-      ]
-    },
-    {
-      "matchId": "LA2_1646653226",
-      "platform": "LA2",
-      "gameName": "BACK CHALL IRL",
-      "tagLine": "777",
-      "riotId": "BACK CHALL IRL#777",
-      "championKey": "Gragas",
-      "championName": "Gragas",
-      "vsChampionKey": "Ekko",
-      "role": "TOP",
-      "kills": 7,
-      "deaths": 7,
-      "assists": 7,
-      "win": true,
-      "durationSec": 2062,
-      "gameEndTs": 1798088569710,
-      "items": [
-        3152,
-        3157,
-        3100,
-        3020,
-        1058,
-        3802
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "YOURNESS",
-      "tagLine": "2008",
-      "riotId": "YOURNESS#2008",
-      "championKey": "Annie",
-      "championName": "Annie",
-      "vsChampionKey": "TwistedFate",
-      "role": "MIDDLE",
-      "kills": 6,
-      "deaths": 3,
-      "assists": 9,
-      "win": false,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        8010,
-        3152,
-        3118,
-        2420,
-        3175
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "YYz",
-      "tagLine": "9475",
-      "riotId": "YYz#9475",
-      "championKey": "AurelionSol",
-      "championName": "Aurelion Sol",
-      "vsChampionKey": "Varus",
-      "role": "BOTTOM",
-      "kills": 7,
-      "deaths": 4,
-      "assists": 9,
-      "win": true,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        1056,
-        4645,
-        3157,
-        6653,
-        1027,
-        3116
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "ゆいいつむーにーまん",
-      "tagLine": "11111",
-      "riotId": "ゆいいつむーにーまん#11111",
-      "championKey": "Varus",
-      "championName": "Varus",
-      "vsChampionKey": "AurelionSol",
-      "role": "BOTTOM",
-      "kills": 3,
-      "deaths": 7,
-      "assists": 7,
-      "win": false,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        2501,
-        3085,
-        3032
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "プログレッシブ田中",
-      "tagLine": "5757",
-      "riotId": "プログレッシブ田中#5757",
-      "championKey": "Rakan",
-      "championName": "Rakan",
-      "vsChampionKey": "Nautilus",
-      "role": "UTILITY",
-      "kills": 0,
-      "deaths": 10,
-      "assists": 14,
-      "win": true,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        4646,
-        3869,
-        3165,
-        3158
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "山 本",
-      "tagLine": "JP369",
-      "riotId": "山 本#JP369",
-      "championKey": "TwistedFate",
-      "championName": "Twisted Fate",
-      "vsChampionKey": "Annie",
-      "role": "MIDDLE",
-      "kills": 6,
-      "deaths": 4,
-      "assists": 7,
-      "win": true,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        3094,
-        1082,
-        3170,
-        3100,
-        6657,
-        3113
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "Chaos Ruler",
-      "tagLine": "2900",
-      "riotId": "Chaos Ruler#2900",
-      "championKey": "Viego",
-      "championName": "Viego",
-      "vsChampionKey": "LeeSin",
-      "role": "JUNGLE",
-      "kills": 9,
-      "deaths": 4,
-      "assists": 8,
-      "win": true,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        6672,
-        6673,
-        3036,
-        3026,
-        3111
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "hourly winter",
-      "tagLine": "aespa",
-      "riotId": "hourly winter#aespa",
-      "championKey": "LeeSin",
-      "championName": "Lee Sin",
-      "vsChampionKey": "Viego",
-      "role": "JUNGLE",
-      "kills": 10,
-      "deaths": 4,
-      "assists": 6,
-      "win": false,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        3071,
-        6692,
-        2019,
-        3133,
-        3111,
-        3026
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "しゅわしゅわmid",
-      "tagLine": "JP1",
-      "riotId": "しゅわしゅわmid#JP1",
-      "championKey": "Gnar",
-      "championName": "Gnar",
-      "vsChampionKey": "Yone",
-      "role": "TOP",
-      "kills": 5,
-      "deaths": 3,
-      "assists": 11,
-      "win": true,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        3071,
-        3078,
-        1057,
-        3047,
-        1055,
-        3053
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "Bangha",
-      "tagLine": "TOP",
-      "riotId": "Bangha#TOP",
-      "championKey": "Yone",
-      "championName": "Yone",
-      "vsChampionKey": "Gnar",
-      "role": "TOP",
-      "kills": 6,
-      "deaths": 7,
-      "assists": 3,
-      "win": false,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        1037,
-        3153,
-        3006,
-        6673,
-        1086,
-        1038
-      ]
-    },
-    {
-      "matchId": "JP1_619987833",
-      "platform": "JP1",
-      "gameName": "Bluekun",
-      "tagLine": "JP1",
-      "riotId": "Bluekun#JP1",
-      "championKey": "Nautilus",
-      "championName": "Nautilus",
-      "vsChampionKey": "Rakan",
-      "role": "UTILITY",
-      "kills": 0,
-      "deaths": 6,
-      "assists": 9,
-      "win": false,
-      "durationSec": 1931,
-      "gameEndTs": 1798087918081,
-      "items": [
-        3877,
-        3190,
-        3222,
-        1028,
-        3111
-      ]
     }
   ],
   "champions": [
@@ -2963,14 +2957,14 @@
           "games": 4
         },
         {
-          "championKey": "Zed",
-          "name": "Zed",
-          "winRate": 54.5,
-          "games": 1
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 53.8,
+          "games": 3
         },
         {
-          "championKey": "Sett",
-          "name": "Sett",
+          "championKey": "Zed",
+          "name": "Zed",
           "winRate": 54.5,
           "games": 1
         }
@@ -2979,7 +2973,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.7,
+          "winRate": 52.7,
           "itemIds": [
             6333,
             3047,
@@ -2992,14 +2986,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.8,
+          "winRate": 53.8,
           "itemIds": [
             6692,
             3111,
             3065,
             6333,
-            6697,
-            6631
+            6610,
+            6697
           ]
         }
       ]
@@ -3013,6 +3007,12 @@
         {
           "championKey": "Zoe",
           "name": "Zoe",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
+          "championKey": "Neeko",
+          "name": "Neeko",
           "winRate": 58.3,
           "games": 2
         },
@@ -3031,21 +3031,15 @@
         {
           "championKey": "Viktor",
           "name": "Viktor",
-          "winRate": 53.8,
-          "games": 3
-        },
-        {
-          "championKey": "Gwen",
-          "name": "Gwen",
-          "winRate": 54.5,
-          "games": 1
+          "winRate": 57.1,
+          "games": 4
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 57.8,
+          "winRate": 55.9,
           "itemIds": [
             3118,
             3171,
@@ -3058,14 +3052,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 58.9,
+          "winRate": 57.0,
           "itemIds": [
             3089,
             3175,
-            3102,
             3118,
             3100,
-            3157
+            6653,
+            2065
           ]
         }
       ]
@@ -3111,14 +3105,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 46.7,
+          "winRate": 48.2,
           "itemIds": [
             3146,
             3175,
             4645,
             3157,
             3089,
-            3135
+            4646
           ]
         },
         {
@@ -3161,14 +3155,14 @@
           "games": 2
         },
         {
-          "championKey": "Taliyah",
-          "name": "Taliyah",
-          "winRate": 54.5,
-          "games": 1
+          "championKey": "Irelia",
+          "name": "Irelia",
+          "winRate": 58.3,
+          "games": 2
         },
         {
-          "championKey": "Azir",
-          "name": "Azir",
+          "championKey": "Taliyah",
+          "name": "Taliyah",
           "winRate": 54.5,
           "games": 1
         }
@@ -3193,7 +3187,7 @@
           "winRate": 53.6,
           "itemIds": [
             2523,
-            3174,
+            3173,
             6699,
             3031,
             6676,
@@ -3211,8 +3205,14 @@
         {
           "championKey": "Thresh",
           "name": "Thresh",
-          "winRate": 60.0,
-          "games": 5
+          "winRate": 62.5,
+          "games": 6
+        },
+        {
+          "championKey": "Blitzcrank",
+          "name": "Blitzcrank",
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "Senna",
@@ -3221,8 +3221,8 @@
           "games": 3
         },
         {
-          "championKey": "Blitzcrank",
-          "name": "Blitzcrank",
+          "championKey": "Lux",
+          "name": "Lux",
           "winRate": 58.3,
           "games": 2
         },
@@ -3231,19 +3231,13 @@
           "name": "Milio",
           "winRate": 58.3,
           "games": 2
-        },
-        {
-          "championKey": "Sona",
-          "name": "Sona",
-          "winRate": 57.1,
-          "games": 4
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.0,
+          "winRate": 50.0,
           "itemIds": [
             3050,
             3009,
@@ -3256,12 +3250,12 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.1,
+          "winRate": 51.1,
           "itemIds": [
             8020,
             3158,
-            3109,
             2065,
+            3109,
             3075,
             6664
           ]
@@ -3275,6 +3269,12 @@
       "trRole": "Üst",
       "counters": [
         {
+          "championKey": "Camille",
+          "name": "Camille",
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
           "championKey": "Tryndamere",
           "name": "Tryndamere",
           "winRate": 58.3,
@@ -3283,12 +3283,6 @@
         {
           "championKey": "Darius",
           "name": "Darius",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
-          "championKey": "Camille",
-          "name": "Camille",
           "winRate": 58.3,
           "games": 2
         },
@@ -3309,7 +3303,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.5,
+          "winRate": 49.1,
           "itemIds": [
             6692,
             3047,
@@ -3325,11 +3319,11 @@
           "winRate": 50.2,
           "itemIds": [
             2517,
-            3008,
+            3047,
             3026,
             3033,
-            3142,
-            3071
+            6333,
+            3142
           ]
         }
       ]
@@ -3343,12 +3337,6 @@
         {
           "championKey": "Janna",
           "name": "Janna",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
-          "championKey": "Lulu",
-          "name": "Lulu",
           "winRate": 54.5,
           "games": 1
         },
@@ -3369,33 +3357,39 @@
           "name": "Sylas",
           "winRate": 54.5,
           "games": 1
+        },
+        {
+          "championKey": "Graves",
+          "name": "Graves",
+          "winRate": 54.5,
+          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.0,
+          "winRate": 52.0,
           "itemIds": [
             3050,
-            3047,
+            3158,
             8020,
             6653,
             3068,
-            4005
+            3109
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.1,
+          "winRate": 53.1,
           "itemIds": [
-            4005,
-            3047,
-            3190,
             3109,
-            2502,
-            3050
+            3158,
+            4005,
+            3050,
+            3190,
+            2502
           ]
         }
       ]
@@ -3413,8 +3407,20 @@
           "games": 3
         },
         {
+          "championKey": "Galio",
+          "name": "Galio",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Bard",
           "name": "Bard",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
+          "championKey": "Shen",
+          "name": "Shen",
           "winRate": 58.3,
           "games": 2
         },
@@ -3423,25 +3429,13 @@
           "name": "Karma",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Zeri",
-          "name": "Zeri",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
-          "championKey": "Nasus",
-          "name": "Nasus",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.6,
+          "winRate": 51.3,
           "itemIds": [
             6657,
             3009,
@@ -3454,12 +3448,12 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.7,
+          "winRate": 52.4,
           "itemIds": [
             3040,
             3175,
+            3157,
             3152,
-            6657,
             3190,
             3135
           ]
@@ -3541,8 +3535,8 @@
         {
           "championKey": "Xayah",
           "name": "Xayah",
-          "winRate": 64.3,
-          "games": 4
+          "winRate": 65.0,
+          "games": 5
         },
         {
           "championKey": "Kalista",
@@ -3563,8 +3557,8 @@
           "games": 2
         },
         {
-          "championKey": "Jhin",
-          "name": "Jhin",
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
           "winRate": 53.8,
           "games": 3
         }
@@ -3573,12 +3567,12 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.2,
+          "winRate": 42.5,
           "itemIds": [
             3031,
             3173,
-            3036,
             6676,
+            3036,
             3095,
             2523
           ]
@@ -3590,10 +3584,10 @@
           "itemIds": [
             3033,
             3168,
+            3139,
             3095,
             3046,
-            6673,
-            3072
+            6673
           ]
         }
       ]
@@ -3639,7 +3633,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.5,
+          "winRate": 43.2,
           "itemIds": [
             3046,
             3158,
@@ -3656,10 +3650,10 @@
           "itemIds": [
             6672,
             3158,
-            3091,
-            3032,
             3046,
-            3031
+            3091,
+            3031,
+            3032
           ]
         }
       ]
@@ -3670,6 +3664,12 @@
       "enRole": "ADC",
       "trRole": "Nişancı",
       "counters": [
+        {
+          "championKey": "Draven",
+          "name": "Draven",
+          "winRate": 53.8,
+          "games": 3
+        },
         {
           "championKey": "Ziggs",
           "name": "Ziggs",
@@ -3693,19 +3693,13 @@
           "name": "Malphite",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Mel",
-          "name": "Mel",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 57.8,
+          "winRate": 57.4,
           "itemIds": [
             3116,
             3175,
@@ -3718,7 +3712,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 58.9,
+          "winRate": 58.5,
           "itemIds": [
             3157,
             3175,
@@ -3771,7 +3765,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.7,
+          "winRate": 50.6,
           "itemIds": [
             4645,
             3175,
@@ -3784,14 +3778,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.8,
+          "winRate": 51.7,
           "itemIds": [
             2503,
             3020,
             6653,
-            4645,
             3152,
-            3118
+            3118,
+            3102
           ]
         }
       ]
@@ -3837,7 +3831,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.5,
+          "winRate": 53.7,
           "itemIds": [
             3115,
             3175,
@@ -3850,14 +3844,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.6,
+          "winRate": 54.8,
           "itemIds": [
             3137,
-            3175,
+            3020,
             8010,
+            3115,
             3135,
-            3157,
-            2510
+            3157
           ]
         }
       ]
@@ -3883,27 +3877,27 @@
         {
           "championKey": "Pyke",
           "name": "Pyke",
-          "winRate": 53.8,
-          "games": 3
+          "winRate": 57.1,
+          "games": 4
+        },
+        {
+          "championKey": "Lulu",
+          "name": "Lulu",
+          "winRate": 52.9,
+          "games": 7
         },
         {
           "championKey": "Thresh",
           "name": "Thresh",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Taric",
-          "name": "Taric",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 56.3,
+          "winRate": 55.1,
           "itemIds": [
             3190,
             3009,
@@ -3916,7 +3910,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.4,
+          "winRate": 56.2,
           "itemIds": [
             3190,
             3111,
@@ -3969,27 +3963,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.4,
+          "winRate": 54.3,
           "itemIds": [
             6672,
             3047,
             3153,
             6333,
             3302,
-            3026
+            3124
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.5,
+          "winRate": 55.4,
           "itemIds": [
             6333,
             3111,
             3124,
             2504,
             6665,
-            3026
+            6672
           ]
         }
       ]
@@ -4005,12 +3999,6 @@
           "name": "Rakan",
           "winRate": 64.3,
           "games": 4
-        },
-        {
-          "championKey": "Nami",
-          "name": "Nami",
-          "winRate": 60.0,
-          "games": 5
         },
         {
           "championKey": "Nautilus",
@@ -4029,13 +4017,19 @@
           "name": "Soraka",
           "winRate": 57.1,
           "games": 4
+        },
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 52.4,
+          "games": 11
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.0,
+          "winRate": 50.0,
           "itemIds": [
             3190,
             3009,
@@ -4048,14 +4042,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 51.1,
           "itemIds": [
             4646,
             3158,
-            3152,
-            3742,
             3109,
-            3222
+            3152,
+            8020,
+            3742
           ]
         }
       ]
@@ -4101,7 +4095,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.1,
+          "winRate": 46.4,
           "itemIds": [
             3116,
             3020,
@@ -4118,9 +4112,9 @@
           "itemIds": [
             3157,
             3170,
-            3116,
             3135,
             4645,
+            3116,
             6653
           ]
         }
@@ -4135,14 +4129,20 @@
         {
           "championKey": "Nautilus",
           "name": "Nautilus",
-          "winRate": 63.6,
-          "games": 12
+          "winRate": 62.5,
+          "games": 14
         },
         {
           "championKey": "Alistar",
           "name": "Alistar",
           "winRate": 56.3,
           "games": 6
+        },
+        {
+          "championKey": "Karma",
+          "name": "Karma",
+          "winRate": 58.3,
+          "games": 2
         },
         {
           "championKey": "Pyke",
@@ -4155,19 +4155,13 @@
           "name": "Rek'Sai",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Karma",
-          "name": "Karma",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.0,
+          "winRate": 44.4,
           "itemIds": [
             3109,
             3047,
@@ -4182,10 +4176,10 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3109,
-            3111,
             3110,
+            3111,
             2525,
+            3109,
             3190,
             2504
           ]
@@ -4265,12 +4259,6 @@
       "trRole": "Nişancı",
       "counters": [
         {
-          "championKey": "Jhin",
-          "name": "Jhin",
-          "winRate": 61.9,
-          "games": 11
-        },
-        {
           "championKey": "Velkoz",
           "name": "Vel'Koz",
           "winRate": 58.3,
@@ -4289,17 +4277,23 @@
           "games": 2
         },
         {
-          "championKey": "Zeri",
-          "name": "Zeri",
-          "winRate": 54.5,
-          "games": 1
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 54.2,
+          "games": 14
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 53.3,
+          "games": 5
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.0,
+          "winRate": 47.2,
           "itemIds": [
             3031,
             3006,
@@ -4314,12 +4308,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3026,
-            3006,
             3095,
+            3006,
+            3026,
             3139,
             3142,
-            3072
+            3094
           ]
         }
       ]
@@ -4339,8 +4333,8 @@
         {
           "championKey": "Renekton",
           "name": "Renekton",
-          "winRate": 60.0,
-          "games": 10
+          "winRate": 61.9,
+          "games": 11
         },
         {
           "championKey": "Lulu",
@@ -4365,7 +4359,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.7,
+          "winRate": 50.3,
           "itemIds": [
             3078,
             3047,
@@ -4378,7 +4372,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.8,
+          "winRate": 51.4,
           "itemIds": [
             3161,
             3009,
@@ -4469,12 +4463,6 @@
           "games": 5
         },
         {
-          "championKey": "Nidalee",
-          "name": "Nidalee",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Yorick",
           "name": "Yorick",
           "winRate": 58.3,
@@ -4491,13 +4479,19 @@
           "name": "Wukong",
           "winRate": 57.1,
           "games": 4
+        },
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 53.8,
+          "games": 3
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.3,
+          "winRate": 51.9,
           "itemIds": [
             3742,
             3009,
@@ -4510,7 +4504,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.4,
+          "winRate": 53.0,
           "itemIds": [
             4401,
             3170,
@@ -4563,7 +4557,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.9,
+          "winRate": 47.6,
           "itemIds": [
             3508,
             3174,
@@ -4579,7 +4573,7 @@
           "winRate": 50.2,
           "itemIds": [
             6673,
-            3009,
+            3174,
             3026,
             3094,
             3156,
@@ -4607,16 +4601,16 @@
           "games": 2
         },
         {
-          "championKey": "Pantheon",
-          "name": "Pantheon",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Riven",
           "name": "Riven",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Pantheon",
+          "name": "Pantheon",
+          "winRate": 53.8,
+          "games": 3
         },
         {
           "championKey": "Vayne",
@@ -4629,7 +4623,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.8,
+          "winRate": 54.5,
           "itemIds": [
             3142,
             3047,
@@ -4642,14 +4636,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.9,
+          "winRate": 55.6,
           "itemIds": [
             3742,
             3174,
             6631,
+            3142,
             3075,
-            2504,
-            3071
+            2504
           ]
         }
       ]
@@ -4660,6 +4654,12 @@
       "enRole": "Jungle",
       "trRole": "Orman",
       "counters": [
+        {
+          "championKey": "Skarner",
+          "name": "Skarner",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "Nidalee",
           "name": "Nidalee",
@@ -4683,19 +4683,13 @@
           "name": "Aurora",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Skarner",
-          "name": "Skarner",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 42.9,
+          "winRate": 42.4,
           "itemIds": [
             2510,
             3175,
@@ -4710,9 +4704,9 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3089,
-            3111,
             3135,
+            3111,
+            3089,
             4645,
             3102,
             3115
@@ -4761,7 +4755,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 42.9,
+          "winRate": 42.3,
           "itemIds": [
             3084,
             3009,
@@ -4811,14 +4805,14 @@
           "games": 2
         },
         {
-          "championKey": "Smolder",
-          "name": "Smolder",
-          "winRate": 53.8,
-          "games": 3
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 58.3,
+          "games": 2
         },
         {
-          "championKey": "Twitch",
-          "name": "Twitch",
+          "championKey": "Smolder",
+          "name": "Smolder",
           "winRate": 53.8,
           "games": 3
         }
@@ -4827,20 +4821,20 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.6,
+          "winRate": 53.5,
           "itemIds": [
             3031,
             3174,
-            3072,
             2523,
             3036,
+            3072,
             6676
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.7,
+          "winRate": 54.6,
           "itemIds": [
             3156,
             3006,
@@ -4865,8 +4859,8 @@
           "games": 3
         },
         {
-          "championKey": "MonkeyKing",
-          "name": "Wukong",
+          "championKey": "Lux",
+          "name": "Lux",
           "winRate": 58.3,
           "games": 2
         },
@@ -4877,14 +4871,14 @@
           "games": 2
         },
         {
-          "championKey": "Naafiri",
-          "name": "Naafiri",
+          "championKey": "Leblanc",
+          "name": "LeBlanc",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Lux",
-          "name": "Lux",
+          "championKey": "Anivia",
+          "name": "Anivia",
           "winRate": 58.3,
           "games": 2
         }
@@ -4893,7 +4887,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.7,
+          "winRate": 45.1,
           "itemIds": [
             2510,
             3175,
@@ -4909,11 +4903,11 @@
           "winRate": 50.2,
           "itemIds": [
             3089,
-            3171,
+            3173,
             3143,
             3137,
             3146,
-            3152
+            3135
           ]
         }
       ]
@@ -4927,8 +4921,8 @@
         {
           "championKey": "Hecarim",
           "name": "Hecarim",
-          "winRate": 58.3,
-          "games": 2
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "JarvanIV",
@@ -4959,7 +4953,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.4,
+          "winRate": 52.2,
           "itemIds": [
             3100,
             3020,
@@ -4972,7 +4966,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.5,
+          "winRate": 53.3,
           "itemIds": [
             4646,
             3175,
@@ -5025,27 +5019,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.8,
+          "winRate": 53.1,
           "itemIds": [
             3100,
             3020,
             3089,
             4645,
-            4646,
-            3135
+            3135,
+            4646
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 55.9,
+          "winRate": 54.2,
           "itemIds": [
             4645,
             3111,
             3152,
             4646,
-            3135,
-            3102
+            3102,
+            3100
           ]
         }
       ]
@@ -5059,8 +5053,8 @@
         {
           "championKey": "Xayah",
           "name": "Xayah",
-          "winRate": 65.0,
-          "games": 6
+          "winRate": 64.7,
+          "games": 7
         },
         {
           "championKey": "Draven",
@@ -5075,30 +5069,30 @@
           "games": 3
         },
         {
-          "championKey": "Yasuo",
-          "name": "Yasuo",
-          "winRate": 58.3,
-          "games": 2
+          "championKey": "Mel",
+          "name": "Mel",
+          "winRate": 61.5,
+          "games": 3
         },
         {
-          "championKey": "Ahri",
-          "name": "Ahri",
-          "winRate": 58.3,
-          "games": 2
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 57.7,
+          "games": 16
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.6,
+          "winRate": 45.9,
           "itemIds": [
             3078,
             3175,
             3042,
-            2517,
             3161,
-            3146
+            2517,
+            6694
           ]
         },
         {
@@ -5107,7 +5101,7 @@
           "winRate": 50.2,
           "itemIds": [
             2517,
-            3171,
+            3175,
             3508,
             3003,
             3135,
@@ -5195,40 +5189,40 @@
           "games": 6
         },
         {
+          "championKey": "Gangplank",
+          "name": "Gangplank",
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
           "championKey": "Ambessa",
           "name": "Ambessa",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Tryndamere",
-          "name": "Tryndamere",
-          "winRate": 53.8,
-          "games": 3
+          "championKey": "Kayle",
+          "name": "Kayle",
+          "winRate": 58.3,
+          "games": 2
         },
         {
           "championKey": "Malphite",
           "name": "Malphite",
-          "winRate": 53.8,
-          "games": 3
-        },
-        {
-          "championKey": "Blitzcrank",
-          "name": "Blitzcrank",
-          "winRate": 54.5,
-          "games": 1
+          "winRate": 57.1,
+          "games": 4
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.8,
+          "winRate": 50.6,
           "itemIds": [
             3074,
             3047,
-            6333,
             3078,
+            6333,
             6692,
             3156
           ]
@@ -5236,12 +5230,12 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.9,
+          "winRate": 51.7,
           "itemIds": [
             3156,
             3009,
             3153,
-            2517,
+            6692,
             2065,
             6662
           ]
@@ -5289,7 +5283,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.7,
+          "winRate": 43.2,
           "itemIds": [
             3100,
             3171,
@@ -5304,9 +5298,9 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            4645,
-            3175,
             3135,
+            3175,
+            4645,
             3100,
             3157,
             3137
@@ -5333,36 +5327,36 @@
           "games": 2
         },
         {
+          "championKey": "Hwei",
+          "name": "Hwei",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Ezreal",
           "name": "Ezreal",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Ahri",
-          "name": "Ahri",
+          "championKey": "Ekko",
+          "name": "Ekko",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Riven",
-          "name": "Riven",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 61.5,
+          "winRate": 60.8,
           "itemIds": [
             4005,
             3173,
             3157,
             3152,
-            2504,
-            6664
+            6664,
+            2504
           ]
         },
         {
@@ -5421,26 +5415,26 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 49.1,
+          "winRate": 50.0,
           "itemIds": [
             3508,
             3047,
-            6676,
             6673,
+            6676,
             3031,
-            3036
+            3033
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 51.1,
           "itemIds": [
-            6695,
-            3158,
-            6676,
             3026,
+            3158,
             6699,
+            6695,
+            6676,
             2504
           ]
         }
@@ -5452,6 +5446,12 @@
       "enRole": "Top",
       "trRole": "Üst",
       "counters": [
+        {
+          "championKey": "Locke",
+          "name": "Locke",
+          "winRate": 61.5,
+          "games": 3
+        },
         {
           "championKey": "Ornn",
           "name": "Ornn",
@@ -5475,19 +5475,13 @@
           "name": "Talon",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Locke",
-          "name": "Locke",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 56.7,
+          "winRate": 53.1,
           "itemIds": [
             6631,
             3006,
@@ -5500,10 +5494,10 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.8,
+          "winRate": 54.2,
           "itemIds": [
             3071,
-            3006,
+            3009,
             3142,
             3046,
             3031,
@@ -5519,22 +5513,22 @@
       "trRole": "Üst",
       "counters": [
         {
-          "championKey": "Olaf",
-          "name": "Olaf",
+          "championKey": "Jax",
+          "name": "Jax",
           "winRate": 61.5,
           "games": 3
         },
         {
-          "championKey": "Jax",
-          "name": "Jax",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Jayce",
           "name": "Jayce",
-          "winRate": 58.3,
-          "games": 2
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
+          "championKey": "Olaf",
+          "name": "Olaf",
+          "winRate": 61.5,
+          "games": 3
         },
         {
           "championKey": "Urgot",
@@ -5553,7 +5547,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 49.2,
+          "winRate": 48.4,
           "itemIds": [
             3078,
             3047,
@@ -5566,7 +5560,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.3,
+          "winRate": 50.2,
           "itemIds": [
             3091,
             3009,
@@ -5597,12 +5591,6 @@
           "games": 2
         },
         {
-          "championKey": "Sion",
-          "name": "Sion",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
           "championKey": "Fiora",
           "name": "Fiora",
           "winRate": 54.5,
@@ -5613,13 +5601,19 @@
           "name": "Viego",
           "winRate": 54.5,
           "games": 1
+        },
+        {
+          "championKey": "Riven",
+          "name": "Riven",
+          "winRate": 54.5,
+          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.8,
+          "winRate": 54.7,
           "itemIds": [
             3100,
             3158,
@@ -5632,12 +5626,12 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.9,
+          "winRate": 55.8,
           "itemIds": [
-            6655,
-            3175,
-            3157,
             3152,
+            3175,
+            6655,
+            3157,
             3100,
             3135
           ]
@@ -5657,6 +5651,12 @@
           "games": 7
         },
         {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 60.0,
+          "games": 10
+        },
+        {
           "championKey": "Nocturne",
           "name": "Nocturne",
           "winRate": 61.5,
@@ -5669,14 +5669,8 @@
           "games": 6
         },
         {
-          "championKey": "Malphite",
-          "name": "Malphite",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
-          "championKey": "Diana",
-          "name": "Diana",
+          "championKey": "Sion",
+          "name": "Sion",
           "winRate": 58.3,
           "games": 2
         }
@@ -5685,7 +5679,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.0,
+          "winRate": 44.1,
           "itemIds": [
             6676,
             3047,
@@ -5703,9 +5697,9 @@
             6697,
             3008,
             3031,
-            3036,
             3026,
-            4401
+            4401,
+            3036
           ]
         }
       ]
@@ -5751,7 +5745,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.0,
+          "winRate": 51.8,
           "itemIds": [
             4645,
             3047,
@@ -5764,14 +5758,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.1,
+          "winRate": 52.9,
           "itemIds": [
             4633,
             3020,
             3115,
             3118,
-            3102,
-            3100
+            3165,
+            3102
           ]
         }
       ]
@@ -5791,8 +5785,8 @@
         {
           "championKey": "Khazix",
           "name": "Kha'Zix",
-          "winRate": 60.0,
-          "games": 5
+          "winRate": 56.3,
+          "games": 6
         },
         {
           "championKey": "Lillia",
@@ -5817,7 +5811,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.1,
+          "winRate": 46.9,
           "itemIds": [
             6333,
             3158,
@@ -5883,10 +5877,10 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.7,
+          "winRate": 44.0,
           "itemIds": [
             2503,
-            3175,
+            3020,
             3089,
             6655,
             6653,
@@ -5899,11 +5893,11 @@
           "winRate": 50.2,
           "itemIds": [
             4645,
-            3175,
-            3116,
+            3020,
             6655,
-            3089,
-            3135
+            3116,
+            8010,
+            3089
           ]
         }
       ]
@@ -5933,41 +5927,41 @@
           "games": 2
         },
         {
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 56.3,
+          "games": 6
+        },
+        {
           "championKey": "Locke",
           "name": "Locke",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Lissandra",
-          "name": "Lissandra",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.4,
+          "winRate": 50.0,
           "itemIds": [
             2503,
             3175,
             4645,
             6653,
-            3157,
-            3089
+            3089,
+            3157
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.5,
+          "winRate": 51.1,
           "itemIds": [
             3137,
             3171,
             6653,
-            3157,
+            4646,
             8010,
             4628
           ]
@@ -6059,8 +6053,8 @@
           "games": 3
         },
         {
-          "championKey": "Vladimir",
-          "name": "Vladimir",
+          "championKey": "Locke",
+          "name": "Locke",
           "winRate": 58.3,
           "games": 2
         },
@@ -6071,17 +6065,17 @@
           "games": 2
         },
         {
-          "championKey": "Fiora",
-          "name": "Fiora",
-          "winRate": 53.8,
-          "games": 3
+          "championKey": "Vladimir",
+          "name": "Vladimir",
+          "winRate": 58.3,
+          "games": 2
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.3,
+          "winRate": 45.5,
           "itemIds": [
             3153,
             3047,
@@ -6100,8 +6094,8 @@
             3168,
             3143,
             3302,
-            6672,
-            3139
+            3139,
+            6695
           ]
         }
       ]
@@ -6152,9 +6146,9 @@
             6617,
             3158,
             3107,
+            3504,
             3118,
-            6620,
-            3504
+            6620
           ]
         },
         {
@@ -6191,6 +6185,12 @@
           "games": 2
         },
         {
+          "championKey": "Lux",
+          "name": "Lux",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Nami",
           "name": "Nami",
           "winRate": 55.6,
@@ -6201,25 +6201,19 @@
           "name": "Blitzcrank",
           "winRate": 57.1,
           "games": 4
-        },
-        {
-          "championKey": "Soraka",
-          "name": "Soraka",
-          "winRate": 53.8,
-          "games": 3
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.5,
+          "winRate": 45.3,
           "itemIds": [
             6617,
             3009,
             2065,
-            3107,
             3222,
+            3107,
             6616
           ]
         },
@@ -6230,10 +6224,10 @@
           "itemIds": [
             3109,
             3009,
-            6617,
+            4005,
             3222,
-            6616,
-            4005
+            6617,
+            6616
           ]
         }
       ]
@@ -6269,37 +6263,37 @@
           "games": 2
         },
         {
-          "championKey": "Chogath",
-          "name": "Cho'Gath",
-          "winRate": 58.3,
-          "games": 2
+          "championKey": "Nocturne",
+          "name": "Nocturne",
+          "winRate": 56.3,
+          "games": 6
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.7,
+          "winRate": 49.7,
           "itemIds": [
             3071,
-            3047,
+            3111,
             6333,
             6698,
             6692,
-            6699
+            6696
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 50.8,
           "itemIds": [
             2517,
             3158,
-            3814,
-            3161,
             3026,
-            3110
+            3110,
+            3814,
+            3161
           ]
         }
       ]
@@ -6311,16 +6305,22 @@
       "trRole": "Üst",
       "counters": [
         {
+          "championKey": "Fiora",
+          "name": "Fiora",
+          "winRate": 62.5,
+          "games": 6
+        },
+        {
           "championKey": "Tryndamere",
           "name": "Tryndamere",
           "winRate": 64.3,
           "games": 4
         },
         {
-          "championKey": "Fiora",
-          "name": "Fiora",
-          "winRate": 60.0,
-          "games": 5
+          "championKey": "Ambessa",
+          "name": "Ambessa",
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "Jayce",
@@ -6329,14 +6329,8 @@
           "games": 3
         },
         {
-          "championKey": "Ambessa",
-          "name": "Ambessa",
-          "winRate": 61.5,
-          "games": 3
-        },
-        {
-          "championKey": "Gragas",
-          "name": "Gragas",
+          "championKey": "Kayle",
+          "name": "Kayle",
           "winRate": 61.5,
           "games": 3
         }
@@ -6345,14 +6339,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 43.0,
+          "winRate": 43.4,
           "itemIds": [
             3078,
             3047,
             6631,
             4633,
-            3157,
-            6333
+            6333,
+            3157
           ]
         },
         {
@@ -6364,8 +6358,8 @@
             3171,
             4633,
             3053,
-            2517,
-            3073
+            6695,
+            2517
           ]
         }
       ]
@@ -6377,16 +6371,16 @@
       "trRole": "Üst",
       "counters": [
         {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 62.5,
+          "games": 6
+        },
+        {
           "championKey": "Yone",
           "name": "Yone",
           "winRate": 64.3,
           "games": 4
-        },
-        {
-          "championKey": "JarvanIV",
-          "name": "Jarvan IV",
-          "winRate": 60.0,
-          "games": 5
         },
         {
           "championKey": "Nocturne",
@@ -6395,14 +6389,14 @@
           "games": 3
         },
         {
-          "championKey": "Graves",
-          "name": "Graves",
-          "winRate": 58.3,
-          "games": 2
+          "championKey": "Ambessa",
+          "name": "Ambessa",
+          "winRate": 61.5,
+          "games": 3
         },
         {
-          "championKey": "Singed",
-          "name": "Singed",
+          "championKey": "Nunu",
+          "name": "Nunu & Willump",
           "winRate": 58.3,
           "games": 2
         }
@@ -6411,7 +6405,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 43.7,
+          "winRate": 43.3,
           "itemIds": [
             6699,
             3158,
@@ -6426,12 +6420,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            6692,
-            3170,
-            3179,
             3075,
+            3173,
             6676,
-            3031
+            3031,
+            3179,
+            6692
           ]
         }
       ]
@@ -6463,8 +6457,8 @@
         {
           "championKey": "Kaisa",
           "name": "Kai'Sa",
-          "winRate": 59.1,
-          "games": 12
+          "winRate": 56.5,
+          "games": 13
         },
         {
           "championKey": "KogMaw",
@@ -6477,7 +6471,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.8,
+          "winRate": 48.3,
           "itemIds": [
             3031,
             3009,
@@ -6495,8 +6489,8 @@
             3026,
             3009,
             3094,
-            3032,
             3036,
+            3032,
             3031
           ]
         }
@@ -6543,7 +6537,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.6,
+          "winRate": 53.1,
           "itemIds": [
             3085,
             3006,
@@ -6556,14 +6550,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.7,
+          "winRate": 54.2,
           "itemIds": [
             3032,
             3006,
             3026,
+            3031,
             3095,
-            3072,
-            3085
+            3072
           ]
         }
       ]
@@ -6593,14 +6587,14 @@
           "games": 2
         },
         {
-          "championKey": "Irelia",
-          "name": "Irelia",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Fiora",
           "name": "Fiora",
+          "winRate": 57.1,
+          "games": 4
+        },
+        {
+          "championKey": "Gnar",
+          "name": "Gnar",
           "winRate": 57.1,
           "games": 4
         }
@@ -6609,12 +6603,12 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.5,
+          "winRate": 50.0,
           "itemIds": [
             6662,
             3047,
-            2504,
             6665,
+            2504,
             3065,
             3050
           ]
@@ -6622,14 +6616,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 51.1,
           "itemIds": [
-            3075,
-            3009,
             3110,
-            4401,
+            3009,
+            3075,
             3143,
-            3050
+            4401,
+            2504
           ]
         }
       ]
@@ -6649,8 +6643,8 @@
         {
           "championKey": "Zeri",
           "name": "Zeri",
-          "winRate": 62.5,
-          "games": 6
+          "winRate": 64.7,
+          "games": 7
         },
         {
           "championKey": "Lucian",
@@ -6675,14 +6669,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.0,
+          "winRate": 44.7,
           "itemIds": [
             3124,
             3006,
             6672,
             3302,
-            3115,
-            3157
+            3157,
+            3115
           ]
         },
         {
@@ -6692,10 +6686,10 @@
           "itemIds": [
             3031,
             3047,
-            3032,
             3137,
             3091,
-            6676
+            6676,
+            2512
           ]
         }
       ]
@@ -6706,6 +6700,12 @@
       "enRole": "ADC",
       "trRole": "Nişancı",
       "counters": [
+        {
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 63.2,
+          "games": 9
+        },
         {
           "championKey": "Caitlyn",
           "name": "Caitlyn",
@@ -6719,29 +6719,23 @@
           "games": 3
         },
         {
-          "championKey": "Jhin",
-          "name": "Jhin",
-          "winRate": 58.8,
-          "games": 7
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 59.1,
+          "games": 12
         },
         {
           "championKey": "Jinx",
           "name": "Jinx",
           "winRate": 58.3,
           "games": 2
-        },
-        {
-          "championKey": "Zeri",
-          "name": "Zeri",
-          "winRate": 56.3,
-          "games": 6
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.5,
+          "winRate": 44.1,
           "itemIds": [
             3087,
             3006,
@@ -6756,11 +6750,11 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            6665,
+            3091,
             3006,
             3139,
             3143,
-            3091,
+            6665,
             3146
           ]
         }
@@ -6775,12 +6769,6 @@
         {
           "championKey": "Swain",
           "name": "Swain",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
-          "championKey": "Camille",
-          "name": "Camille",
           "winRate": 58.3,
           "games": 2
         },
@@ -6801,13 +6789,19 @@
           "name": "Rell",
           "winRate": 57.1,
           "games": 4
+        },
+        {
+          "championKey": "Blitzcrank",
+          "name": "Blitzcrank",
+          "winRate": 57.1,
+          "games": 4
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.8,
+          "winRate": 46.4,
           "itemIds": [
             6620,
             3158,
@@ -6827,7 +6821,7 @@
             3110,
             3165,
             3190,
-            3107
+            6620
           ]
         }
       ]
@@ -6873,7 +6867,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 60.0,
+          "winRate": 59.4,
           "itemIds": [
             2503,
             3020,
@@ -6892,8 +6886,8 @@
             3020,
             3135,
             3157,
-            4645,
-            3089
+            3089,
+            4645
           ]
         }
       ]
@@ -7005,7 +6999,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.5,
+          "winRate": 53.8,
           "itemIds": [
             3100,
             3175,
@@ -7018,14 +7012,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.6,
+          "winRate": 54.9,
           "itemIds": [
             6672,
             3174,
             3302,
             3089,
-            3153,
-            6333
+            6333,
+            3153
           ]
         }
       ]
@@ -7071,7 +7065,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.5,
+          "winRate": 48.9,
           "itemIds": [
             3115,
             3009,
@@ -7087,11 +7081,11 @@
           "winRate": 50.2,
           "itemIds": [
             3124,
-            3175,
+            3006,
             3116,
-            3135,
-            2510,
-            3302
+            6672,
+            3031,
+            3032
           ]
         }
       ]
@@ -7137,7 +7131,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.6,
+          "winRate": 53.4,
           "itemIds": [
             6699,
             3158,
@@ -7150,7 +7144,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.7,
+          "winRate": 54.5,
           "itemIds": [
             3814,
             3158,
@@ -7203,7 +7197,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.2,
+          "winRate": 55.7,
           "itemIds": [
             4645,
             3020,
@@ -7216,14 +7210,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 55.3,
+          "winRate": 56.8,
           "itemIds": [
             3089,
-            3008,
+            3175,
+            4646,
             3135,
             3036,
-            3085,
-            3157
+            3085
           ]
         }
       ]
@@ -7269,7 +7263,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 42.1,
+          "winRate": 42.2,
           "itemIds": [
             3179,
             3158,
@@ -7335,7 +7329,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.9,
+          "winRate": 41.5,
           "itemIds": [
             6676,
             3111,
@@ -7401,13 +7395,13 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 43.2,
+          "winRate": 41.0,
           "itemIds": [
             3748,
             3047,
             3071,
-            3181,
             3053,
+            3181,
             6695
           ]
         },
@@ -7467,27 +7461,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.5,
+          "winRate": 50.0,
           "itemIds": [
             3124,
             3175,
             2510,
             4645,
             3302,
-            3089
+            3085
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.6,
+          "winRate": 51.1,
           "itemIds": [
             6675,
             3175,
             3302,
-            3124,
             3135,
-            3143
+            3143,
+            2504
           ]
         }
       ]
@@ -7533,7 +7527,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.8,
+          "winRate": 51.6,
           "itemIds": [
             6655,
             3175,
@@ -7546,12 +7540,12 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.9,
+          "winRate": 52.7,
           "itemIds": [
-            6655,
+            3146,
             3175,
             4645,
-            3146,
+            6655,
             3135,
             3102
           ]
@@ -7567,8 +7561,8 @@
         {
           "championKey": "MonkeyKing",
           "name": "Wukong",
-          "winRate": 61.5,
-          "games": 3
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "Vi",
@@ -7591,15 +7585,15 @@
         {
           "championKey": "Qiyana",
           "name": "Qiyana",
-          "winRate": 55.0,
-          "games": 10
+          "winRate": 54.5,
+          "games": 12
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 49.7,
+          "winRate": 50.6,
           "itemIds": [
             6692,
             3047,
@@ -7612,14 +7606,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.8,
+          "winRate": 51.7,
           "itemIds": [
             3065,
             3047,
-            3053,
             3026,
-            3071,
-            6333
+            3053,
+            6333,
+            3143
           ]
         }
       ]
@@ -7630,6 +7624,12 @@
       "enRole": "Support",
       "trRole": "Destek",
       "counters": [
+        {
+          "championKey": "Zilean",
+          "name": "Zilean",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "Soraka",
           "name": "Soraka",
@@ -7653,19 +7653,13 @@
           "name": "Lulu",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Nami",
-          "name": "Nami",
-          "winRate": 53.8,
-          "games": 3
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.2,
+          "winRate": 40.8,
           "itemIds": [
             3190,
             3047,
@@ -7684,8 +7678,8 @@
             3009,
             8020,
             4401,
-            3075,
-            3050
+            2524,
+            3075
           ]
         }
       ]
@@ -7711,8 +7705,8 @@
         {
           "championKey": "Graves",
           "name": "Graves",
-          "winRate": 57.1,
-          "games": 4
+          "winRate": 53.3,
+          "games": 5
         },
         {
           "championKey": "Volibear",
@@ -7731,7 +7725,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 46.7,
+          "winRate": 46.0,
           "itemIds": [
             6653,
             3158,
@@ -7750,8 +7744,8 @@
             3111,
             4633,
             3102,
-            3157,
-            3116
+            4629,
+            3157
           ]
         }
       ]
@@ -7781,14 +7775,14 @@
           "games": 5
         },
         {
-          "championKey": "Annie",
-          "name": "Annie",
-          "winRate": 54.5,
-          "games": 1
+          "championKey": "Akali",
+          "name": "Akali",
+          "winRate": 53.8,
+          "games": 3
         },
         {
-          "championKey": "Sylas",
-          "name": "Sylas",
+          "championKey": "Annie",
+          "name": "Annie",
           "winRate": 54.5,
           "games": 1
         }
@@ -7797,27 +7791,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.6,
+          "winRate": 51.5,
           "itemIds": [
-            2503,
-            3175,
             3152,
-            4645,
+            3175,
             3118,
+            2503,
+            4645,
             3157
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.7,
+          "winRate": 52.6,
           "itemIds": [
             4005,
             3020,
             3089,
             3118,
-            3152,
-            3135
+            4645,
+            3152
           ]
         }
       ]
@@ -7828,6 +7822,12 @@
       "enRole": "Mid",
       "trRole": "Orta",
       "counters": [
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 62.5,
+          "games": 6
+        },
         {
           "championKey": "Leblanc",
           "name": "LeBlanc",
@@ -7847,12 +7847,6 @@
           "games": 3
         },
         {
-          "championKey": "Kassadin",
-          "name": "Kassadin",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Viego",
           "name": "Viego",
           "winRate": 58.3,
@@ -7863,7 +7857,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.6,
+          "winRate": 46.2,
           "itemIds": [
             3100,
             3175,
@@ -7879,11 +7873,11 @@
           "winRate": 50.2,
           "itemIds": [
             6653,
-            3173,
+            3158,
+            3152,
             2510,
             4633,
-            3102,
-            3089
+            3102
           ]
         }
       ]
@@ -7897,8 +7891,8 @@
         {
           "championKey": "Jhin",
           "name": "Jhin",
-          "winRate": 56.3,
-          "games": 6
+          "winRate": 58.8,
+          "games": 7
         },
         {
           "championKey": "Tristana",
@@ -7929,7 +7923,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.9,
+          "winRate": 50.6,
           "itemIds": [
             3508,
             3168,
@@ -7942,13 +7936,13 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.0,
+          "winRate": 51.7,
           "itemIds": [
-            3031,
-            3168,
             3036,
-            6675,
+            3168,
+            3031,
             3026,
+            6675,
             6695
           ]
         }
@@ -7995,7 +7989,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.8,
+          "winRate": 53.9,
           "itemIds": [
             3504,
             3158,
@@ -8008,14 +8002,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 55.9,
+          "winRate": 55.0,
           "itemIds": [
             4005,
-            3158,
+            3047,
             2524,
-            3222,
+            3107,
             3109,
-            3107
+            3222
           ]
         }
       ]
@@ -8061,7 +8055,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 57.3,
+          "winRate": 57.9,
           "itemIds": [
             6655,
             3175,
@@ -8074,14 +8068,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 58.4,
+          "winRate": 59.0,
           "itemIds": [
             3089,
             3175,
             4005,
             3157,
             2503,
-            3152
+            3118
           ]
         }
       ]
@@ -8092,6 +8086,12 @@
       "enRole": "Top",
       "trRole": "Üst",
       "counters": [
+        {
+          "championKey": "Aatrox",
+          "name": "Aatrox",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "DrMundo",
           "name": "Dr. Mundo",
@@ -8115,36 +8115,30 @@
           "name": "Zyra",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Kassadin",
-          "name": "Kassadin",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.1,
+          "winRate": 52.1,
           "itemIds": [
             3118,
             3047,
             3110,
-            3075,
             3068,
+            3075,
             3050
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.2,
+          "winRate": 53.2,
           "itemIds": [
-            3068,
-            3175,
             6665,
+            3175,
+            3068,
             3075,
             2504,
             2525
@@ -8193,7 +8187,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.4,
+          "winRate": 50.0,
           "itemIds": [
             2503,
             3175,
@@ -8206,7 +8200,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.5,
+          "winRate": 51.1,
           "itemIds": [
             3157,
             3175,
@@ -8224,6 +8218,12 @@
       "enRole": "Support",
       "trRole": "Destek",
       "counters": [
+        {
+          "championKey": "Rell",
+          "name": "Rell",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "Janna",
           "name": "Janna",
@@ -8243,12 +8243,6 @@
           "games": 1
         },
         {
-          "championKey": "Seraphine",
-          "name": "Seraphine",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
           "championKey": "Renata",
           "name": "Renata Glasc",
           "winRate": 54.5,
@@ -8259,7 +8253,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 58.8,
+          "winRate": 59.0,
           "itemIds": [
             3190,
             3009,
@@ -8277,9 +8271,9 @@
             3190,
             3111,
             2525,
+            8020,
             3065,
-            2524,
-            8020
+            3050
           ]
         }
       ]
@@ -8325,27 +8319,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.4,
+          "winRate": 52.6,
           "itemIds": [
             6672,
             3047,
             6676,
-            3036,
             3124,
+            3036,
             6333
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.5,
+          "winRate": 53.7,
           "itemIds": [
             3073,
             3006,
             6676,
             3031,
             3156,
-            3036
+            6672
           ]
         }
       ]
@@ -8377,8 +8371,8 @@
         {
           "championKey": "Draven",
           "name": "Draven",
-          "winRate": 53.8,
-          "games": 3
+          "winRate": 57.1,
+          "games": 4
         },
         {
           "championKey": "Sylas",
@@ -8391,7 +8385,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.4,
+          "winRate": 53.5,
           "itemIds": [
             4645,
             3175,
@@ -8404,14 +8398,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.5,
+          "winRate": 54.6,
           "itemIds": [
             3152,
             3175,
             3157,
             3137,
             3116,
-            6655
+            3040
           ]
         }
       ]
@@ -8457,14 +8451,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 60.9,
+          "winRate": 60.4,
           "itemIds": [
             6617,
             3158,
             6620,
             3504,
-            3222,
-            6621
+            6621,
+            3222
           ]
         },
         {
@@ -8475,8 +8469,8 @@
             6617,
             3158,
             3222,
-            6621,
             6620,
+            6621,
             3504
           ]
         }
@@ -8489,16 +8483,22 @@
       "trRole": "Nişancı",
       "counters": [
         {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Kalista",
           "name": "Kalista",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Ezreal",
-          "name": "Ezreal",
-          "winRate": 54.5,
-          "games": 1
+          "championKey": "Jinx",
+          "name": "Jinx",
+          "winRate": 58.3,
+          "games": 2
         },
         {
           "championKey": "Varus",
@@ -8511,34 +8511,28 @@
           "name": "Kennen",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Jinx",
-          "name": "Jinx",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.5,
+          "winRate": 50.0,
           "itemIds": [
             6676,
             3006,
             3031,
             3072,
             3036,
-            6697
+            3142
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.6,
+          "winRate": 51.1,
           "itemIds": [
-            3031,
+            3814,
             3006,
             3142,
             3094,
@@ -8589,12 +8583,12 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.2,
+          "winRate": 41.7,
           "itemIds": [
             4633,
             3047,
-            3116,
             2510,
+            3116,
             3073,
             6653
           ]
@@ -8655,7 +8649,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.2,
+          "winRate": 50.0,
           "itemIds": [
             6653,
             3158,
@@ -8668,14 +8662,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.3,
+          "winRate": 51.1,
           "itemIds": [
             4005,
             3158,
-            2503,
             3157,
             3116,
-            3190
+            3190,
+            3165
           ]
         }
       ]
@@ -8721,20 +8715,20 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.9,
+          "winRate": 55.6,
           "itemIds": [
             6699,
             3111,
             3071,
             6333,
-            6694,
-            6695
+            6695,
+            6694
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.0,
+          "winRate": 56.7,
           "itemIds": [
             6333,
             3111,
@@ -8752,12 +8746,6 @@
       "enRole": "Support",
       "trRole": "Destek",
       "counters": [
-        {
-          "championKey": "Bard",
-          "name": "Bard",
-          "winRate": 61.5,
-          "games": 3
-        },
         {
           "championKey": "Taric",
           "name": "Taric",
@@ -8781,13 +8769,19 @@
           "name": "Maokai",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Morgana",
+          "name": "Morgana",
+          "winRate": 58.3,
+          "games": 2
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.2,
+          "winRate": 49.3,
           "itemIds": [
             6620,
             3158,
@@ -8800,11 +8794,11 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.3,
+          "winRate": 50.4,
           "itemIds": [
-            6617,
-            3009,
             6621,
+            3009,
+            6617,
             3107,
             3102,
             2504
@@ -8853,7 +8847,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 40.7,
+          "winRate": 40.0,
           "itemIds": [
             3078,
             3158,
@@ -8868,11 +8862,11 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            6662,
-            3158,
             6692,
+            3158,
+            6662,
             3065,
-            3143,
+            3110,
             6609
           ]
         }
@@ -8885,16 +8879,22 @@
       "trRole": "Destek",
       "counters": [
         {
-          "championKey": "Rakan",
-          "name": "Rakan",
-          "winRate": 60.0,
-          "games": 5
+          "championKey": "Seraphine",
+          "name": "Seraphine",
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "Alistar",
           "name": "Alistar",
-          "winRate": 59.1,
-          "games": 12
+          "winRate": 60.9,
+          "games": 13
+        },
+        {
+          "championKey": "Rakan",
+          "name": "Rakan",
+          "winRate": 56.3,
+          "games": 6
         },
         {
           "championKey": "Pantheon",
@@ -8903,43 +8903,37 @@
           "games": 2
         },
         {
-          "championKey": "Seraphine",
-          "name": "Seraphine",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
-          "championKey": "Thresh",
-          "name": "Thresh",
-          "winRate": 57.1,
-          "games": 4
+          "championKey": "Bard",
+          "name": "Bard",
+          "winRate": 55.6,
+          "games": 8
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.3,
+          "winRate": 49.1,
           "itemIds": [
             3190,
             3047,
             3109,
             2525,
-            2524,
-            3050
+            3050,
+            2524
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.4,
+          "winRate": 50.2,
           "itemIds": [
             2524,
-            3111,
+            3009,
             3107,
             3075,
-            8020,
-            3143
+            2525,
+            8020
           ]
         }
       ]
@@ -8975,8 +8969,8 @@
           "games": 1
         },
         {
-          "championKey": "Rell",
-          "name": "Rell",
+          "championKey": "Nami",
+          "name": "Nami",
           "winRate": 54.5,
           "games": 1
         }
@@ -8985,12 +8979,12 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.1,
+          "winRate": 54.0,
           "itemIds": [
             3152,
             3158,
-            4646,
             3157,
+            4646,
             3110,
             4645
           ]
@@ -8998,14 +8992,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.2,
+          "winRate": 55.1,
           "itemIds": [
             4645,
             3175,
             3157,
+            4005,
             3102,
-            3085,
-            3087
+            3085
           ]
         }
       ]
@@ -9017,22 +9011,22 @@
       "trRole": "Orman",
       "counters": [
         {
-          "championKey": "JarvanIV",
-          "name": "Jarvan IV",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Naafiri",
           "name": "Naafiri",
           "winRate": 58.3,
           "games": 2
         },
         {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 57.1,
+          "games": 4
+        },
+        {
           "championKey": "Talon",
           "name": "Talon",
-          "winRate": 53.8,
-          "games": 3
+          "winRate": 53.3,
+          "games": 5
         },
         {
           "championKey": "LeeSin",
@@ -9051,7 +9045,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 46.5,
+          "winRate": 48.1,
           "itemIds": [
             3100,
             3020,
@@ -9069,8 +9063,8 @@
             3152,
             3047,
             3089,
-            3135,
             3157,
+            3135,
             3078
           ]
         }
@@ -9183,14 +9177,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 59.1,
+          "winRate": 60.9,
           "itemIds": [
             3073,
             3047,
             6631,
             3071,
-            6333,
-            3026
+            3026,
+            6333
           ]
         },
         {
@@ -9201,8 +9195,8 @@
             6631,
             3047,
             3073,
-            6333,
             3026,
+            6333,
             3071
           ]
         }
@@ -9249,7 +9243,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 37.5,
+          "winRate": 44.4,
           "itemIds": [
             6653,
             3111,
@@ -9264,12 +9258,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3102,
-            3020,
             3065,
+            3111,
+            4629,
+            3102,
             8020,
-            3089,
-            2524
+            3089
           ]
         }
       ]
@@ -9315,7 +9309,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.0,
+          "winRate": 48.1,
           "itemIds": [
             3073,
             3047,
@@ -9332,10 +9326,10 @@
           "itemIds": [
             3156,
             3009,
-            3033,
             3075,
             3036,
-            6610
+            6610,
+            3026
           ]
         }
       ]
@@ -9365,16 +9359,16 @@
           "games": 2
         },
         {
+          "championKey": "Yone",
+          "name": "Yone",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Zed",
           "name": "Zed",
           "winRate": 57.1,
           "games": 4
-        },
-        {
-          "championKey": "Syndra",
-          "name": "Syndra",
-          "winRate": 53.8,
-          "games": 3
         }
       ],
       "builds": [
@@ -9447,27 +9441,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.4,
+          "winRate": 48.9,
           "itemIds": [
             2502,
             3047,
             6664,
-            6665,
             2504,
+            6665,
             3109
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.5,
+          "winRate": 50.2,
           "itemIds": [
             3109,
             3047,
             6665,
-            3068,
             3121,
-            2525
+            3068,
+            3084
           ]
         }
       ]
@@ -9481,8 +9475,8 @@
         {
           "championKey": "Orianna",
           "name": "Orianna",
-          "winRate": 61.5,
-          "games": 3
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "LeeSin",
@@ -9513,7 +9507,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 49.6,
+          "winRate": 48.8,
           "itemIds": [
             3071,
             3047,
@@ -9526,14 +9520,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.7,
+          "winRate": 50.2,
           "itemIds": [
-            3814,
-            3173,
             2504,
+            3173,
+            3026,
             3142,
             6333,
-            3026
+            6694
           ]
         }
       ]
@@ -9557,29 +9551,29 @@
           "games": 2
         },
         {
-          "championKey": "Bard",
-          "name": "Bard",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Rell",
           "name": "Rell",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Alistar",
-          "name": "Alistar",
+          "championKey": "Bard",
+          "name": "Bard",
           "winRate": 53.8,
           "games": 3
+        },
+        {
+          "championKey": "Braum",
+          "name": "Braum",
+          "winRate": 54.5,
+          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.9,
+          "winRate": 47.3,
           "itemIds": [
             3190,
             3009,
@@ -9596,8 +9590,8 @@
           "itemIds": [
             6610,
             3047,
-            6664,
             3121,
+            6664,
             3142,
             3179
           ]
@@ -9645,7 +9639,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.3,
+          "winRate": 52.9,
           "itemIds": [
             3179,
             3009,
@@ -9658,7 +9652,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.4,
+          "winRate": 54.0,
           "itemIds": [
             6699,
             3158,
@@ -9676,6 +9670,12 @@
       "enRole": "Jungle",
       "trRole": "Orman",
       "counters": [
+        {
+          "championKey": "Zyra",
+          "name": "Zyra",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "Graves",
           "name": "Graves",
@@ -9699,19 +9699,13 @@
           "name": "Cho'Gath",
           "winRate": 57.1,
           "games": 4
-        },
-        {
-          "championKey": "Rengar",
-          "name": "Rengar",
-          "winRate": 53.3,
-          "games": 5
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.5,
+          "winRate": 49.6,
           "itemIds": [
             6699,
             3158,
@@ -9724,7 +9718,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.6,
+          "winRate": 50.7,
           "itemIds": [
             3026,
             3158,
@@ -9777,7 +9771,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.3,
+          "winRate": 51.1,
           "itemIds": [
             3814,
             3009,
@@ -9790,14 +9784,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.4,
+          "winRate": 52.2,
           "itemIds": [
             6676,
             3009,
-            6698,
             3036,
             3026,
-            3814
+            6698,
+            3031
           ]
         }
       ]
@@ -9843,27 +9837,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.2,
+          "winRate": 53.5,
           "itemIds": [
             3050,
             3158,
             3190,
             3109,
             2065,
-            8020
+            3222
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 55.3,
+          "winRate": 54.6,
           "itemIds": [
             2065,
-            3047,
+            3158,
             8020,
             3152,
             4646,
-            3222
+            3109
           ]
         }
       ]
@@ -9969,7 +9963,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.2,
+          "winRate": 55.1,
           "itemIds": [
             3161,
             3047,
@@ -9982,14 +9976,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.3,
+          "winRate": 56.2,
           "itemIds": [
             3814,
             3111,
+            3161,
+            3748,
             6333,
-            6697,
-            3156,
-            6698
+            6697
           ]
         }
       ]
@@ -10007,22 +10001,22 @@
           "games": 4
         },
         {
-          "championKey": "Nautilus",
-          "name": "Nautilus",
-          "winRate": 56.3,
-          "games": 6
-        },
-        {
           "championKey": "Renata",
           "name": "Renata Glasc",
-          "winRate": 58.3,
-          "games": 2
+          "winRate": 61.5,
+          "games": 3
         },
         {
           "championKey": "Janna",
           "name": "Janna",
           "winRate": 53.3,
           "games": 5
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 52.9,
+          "games": 7
         },
         {
           "championKey": "Sona",
@@ -10035,27 +10029,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 56.0,
+          "winRate": 54.3,
           "itemIds": [
             3050,
             3047,
-            3190,
             3109,
-            2524,
-            8020
+            3190,
+            8020,
+            2525
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.1,
+          "winRate": 55.4,
           "itemIds": [
             2525,
             3047,
             3109,
             3190,
             3050,
-            3075
+            2524
           ]
         }
       ]
@@ -10075,8 +10069,8 @@
         {
           "championKey": "Rakan",
           "name": "Rakan",
-          "winRate": 58.3,
-          "games": 2
+          "winRate": 61.5,
+          "games": 3
         },
         {
           "championKey": "Nautilus",
@@ -10101,14 +10095,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.8,
+          "winRate": 47.1,
           "itemIds": [
             3109,
             3158,
             3190,
             3222,
             2524,
-            4005
+            3107
           ]
         },
         {
@@ -10117,7 +10111,7 @@
           "winRate": 50.2,
           "itemIds": [
             3222,
-            3009,
+            3047,
             2065,
             3504,
             3190,
@@ -10139,12 +10133,6 @@
           "games": 4
         },
         {
-          "championKey": "Yone",
-          "name": "Yone",
-          "winRate": 53.3,
-          "games": 5
-        },
-        {
           "championKey": "Sylas",
           "name": "Sylas",
           "winRate": 54.5,
@@ -10161,13 +10149,19 @@
           "name": "Illaoi",
           "winRate": 54.5,
           "games": 1
+        },
+        {
+          "championKey": "Volibear",
+          "name": "Volibear",
+          "winRate": 54.5,
+          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.7,
+          "winRate": 49.4,
           "itemIds": [
             6692,
             3047,
@@ -10180,7 +10174,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 50.5,
           "itemIds": [
             3053,
             3111,
@@ -10233,7 +10227,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 57.7,
+          "winRate": 59.7,
           "itemIds": [
             3179,
             3158,
@@ -10246,13 +10240,13 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 58.8,
+          "winRate": 59.5,
           "itemIds": [
             3036,
             3008,
             3814,
             6698,
-            2517,
+            3026,
             3179
           ]
         }
@@ -10289,17 +10283,17 @@
           "games": 2
         },
         {
-          "championKey": "Jayce",
-          "name": "Jayce",
-          "winRate": 53.8,
-          "games": 3
+          "championKey": "Talon",
+          "name": "Talon",
+          "winRate": 58.3,
+          "games": 2
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.0,
+          "winRate": 47.7,
           "itemIds": [
             6333,
             3158,
@@ -10312,14 +10306,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.1,
+          "winRate": 50.2,
           "itemIds": [
-            3033,
-            3171,
-            6699,
             3156,
+            3171,
+            3033,
+            6699,
             2512,
-            2517
+            3065
           ]
         }
       ]
@@ -10349,14 +10343,14 @@
           "games": 1
         },
         {
-          "championKey": "Pantheon",
-          "name": "Pantheon",
+          "championKey": "Camille",
+          "name": "Camille",
           "winRate": 54.5,
           "games": 1
         },
         {
-          "championKey": "Camille",
-          "name": "Camille",
+          "championKey": "Renekton",
+          "name": "Renekton",
           "winRate": 54.5,
           "games": 1
         }
@@ -10365,7 +10359,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.6,
+          "winRate": 51.3,
           "itemIds": [
             6653,
             3047,
@@ -10378,14 +10372,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 52.4,
           "itemIds": [
             4633,
             3175,
             3152,
             3157,
-            6653,
-            8010
+            4646,
+            6653
           ]
         }
       ]
@@ -10431,7 +10425,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 46.5,
+          "winRate": 45.5,
           "itemIds": [
             6657,
             3175,
@@ -10475,6 +10469,12 @@
           "games": 2
         },
         {
+          "championKey": "Draven",
+          "name": "Draven",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Corki",
           "name": "Corki",
           "winRate": 53.8,
@@ -10485,26 +10485,20 @@
           "name": "Kai'Sa",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Zeri",
-          "name": "Zeri",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.6,
+          "winRate": 47.5,
           "itemIds": [
             6676,
             3006,
             3031,
             3036,
             6673,
-            3156
+            3026
           ]
         },
         {
@@ -10512,12 +10506,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            6673,
-            3006,
             3026,
+            3006,
+            6673,
             2517,
             6333,
-            3031
+            3139
           ]
         }
       ]
@@ -10563,14 +10557,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 40.9,
+          "winRate": 45.8,
           "itemIds": [
             3084,
             3047,
-            3121,
-            2502,
             3050,
-            2510
+            2510,
+            3121,
+            2502
           ]
         },
         {
@@ -10579,11 +10573,11 @@
           "winRate": 50.2,
           "itemIds": [
             2525,
-            3111,
-            2504,
-            2502,
+            3173,
             3050,
-            6664
+            2504,
+            3068,
+            2502
           ]
         }
       ]
@@ -10594,18 +10588,6 @@
       "enRole": "Support",
       "trRole": "Destek",
       "counters": [
-        {
-          "championKey": "Lux",
-          "name": "Lux",
-          "winRate": 61.5,
-          "games": 3
-        },
-        {
-          "championKey": "Nautilus",
-          "name": "Nautilus",
-          "winRate": 58.8,
-          "games": 7
-        },
         {
           "championKey": "Blitzcrank",
           "name": "Blitzcrank",
@@ -10623,20 +10605,32 @@
           "name": "Morgana",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Nautilus",
+          "name": "Nautilus",
+          "winRate": 55.6,
+          "games": 8
+        },
+        {
+          "championKey": "Lux",
+          "name": "Lux",
+          "winRate": 57.1,
+          "games": 4
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.9,
+          "winRate": 46.6,
           "itemIds": [
             3071,
             3009,
             3087,
             3094,
-            3046,
-            2523
+            3142,
+            3046
           ]
         },
         {
@@ -10695,7 +10689,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.0,
+          "winRate": 54.4,
           "itemIds": [
             3116,
             3158,
@@ -10708,7 +10702,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.1,
+          "winRate": 55.5,
           "itemIds": [
             2065,
             3158,
@@ -10761,12 +10755,12 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 42.3,
+          "winRate": 40.7,
           "itemIds": [
             6631,
             3009,
-            2501,
             3071,
+            2501,
             3161,
             3053
           ]
@@ -10777,7 +10771,7 @@
           "winRate": 50.2,
           "itemIds": [
             2501,
-            3009,
+            3111,
             3161,
             3083,
             3053,
@@ -10827,7 +10821,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 36.6,
+          "winRate": 37.8,
           "itemIds": [
             4005,
             3158,
@@ -10842,9 +10836,9 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            6699,
-            3047,
             3179,
+            3111,
+            6699,
             4629,
             3814,
             3142
@@ -10859,8 +10853,20 @@
       "trRole": "Üst",
       "counters": [
         {
+          "championKey": "Zaahen",
+          "name": "Zaahen",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Garen",
           "name": "Garen",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
+          "championKey": "KSante",
+          "name": "K'Sante",
           "winRate": 58.3,
           "games": 2
         },
@@ -10875,25 +10881,13 @@
           "name": "Warwick",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Amumu",
-          "name": "Amumu",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
-          "championKey": "Olaf",
-          "name": "Olaf",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.9,
+          "winRate": 54.0,
           "itemIds": [
             3748,
             3047,
@@ -10906,13 +10900,13 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.0,
+          "winRate": 55.1,
           "itemIds": [
             3143,
             3047,
             2510,
-            3068,
-            2502,
+            3050,
+            3748,
             3083
           ]
         }
@@ -10959,7 +10953,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.2,
+          "winRate": 40.0,
           "itemIds": [
             3073,
             3111,
@@ -11025,7 +11019,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.6,
+          "winRate": 54.1,
           "itemIds": [
             6653,
             3009,
@@ -11038,7 +11032,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.7,
+          "winRate": 55.2,
           "itemIds": [
             3742,
             3009,
@@ -11091,20 +11085,20 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.2,
+          "winRate": 51.1,
           "itemIds": [
             2502,
             3047,
             3068,
             6664,
-            3075,
-            3143
+            3143,
+            2504
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.3,
+          "winRate": 52.2,
           "itemIds": [
             3068,
             3047,
@@ -11131,6 +11125,18 @@
         {
           "championKey": "Veigar",
           "name": "Veigar",
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
+          "championKey": "Lux",
+          "name": "Lux",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
+          "championKey": "Karthus",
+          "name": "Karthus",
           "winRate": 58.3,
           "games": 2
         },
@@ -11139,25 +11145,13 @@
           "name": "Jhin",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Viktor",
-          "name": "Viktor",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
-          "championKey": "Ziggs",
-          "name": "Ziggs",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 41.7,
+          "winRate": 40.4,
           "itemIds": [
             3032,
             3006,
@@ -11176,7 +11170,7 @@
             3006,
             3139,
             3046,
-            6675,
+            3508,
             3026
           ]
         }
@@ -11223,27 +11217,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 57.5,
+          "winRate": 58.3,
           "itemIds": [
             3084,
             3047,
             2502,
-            3143,
             3065,
+            3143,
             2525
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 58.6,
+          "winRate": 59.4,
           "itemIds": [
-            3143,
+            3065,
             3047,
+            3143,
             2524,
             3121,
-            2525,
-            3065
+            3084
           ]
         }
       ]
@@ -11273,6 +11267,12 @@
           "games": 1
         },
         {
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
+          "winRate": 54.5,
+          "games": 1
+        },
+        {
           "championKey": "Kennen",
           "name": "Kennen",
           "winRate": 50.0,
@@ -11287,8 +11287,8 @@
           "itemIds": [
             3508,
             3171,
-            3071,
             3161,
+            3071,
             3031,
             3094
           ]
@@ -11300,8 +11300,8 @@
           "itemIds": [
             3508,
             3170,
-            3071,
             3161,
+            3071,
             3031,
             3094
           ]
@@ -11327,20 +11327,20 @@
           "games": 5
         },
         {
-          "championKey": "Nami",
-          "name": "Nami",
-          "winRate": 52.9,
-          "games": 7
-        },
-        {
-          "championKey": "Karma",
-          "name": "Karma",
-          "winRate": 53.8,
-          "games": 3
-        },
-        {
           "championKey": "Yuumi",
           "name": "Yuumi",
+          "winRate": 54.5,
+          "games": 1
+        },
+        {
+          "championKey": "Swain",
+          "name": "Swain",
+          "winRate": 54.5,
+          "games": 1
+        },
+        {
+          "championKey": "Ivern",
+          "name": "Ivern",
           "winRate": 54.5,
           "games": 1
         }
@@ -11349,27 +11349,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.2,
+          "winRate": 54.1,
           "itemIds": [
             6620,
             3009,
             6616,
-            2530,
             3040,
+            2530,
             6617
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.3,
+          "winRate": 55.2,
           "itemIds": [
             6616,
             3047,
             6617,
+            6620,
             2530,
-            3157,
-            6620
+            3157
           ]
         }
       ]
@@ -11415,7 +11415,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 52.8,
+          "winRate": 50.9,
           "itemIds": [
             6617,
             3158,
@@ -11428,12 +11428,12 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 53.9,
+          "winRate": 52.0,
           "itemIds": [
             3222,
             3158,
-            3107,
             6621,
+            3107,
             2530,
             6617
           ]
@@ -11443,9 +11443,15 @@
     {
       "championKey": "Swain",
       "name": "Swain",
-      "enRole": "Support",
-      "trRole": "Destek",
+      "enRole": "ADC",
+      "trRole": "Nişancı",
       "counters": [
+        {
+          "championKey": "Yunara",
+          "name": "Yunara",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "Riven",
           "name": "Riven",
@@ -11469,37 +11475,31 @@
           "name": "Twitch",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Syndra",
-          "name": "Syndra",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.0,
+          "winRate": 50.9,
           "itemIds": [
             3116,
             3047,
             3157,
             6653,
-            3110,
-            2503
+            2503,
+            3110
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.1,
+          "winRate": 52.0,
           "itemIds": [
             3109,
             3047,
+            8020,
             3118,
-            8010,
             3089,
             2504
           ]
@@ -11547,7 +11547,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.7,
+          "winRate": 54.3,
           "itemIds": [
             3152,
             3158,
@@ -11560,14 +11560,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.8,
+          "winRate": 55.4,
           "itemIds": [
             4645,
             3020,
             3089,
-            4646,
             4629,
-            3100
+            3100,
+            4646
           ]
         }
       ]
@@ -11579,61 +11579,61 @@
       "trRole": "Orta",
       "counters": [
         {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
           "championKey": "Galio",
           "name": "Galio",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Sylas",
-          "name": "Sylas",
+          "championKey": "Yone",
+          "name": "Yone",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Locke",
+          "name": "Locke",
+          "winRate": 55.6,
+          "games": 8
         },
         {
           "championKey": "Cassiopeia",
           "name": "Cassiopeia",
           "winRate": 57.1,
           "games": 4
-        },
-        {
-          "championKey": "Locke",
-          "name": "Locke",
-          "winRate": 53.3,
-          "games": 5
-        },
-        {
-          "championKey": "Taliyah",
-          "name": "Taliyah",
-          "winRate": 52.9,
-          "games": 7
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.2,
+          "winRate": 52.2,
           "itemIds": [
             2503,
             3175,
             3089,
             4645,
-            3152,
-            6655
+            6655,
+            3152
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.3,
+          "winRate": 53.3,
           "itemIds": [
             3157,
             3170,
+            3135,
             4005,
             3137,
-            3089,
-            3135
+            3089
           ]
         }
       ]
@@ -11711,6 +11711,12 @@
       "trRole": "Orman",
       "counters": [
         {
+          "championKey": "RekSai",
+          "name": "Rek'Sai",
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
           "championKey": "Ryze",
           "name": "Ryze",
           "winRate": 61.5,
@@ -11723,14 +11729,8 @@
           "games": 2
         },
         {
-          "championKey": "RekSai",
-          "name": "Rek'Sai",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
-          "championKey": "Xerath",
-          "name": "Xerath",
+          "championKey": "Lillia",
+          "name": "Lillia",
           "winRate": 58.3,
           "games": 2
         },
@@ -11745,13 +11745,13 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 43.9,
+          "winRate": 42.0,
           "itemIds": [
             2503,
             3020,
             4645,
-            3116,
             3157,
+            3116,
             3089
           ]
         },
@@ -11760,12 +11760,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3157,
-            3175,
             3135,
-            6653,
+            3175,
+            3157,
             3089,
-            3152
+            6653,
+            6655
           ]
         }
       ]
@@ -11776,12 +11776,6 @@
       "enRole": "Jungle",
       "trRole": "Orman",
       "counters": [
-        {
-          "championKey": "Sylas",
-          "name": "Sylas",
-          "winRate": 60.0,
-          "games": 5
-        },
         {
           "championKey": "Kayn",
           "name": "Kayn",
@@ -11795,30 +11789,36 @@
           "games": 7
         },
         {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 56.3,
+          "games": 6
+        },
+        {
           "championKey": "Aatrox",
           "name": "Aatrox",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "Qiyana",
-          "name": "Qiyana",
-          "winRate": 53.8,
-          "games": 3
+          "championKey": "TwistedFate",
+          "name": "Twisted Fate",
+          "winRate": 58.3,
+          "games": 2
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.2,
+          "winRate": 46.4,
           "itemIds": [
             3179,
             3009,
             6699,
             6697,
-            3036,
-            3814
+            3814,
+            3036
           ]
         },
         {
@@ -11827,11 +11827,11 @@
           "winRate": 50.2,
           "itemIds": [
             6694,
-            3158,
+            3111,
+            2520,
+            3036,
             3142,
-            2517,
-            6697,
-            3036
+            3814
           ]
         }
       ]
@@ -11943,7 +11943,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 37.8,
+          "winRate": 36.8,
           "itemIds": [
             3087,
             3009,
@@ -11981,6 +11981,12 @@
           "games": 4
         },
         {
+          "championKey": "Maokai",
+          "name": "Maokai",
+          "winRate": 61.5,
+          "games": 3
+        },
+        {
           "championKey": "Morgana",
           "name": "Morgana",
           "winRate": 61.5,
@@ -11993,12 +11999,6 @@
           "games": 9
         },
         {
-          "championKey": "Maokai",
-          "name": "Maokai",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Rakan",
           "name": "Rakan",
           "winRate": 58.3,
@@ -12009,7 +12009,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.2,
+          "winRate": 48.7,
           "itemIds": [
             3190,
             3009,
@@ -12024,12 +12024,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3110,
+            2504,
             3047,
             3109,
+            3110,
             3222,
-            3075,
-            3107
+            3075
           ]
         }
       ]
@@ -12053,6 +12053,12 @@
           "games": 4
         },
         {
+          "championKey": "Samira",
+          "name": "Samira",
+          "winRate": 53.8,
+          "games": 3
+        },
+        {
           "championKey": "Lux",
           "name": "Lux",
           "winRate": 53.8,
@@ -12063,19 +12069,13 @@
           "name": "Kayle",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Hwei",
-          "name": "Hwei",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.6,
+          "winRate": 52.6,
           "itemIds": [
             6675,
             3008,
@@ -12088,14 +12088,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.7,
+          "winRate": 53.7,
           "itemIds": [
             6675,
             3008,
             3156,
             3036,
-            2501,
-            3046
+            3031,
+            2501
           ]
         }
       ]
@@ -12141,11 +12141,11 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 44.4,
+          "winRate": 48.3,
           "itemIds": [
-            3074,
-            3111,
             3078,
+            3111,
+            3074,
             3065,
             3153,
             3109
@@ -12158,10 +12158,10 @@
           "itemIds": [
             3065,
             3111,
-            8020,
-            3109,
             3078,
-            3742
+            8020,
+            3075,
+            3109
           ]
         }
       ]
@@ -12207,27 +12207,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 56.7,
+          "winRate": 55.4,
           "itemIds": [
             3074,
             3006,
             3032,
-            3036,
             3031,
-            6675
+            3036,
+            3046
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.8,
+          "winRate": 56.5,
           "itemIds": [
             2517,
             3006,
+            6333,
+            3046,
             3032,
-            3074,
-            3036,
-            3046
+            3074
           ]
         }
       ]
@@ -12251,6 +12251,12 @@
           "games": 2
         },
         {
+          "championKey": "Ekko",
+          "name": "Ekko",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Sylas",
           "name": "Sylas",
           "winRate": 58.3,
@@ -12259,26 +12265,20 @@
         {
           "championKey": "Orianna",
           "name": "Orianna",
-          "winRate": 53.8,
-          "games": 3
-        },
-        {
-          "championKey": "Locke",
-          "name": "Locke",
-          "winRate": 53.8,
-          "games": 3
+          "winRate": 57.1,
+          "games": 4
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 49.3,
+          "winRate": 48.6,
           "itemIds": [
             6657,
             3170,
-            3094,
             3100,
+            3094,
             6672,
             3032
           ]
@@ -12286,14 +12286,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.4,
+          "winRate": 50.2,
           "itemIds": [
             3032,
             3009,
-            6672,
             3152,
-            3036,
-            3135
+            6672,
+            3135,
+            3089
           ]
         }
       ]
@@ -12339,7 +12339,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 49.1,
+          "winRate": 51.8,
           "itemIds": [
             6676,
             3170,
@@ -12352,14 +12352,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 52.9,
           "itemIds": [
-            3033,
-            3170,
             3031,
+            3170,
+            3033,
             2512,
-            3139,
-            3026
+            3032,
+            3139
           ]
         }
       ]
@@ -12405,7 +12405,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.3,
+          "winRate": 54.8,
           "itemIds": [
             6653,
             3009,
@@ -12418,7 +12418,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.4,
+          "winRate": 55.9,
           "itemIds": [
             3161,
             3009,
@@ -12471,7 +12471,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 57.6,
+          "winRate": 56.7,
           "itemIds": [
             3071,
             3047,
@@ -12484,7 +12484,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 58.7,
+          "winRate": 57.8,
           "itemIds": [
             4401,
             3047,
@@ -12521,14 +12521,14 @@
           "games": 2
         },
         {
-          "championKey": "Jhin",
-          "name": "Jhin",
-          "winRate": 52.6,
-          "games": 9
-        },
-        {
           "championKey": "Draven",
           "name": "Draven",
+          "winRate": 53.8,
+          "games": 3
+        },
+        {
+          "championKey": "Lucian",
+          "name": "Lucian",
           "winRate": 53.8,
           "games": 3
         }
@@ -12537,11 +12537,11 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 36.8,
+          "winRate": 38.4,
           "itemIds": [
-            2501,
-            3047,
             3032,
+            3047,
+            2501,
             3085,
             3087,
             3124
@@ -12555,9 +12555,9 @@
             3046,
             3047,
             3036,
+            3031,
             6694,
-            2504,
-            3814
+            2504
           ]
         }
       ]
@@ -12605,12 +12605,12 @@
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
           "winRate": 57.7,
           "itemIds": [
-            3124,
-            3006,
             3095,
+            3006,
+            3124,
+            3508,
             6672,
-            3073,
-            3508
+            3073
           ]
         },
         {
@@ -12669,7 +12669,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 56.4,
+          "winRate": 57.1,
           "itemIds": [
             3089,
             3171,
@@ -12682,14 +12682,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.5,
+          "winRate": 58.2,
           "itemIds": [
-            3157,
-            3170,
             3089,
+            3175,
+            3157,
             3137,
             6655,
-            4646
+            3135
           ]
         }
       ]
@@ -12713,16 +12713,16 @@
           "games": 2
         },
         {
-          "championKey": "Thresh",
-          "name": "Thresh",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Kalista",
           "name": "Kalista",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Thresh",
+          "name": "Thresh",
+          "winRate": 57.1,
+          "games": 4
         },
         {
           "championKey": "Gragas",
@@ -12735,7 +12735,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.0,
+          "winRate": 51.7,
           "itemIds": [
             2503,
             3171,
@@ -12748,14 +12748,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.1,
+          "winRate": 52.8,
           "itemIds": [
-            2065,
-            3020,
             3157,
+            3020,
+            2065,
+            3165,
             6657,
-            3102,
-            4629
+            3102
           ]
         }
       ]
@@ -12801,14 +12801,14 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.0,
+          "winRate": 46.2,
           "itemIds": [
             6655,
             3175,
             4645,
             3157,
-            3089,
-            4646
+            4646,
+            3089
           ]
         },
         {
@@ -12818,10 +12818,10 @@
           "itemIds": [
             3089,
             3175,
-            4646,
-            4645,
             6655,
-            3157
+            4645,
+            3157,
+            4646
           ]
         }
       ]
@@ -12832,6 +12832,18 @@
       "enRole": "Jungle",
       "trRole": "Orman",
       "counters": [
+        {
+          "championKey": "Nidalee",
+          "name": "Nidalee",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
+          "championKey": "JarvanIV",
+          "name": "Jarvan IV",
+          "winRate": 53.3,
+          "games": 5
+        },
         {
           "championKey": "Chogath",
           "name": "Cho'Gath",
@@ -12849,25 +12861,13 @@
           "name": "Sylas",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Talon",
-          "name": "Talon",
-          "winRate": 54.5,
-          "games": 1
-        },
-        {
-          "championKey": "Nidalee",
-          "name": "Nidalee",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.9,
+          "winRate": 53.7,
           "itemIds": [
             3078,
             3047,
@@ -12880,7 +12880,7 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.0,
+          "winRate": 54.8,
           "itemIds": [
             3142,
             3111,
@@ -12901,8 +12901,8 @@
         {
           "championKey": "Rengar",
           "name": "Rengar",
-          "winRate": 58.3,
-          "games": 2
+          "winRate": 61.5,
+          "games": 3
         },
         {
           "championKey": "Kaisa",
@@ -12917,23 +12917,23 @@
           "games": 5
         },
         {
+          "championKey": "LeeSin",
+          "name": "Lee Sin",
+          "winRate": 52.6,
+          "games": 9
+        },
+        {
           "championKey": "Ekko",
           "name": "Ekko",
           "winRate": 53.8,
           "games": 3
-        },
-        {
-          "championKey": "Zac",
-          "name": "Zac",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.2,
+          "winRate": 50.0,
           "itemIds": [
             6676,
             3047,
@@ -12946,14 +12946,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.3,
+          "winRate": 51.1,
           "itemIds": [
             3026,
             3047,
             3036,
             3078,
             6697,
-            6673
+            3031
           ]
         }
       ]
@@ -12964,6 +12964,12 @@
       "enRole": "Mid",
       "trRole": "Orta",
       "counters": [
+        {
+          "championKey": "Sylas",
+          "name": "Sylas",
+          "winRate": 60.0,
+          "games": 5
+        },
         {
           "championKey": "Tristana",
           "name": "Tristana",
@@ -12983,12 +12989,6 @@
           "games": 2
         },
         {
-          "championKey": "Sylas",
-          "name": "Sylas",
-          "winRate": 57.1,
-          "games": 4
-        },
-        {
           "championKey": "Kaisa",
           "name": "Kai'Sa",
           "winRate": 53.8,
@@ -12999,7 +12999,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 51.6,
+          "winRate": 51.5,
           "itemIds": [
             2503,
             3175,
@@ -13012,13 +13012,13 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 52.7,
+          "winRate": 52.6,
           "itemIds": [
             3100,
             3170,
             3137,
-            3135,
             3089,
+            3135,
             3152
           ]
         }
@@ -13043,16 +13043,16 @@
           "games": 2
         },
         {
-          "championKey": "Kennen",
-          "name": "Kennen",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
           "championKey": "Galio",
           "name": "Galio",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Kennen",
+          "name": "Kennen",
+          "winRate": 53.8,
+          "games": 3
         },
         {
           "championKey": "Yone",
@@ -13081,11 +13081,11 @@
           "winRate": 51.1,
           "itemIds": [
             3137,
-            3175,
-            3089,
+            3020,
+            4633,
+            3157,
             4645,
-            3152,
-            4633
+            3089
           ]
         }
       ]
@@ -13131,26 +13131,26 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.6,
+          "winRate": 50.0,
           "itemIds": [
             2510,
             3047,
             6675,
-            3065,
             3087,
+            3065,
             3078
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 51.1,
           "itemIds": [
+            3146,
+            3111,
             4645,
-            3020,
             6333,
             3143,
-            3146,
             3065
           ]
         }
@@ -13162,12 +13162,6 @@
       "enRole": "Top",
       "trRole": "Üst",
       "counters": [
-        {
-          "championKey": "Garen",
-          "name": "Garen",
-          "winRate": 54.5,
-          "games": 1
-        },
         {
           "championKey": "Singed",
           "name": "Singed",
@@ -13191,26 +13185,32 @@
           "name": "Camille",
           "winRate": 54.5,
           "games": 1
+        },
+        {
+          "championKey": "Rumble",
+          "name": "Rumble",
+          "winRate": 54.5,
+          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 53.8,
+          "winRate": 56.7,
           "itemIds": [
             3153,
             3047,
             6672,
+            6333,
             6631,
-            3073,
-            3302
+            3073
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 54.9,
+          "winRate": 57.8,
           "itemIds": [
             3073,
             3170,
@@ -13263,7 +13263,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.2,
+          "winRate": 54.1,
           "itemIds": [
             3078,
             3047,
@@ -13276,14 +13276,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 55.3,
+          "winRate": 55.2,
           "itemIds": [
             3053,
             3174,
             3026,
             6333,
             3071,
-            3078
+            6698
           ]
         }
       ]
@@ -13329,7 +13329,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 62.5,
+          "winRate": 62.0,
           "itemIds": [
             6675,
             3006,
@@ -13347,9 +13347,9 @@
             3031,
             3006,
             3036,
-            6675,
             3032,
-            6676
+            6675,
+            3033
           ]
         }
       ]
@@ -13361,12 +13361,6 @@
       "trRole": "Orta",
       "counters": [
         {
-          "championKey": "Jhin",
-          "name": "Jhin",
-          "winRate": 61.5,
-          "games": 3
-        },
-        {
           "championKey": "Nautilus",
           "name": "Nautilus",
           "winRate": 61.5,
@@ -13377,6 +13371,12 @@
           "name": "Pantheon",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Jhin",
+          "name": "Jhin",
+          "winRate": 57.1,
+          "games": 4
         },
         {
           "championKey": "Yone",
@@ -13395,7 +13395,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.8,
+          "winRate": 48.6,
           "itemIds": [
             6655,
             3175,
@@ -13427,6 +13427,12 @@
       "trRole": "Orman",
       "counters": [
         {
+          "championKey": "Rengar",
+          "name": "Rengar",
+          "winRate": 58.3,
+          "games": 2
+        },
+        {
           "championKey": "Sylas",
           "name": "Sylas",
           "winRate": 53.8,
@@ -13449,26 +13455,20 @@
           "name": "Annie",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Elise",
-          "name": "Elise",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 39.0,
+          "winRate": 39.1,
           "itemIds": [
             3748,
             3047,
             3071,
             3146,
             3089,
-            3100
+            3078
           ]
         },
         {
@@ -13476,12 +13476,12 @@
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
           "winRate": 50.2,
           "itemIds": [
-            3157,
-            3158,
             6333,
+            3158,
+            3157,
             3748,
-            6697,
-            6699
+            3071,
+            6698
           ]
         }
       ]
@@ -13527,7 +13527,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.5,
+          "winRate": 53.4,
           "itemIds": [
             6673,
             3006,
@@ -13540,14 +13540,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.6,
+          "winRate": 54.5,
           "itemIds": [
             6333,
-            3170,
+            3006,
             3031,
-            6662,
-            3139,
-            3156
+            3026,
+            3046,
+            6673
           ]
         }
       ]
@@ -13571,20 +13571,20 @@
           "games": 2
         },
         {
+          "championKey": "Sion",
+          "name": "Sion",
+          "winRate": 56.3,
+          "games": 6
+        },
+        {
           "championKey": "Kassadin",
           "name": "Kassadin",
           "winRate": 58.3,
           "games": 2
         },
         {
-          "championKey": "KSante",
-          "name": "K'Sante",
-          "winRate": 58.3,
-          "games": 2
-        },
-        {
-          "championKey": "Kennen",
-          "name": "Kennen",
+          "championKey": "Akshan",
+          "name": "Akshan",
           "winRate": 58.3,
           "games": 2
         }
@@ -13593,7 +13593,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 46.1,
+          "winRate": 45.4,
           "itemIds": [
             6673,
             3006,
@@ -13659,27 +13659,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 60.7,
+          "winRate": 58.1,
           "itemIds": [
             3078,
             3047,
             3071,
-            3053,
             3161,
+            3053,
             6662
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 59.5,
+          "winRate": 59.2,
           "itemIds": [
             3071,
             3009,
             3078,
-            3161,
             3075,
-            3748
+            3748,
+            3084
           ]
         }
       ]
@@ -13703,20 +13703,20 @@
           "games": 4
         },
         {
+          "championKey": "Yasuo",
+          "name": "Yasuo",
+          "winRate": 57.1,
+          "games": 4
+        },
+        {
+          "championKey": "Caitlyn",
+          "name": "Caitlyn",
+          "winRate": 52.9,
+          "games": 7
+        },
+        {
           "championKey": "Jinx",
           "name": "Jinx",
-          "winRate": 53.8,
-          "games": 3
-        },
-        {
-          "championKey": "Aphelios",
-          "name": "Aphelios",
-          "winRate": 53.8,
-          "games": 3
-        },
-        {
-          "championKey": "Hwei",
-          "name": "Hwei",
           "winRate": 53.8,
           "games": 3
         }
@@ -13725,7 +13725,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 56.8,
+          "winRate": 55.6,
           "itemIds": [
             3085,
             3006,
@@ -13738,14 +13738,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 57.9,
+          "winRate": 56.7,
           "itemIds": [
             3031,
             3006,
+            3033,
             3072,
             3032,
-            3085,
-            3033
+            3143
           ]
         }
       ]
@@ -13775,14 +13775,14 @@
           "games": 4
         },
         {
-          "championKey": "Rell",
-          "name": "Rell",
-          "winRate": 54.5,
-          "games": 1
+          "championKey": "Renata",
+          "name": "Renata Glasc",
+          "winRate": 53.8,
+          "games": 3
         },
         {
-          "championKey": "Xerath",
-          "name": "Xerath",
+          "championKey": "Rell",
+          "name": "Rell",
           "winRate": 54.5,
           "games": 1
         }
@@ -13791,7 +13791,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 39.1,
+          "winRate": 42.0,
           "itemIds": [
             3222,
             3158,
@@ -13808,10 +13808,10 @@
           "itemIds": [
             6621,
             3158,
-            3222,
-            6617,
             2065,
-            2530
+            3222,
+            6616,
+            6617
           ]
         }
       ]
@@ -13857,7 +13857,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.9,
+          "winRate": 44.3,
           "itemIds": [
             3078,
             3047,
@@ -13923,10 +13923,10 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 55.3,
+          "winRate": 56.3,
           "itemIds": [
             3068,
-            3158,
+            3111,
             3065,
             3152,
             3143,
@@ -13936,14 +13936,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 56.4,
+          "winRate": 57.4,
           "itemIds": [
             3109,
             3158,
             3143,
             3068,
-            2502,
-            3075
+            3152,
+            2502
           ]
         }
       ]
@@ -13957,8 +13957,8 @@
         {
           "championKey": "Locke",
           "name": "Locke",
-          "winRate": 61.5,
-          "games": 3
+          "winRate": 64.3,
+          "games": 4
         },
         {
           "championKey": "Syndra",
@@ -13989,27 +13989,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 54.5,
+          "winRate": 51.1,
           "itemIds": [
             6699,
             3171,
             2520,
             3036,
-            6695,
-            6696
+            6696,
+            6695
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 55.6,
+          "winRate": 52.2,
           "itemIds": [
             3036,
-            3158,
-            6692,
-            6333,
+            3168,
             2517,
-            6694
+            6697,
+            6695,
+            6333
           ]
         }
       ]
@@ -14023,8 +14023,8 @@
         {
           "championKey": "Yunara",
           "name": "Yunara",
-          "winRate": 60.0,
-          "games": 10
+          "winRate": 63.6,
+          "games": 12
         },
         {
           "championKey": "Lucian",
@@ -14033,16 +14033,16 @@
           "games": 5
         },
         {
-          "championKey": "Ezreal",
-          "name": "Ezreal",
-          "winRate": 58.8,
-          "games": 7
-        },
-        {
           "championKey": "MissFortune",
           "name": "Miss Fortune",
           "winRate": 58.3,
           "games": 2
+        },
+        {
+          "championKey": "Ezreal",
+          "name": "Ezreal",
+          "winRate": 55.6,
+          "games": 8
         },
         {
           "championKey": "Aphelios",
@@ -14055,7 +14055,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 47.9,
+          "winRate": 47.2,
           "itemIds": [
             3085,
             3174,
@@ -14074,8 +14074,8 @@
             3174,
             3072,
             3036,
-            3031,
-            2501
+            2501,
+            3115
           ]
         }
       ]
@@ -14086,6 +14086,12 @@
       "enRole": "ADC",
       "trRole": "Nişancı",
       "counters": [
+        {
+          "championKey": "Syndra",
+          "name": "Syndra",
+          "winRate": 58.3,
+          "games": 2
+        },
         {
           "championKey": "Lux",
           "name": "Lux",
@@ -14109,19 +14115,13 @@
           "name": "Vladimir",
           "winRate": 54.5,
           "games": 1
-        },
-        {
-          "championKey": "Kalista",
-          "name": "Kalista",
-          "winRate": 54.5,
-          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 45.7,
+          "winRate": 44.7,
           "itemIds": [
             4645,
             3175,
@@ -14187,27 +14187,27 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 48.9,
+          "winRate": 50.0,
           "itemIds": [
             2065,
             3158,
             2524,
             3190,
             3222,
-            3040
+            3109
           ]
         },
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 50.2,
+          "winRate": 51.1,
           "itemIds": [
             2524,
             3158,
             3222,
-            3107,
             3190,
-            3109
+            3109,
+            3107
           ]
         }
       ]
@@ -14253,7 +14253,7 @@
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 50.6,
+          "winRate": 49.4,
           "itemIds": [
             6655,
             3175,
@@ -14266,14 +14266,14 @@
         {
           "enTitle": "High Win-Rate Core",
           "trTitle": "Yüksek Kazanma Oranlı Dizilim",
-          "winRate": 51.7,
+          "winRate": 50.5,
           "itemIds": [
             3157,
             3173,
             3089,
             3135,
             3137,
-            6655
+            4645
           ]
         }
       ]
@@ -14289,12 +14289,6 @@
           "name": "Taliyah",
           "winRate": 58.3,
           "games": 2
-        },
-        {
-          "championKey": "JarvanIV",
-          "name": "Jarvan IV",
-          "winRate": 53.8,
-          "games": 3
         },
         {
           "championKey": "Lillia",
@@ -14313,20 +14307,26 @@
           "name": "Wukong",
           "winRate": 54.5,
           "games": 1
+        },
+        {
+          "championKey": "Chogath",
+          "name": "Cho'Gath",
+          "winRate": 54.5,
+          "games": 1
         }
       ],
       "builds": [
         {
           "enTitle": "Most Popular High-Elo Build",
           "trTitle": "En Popüler Yüksek Elo Dizilimi",
-          "winRate": 60.0,
+          "winRate": 65.0,
           "itemIds": [
             6653,
             3020,
             4645,
-            3157,
             2503,
-            3089
+            3157,
+            3116
           ]
         },
         {
@@ -14336,10 +14336,10 @@
           "itemIds": [
             4645,
             3158,
-            3102,
             6653,
-            6657,
-            3165
+            3102,
+            3116,
+            2503
           ]
         }
       ]
